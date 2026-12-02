@@ -1985,312 +1985,228 @@ export const ja: Translations = {
 			taskNotesColorPriority: "TaskNotesの優先度",
 			taskNotesColorFixed: "固定色",
 			taskNotesColor: "タスクの色",
-			taskNotesColorDesc: "Used for the fixed colour, and when TaskNotes defines none.",
-			taskNotesDueColor: "Due colour",
-			taskNotesDueColorDesc: "Optional separate colour for due-date entries.",
-			taskNotesTimeblockColor: "Timeblock colour",
-			taskNotesTimeblockColorDesc: "Used for timeblocks that carry no colour of their own.",
+			taskNotesColorDesc: "固定色を選択した場合、またはTaskNotesで色が定義されていない場合に使用します。",
+			taskNotesDueColor: "期限の色",
+			taskNotesDueColorDesc: "期限の項目に個別の色を指定できます。",
+			taskNotesTimeblockColor: "タイムブロックの色",
+			taskNotesTimeblockColorDesc: "色が指定されていないタイムブロックに使用します。",
 		},
 		schedule: {
-			view: "Opens in",
-			viewDesc:
-				"The view the card shows when the board is opened. You can switch views on the card itself at any time.",
-			views: "Views offered",
-			viewsDesc:
-				"Which views the card's switcher lists. Leave all four on to keep every one a click away; a single view hides the switcher entirely.",
-			toolbar: "Toolbar",
-			toolbarDesc:
-				"Show the navigation row: back, today, forward, the period being shown, and the view switcher. Off pins the card to the current period.",
+			view: "初期ビュー",
+			viewDesc: "ダッシュボードを開いたときに表示するビューです。カード上でいつでも切り替えられます。",
+			views: "利用するビュー",
+			viewsDesc: "カードの切り替え欄に表示するビューです。4種類すべてを有効にすればすぐに切り替えられます。1種類のみの場合は切り替え欄を非表示にします。",
+			toolbar: "ツールバー",
+			toolbarDesc: "前へ、今日、次へ、表示期間、ビュー切り替えのナビゲーション行を表示します。オフの場合は現在の期間に固定します。",
 			dailyNotes: "デイリーノート",
-			dailyNotesDesc:
-				"Mark days that already have a daily note, and open (or offer to create) it when a day is clicked. Off makes this purely an event calendar.",
-			weekHeading: "The week",
-			firstDay: "Week starts on",
-			firstDayDesc: "Which day the month and week grids start from.",
+			dailyNotesDesc: "デイリーノートが存在する日に印を付け、日付をクリックすると開くか作成できます。オフの場合は予定専用のカレンダーになります。",
+			weekHeading: "週の設定",
+			firstDay: "週の開始曜日",
+			firstDayDesc: "月・週のグリッドの開始曜日。",
 			firstDayLocale: (day: string) => `Follow Obsidian's language (${day})`,
-			hideWeekends: "Hide weekends",
-			hideWeekendsDesc: "Leave Saturday and Sunday out of the month and week grids.",
-			weekNumbers: "Week numbers",
-			weekNumbersDesc: "Show a week-number column down the left edge.",
+			hideWeekends: "週末を非表示",
+			hideWeekendsDesc: "月・週のグリッドから土曜日と日曜日を除外します。",
+			weekNumbers: "週番号",
+			weekNumbersDesc: "左端に週番号の列を表示します。",
 			clock: "時計",
-			clockDesc: "How event times are written.",
-			clockLocale: "Follow Obsidian's language",
-			clock12: "12-hour (9:00 AM)",
-			clock24: "24-hour (09:00)",
-			monthHeading: "Month view",
-			monthStyle: "Events shown as",
-			monthStyleDesc:
-				"Named chips read at a glance on a card with room; dots suit a small card, the way the mini calendar draws them.",
-			monthStyleChips: "Named chips",
-			monthStyleDots: "Dots",
-			maxPerDay: "Events per day",
-			maxPerDayDesc:
-				"How many events a day cell lists before the rest collapse into a “+N more” link. 0 lists every one and lets the cell scroll.",
-			gridHeading: "Week & day views",
-			gridDesc:
-				"The time grid draws the whole day by default, and opens scrolled to the first event — so nothing can sit outside the visible hours. Narrow the hours if you would rather see only part of the day.",
-			hours: "Hours drawn",
-			hoursDesc:
-				"The first and last hour of the grid. Anything outside them moves to the all-day band above it rather than disappearing.",
-			hoursMidnight: "Midnight",
-			hourHeight: "Hour height",
-			hourHeightDesc: "How tall one hour is, in pixels. Taller shows more detail; shorter fits more of the day.",
-			nowLine: "Current time line",
-			nowLineDesc: "Draw a line across today's column at the current time.",
-			listHeading: "List view",
-			listDays: "Days listed",
-			listDaysDesc: "How far ahead the list reaches, starting from the day it is showing.",
+			clockDesc: "予定時刻の表示形式。",
+			clockLocale: "Obsidianの言語設定に従う",
+			clock12: "12時間制（午前9:00）",
+			clock24: "24時間制（09:00）",
+			monthHeading: "月表示",
+			monthStyle: "予定の表示形式",
+			monthStyleDesc: "余裕のあるカードでは名前付きラベルで予定を確認できます。小さなカードにはミニカレンダーと同様の点表示が適しています。",
+			monthStyleChips: "名前付きラベル",
+			monthStyleDots: "点",
+			maxPerDay: "1日あたりの予定数",
+			maxPerDayDesc: "残りの予定を「+N件」のリンクにまとめるまでの表示件数。0ならすべて表示し、セル内をスクロールできます。",
+			gridHeading: "週・日表示",
+			gridDesc: "既定では1日全体の時間グリッドを描画し、最初の予定までスクロールした状態で開きます。1日の一部だけを表示したい場合は時間範囲を絞ってください。",
+			hours: "表示時間帯",
+			hoursDesc: "グリッドの開始・終了時刻です。範囲外の予定は消えず、上部の終日予定欄に移動します。",
+			hoursMidnight: "午前0時",
+			hourHeight: "1時間の高さ",
+			hourHeightDesc: "1時間あたりの高さ（ピクセル）。高くすると詳細が見やすく、低くすると広い時間帯を表示できます。",
+			nowLine: "現在時刻の線",
+			nowLineDesc: "今日の列の現在時刻に横線を表示します。",
+			listHeading: "一覧表示",
+			listDays: "表示日数",
+			listDaysDesc: "表示中の日付から何日先まで一覧に表示するか。",
 		},
 		heatmap: {
-			metric: "Metric",
-			weeks: "Weeks",
-			weeksDesc: "How many weeks of history to show.",
+			metric: "集計指標",
+			weeks: "週数",
+			weeksDesc: "何週間分の履歴を表示するか。",
 			advanced: "詳細設定",
-			advancedDesc:
-				"Build your own metric: take the day from a frontmatter date, add up a " +
-				"number instead of counting notes, and pick which notes count at all. " +
-				"Off counts every note by its file date.",
-			metricHeading: "What to count",
-			rangeHeading: "Range",
-			source: "Day comes from",
-			sourceDesc: "Which date decides the square a note lands on.",
+			advancedDesc: "独自の指標を作成します。frontmatterの日付を使用し、ノート数ではなく数値を合計したり、集計対象のノートを選択したりできます。オフの場合はすべてのノートをファイルの日付で集計します。",
+			metricHeading: "集計対象",
+			rangeHeading: "範囲",
+			source: "日付の参照元",
+			sourceDesc: "ノートをどの日付のマスに表示するかを決める日付。",
 			sourceOptions: {
-				modified: "Date modified",
+				modified: "更新日",
 				created: "作成日",
-				property: "A frontmatter date",
+				property: "frontmatterの日付",
 			},
-			dateProperty: "Date property",
-			datePropertyDesc:
-				"The frontmatter key holding the date — date, due, published. Accepts a " +
-				"date, a date and time, or a [[daily note]] link; a list counts once per " +
-				"entry. Notes without it are skipped.",
+			dateProperty: "日付プロパティ",
+			datePropertyDesc: "日付を格納するfrontmatterのキー（date、due、publishedなど）。日付、日時、[[デイリーノート]]リンクを指定できます。リストの場合は各項目を1件として扱います。該当する値がないノートは除外します。",
 			datePropertyPlaceholder: "date",
-			value: "Each note adds",
-			valueDesc: "One per note, or the number in a property — minutes read, pages written, kilometres run.",
+			value: "ノートごとの加算値",
+			valueDesc: "ノート1件につき1、またはプロパティ内の数値（読書時間、執筆ページ数、走行距離など）。",
 			valueOptions: {
-				count: "1 (count the notes)",
-				sum: "A number from a property",
+				count: "1（ノートを数える）",
+				sum: "プロパティの数値",
 			},
-			valueProperty: "Value property",
-			valuePropertyDesc:
-				"The frontmatter key holding the number to add. Notes whose value isn't a " +
-				"number are skipped rather than counted as one.",
+			valueProperty: "数値プロパティ",
+			valuePropertyDesc: "加算する数値を格納したfrontmatterのキー。値が数値ではないノートは集計から除外します。",
 			valuePropertyPlaceholder: "minutes",
-			unit: "Unit",
+			unit: "単位",
 			unitDesc: 'What one unit is called when a day is described — "5 workouts". Blank follows the metric.',
-			unitPlaceholder: "notes edited",
-			rules: "Which notes count",
-			rulesDesc: "Conditions a note has to meet to be counted. With no rules, every note counts.",
-			match: "Match",
+			unitPlaceholder: "編集したノート",
+			rules: "集計対象のノート",
+			rulesDesc: "ノートが集計対象となるための条件。ルールがなければすべてのノートを集計します。",
+			match: "一致条件",
 			matchOptions: {
-				all: "All rules (AND)",
-				any: "Any rule (OR)",
+				all: "すべてのルール（AND）",
+				any: "いずれかのルール（OR）",
 			},
 			fieldOptions: {
-				property: "Property",
-				tag: "Tag",
+				property: "プロパティ",
+				tag: "タグ",
 				folder: "フォルダ",
-				path: "Path",
+				path: "パス",
 			},
 			opOptions: {
-				is: "is",
-				isNot: "is not",
-				contains: "contains",
-				notContains: "does not contain",
-				gt: "is more than",
-				lt: "is less than",
-				exists: "is set",
-				missing: "is not set",
+				is: "一致する",
+				isNot: "一致しない",
+				contains: "含む",
+				notContains: "含まない",
+				gt: "より大きい",
+				lt: "より小さい",
+				exists: "設定されている",
+				missing: "設定されていない",
 			},
-			keyPlaceholder: "property",
-			valuePlaceholder: "value",
-			addRule: "Add rule",
-			removeRule: "Remove rule",
-			gridHeading: "Grid",
+			keyPlaceholder: "プロパティ",
+			valuePlaceholder: "値",
+			addRule: "ルールを追加",
+			removeRule: "ルールを削除",
+			gridHeading: "グリッド",
 			gridColor: "色",
-			gridColorDesc:
-				"Tint the squares with a color of your own instead of the theme's accent — useful when the two are too close to tell apart, or when several grids track different things.",
-			gridColorReset: "Follow the theme's accent color",
+			gridColorDesc: "テーマのアクセントカラーの代わりに任意の色でマスを着色します。色が背景に近い場合や複数の指標を別々のグリッドで記録する場合に便利です。",
+			gridColorReset: "テーマのアクセントカラーに従う",
 		},
 		stats: {
 			advanced: "詳細設定",
-			advancedDesc:
-				"Choose which stats to show, break attachments out by file type, and add " +
-				"custom counts. Off shows the default set.",
-			builtins: "Stats to show",
-			builtinsDesc: "Pick which built-in stats appear. The day streak only shows when daily notes are set up.",
-			attachmentTypes: "Attachment breakdown",
-			attachmentTypesDesc: "Add a separate count tile for each selected file type (images, PDFs, …).",
-			customCounts: "Custom counts",
-			customCountsDesc:
-				"Each row counts the files matching a query and shows the total as a tile. " +
-				"Query syntax matches the search bar: #tag, key:value for a property, or plain text.",
+			advancedDesc: "表示する統計を選択し、添付ファイルを種類別に集計したり、独自の集計を追加したりできます。オフの場合は既定の統計を表示します。",
+			builtins: "表示する統計",
+			builtinsDesc: "表示する内蔵統計を選択します。連続利用日数はデイリーノートが設定されている場合のみ表示します。",
+			attachmentTypes: "添付ファイルの内訳",
+			attachmentTypesDesc: "選択したファイル種類（画像、PDFなど）ごとに件数のタイルを追加します。",
+			customCounts: "カスタム集計",
+			customCountsDesc: "各行のクエリに一致するファイルを集計し、合計をタイルに表示します。クエリ構文は検索バーと同じで、#タグ、key:value、通常のテキストを使用できます。",
 			labelPlaceholder: "ラベル",
 			iconPlaceholder: "アイコン",
 			queryPlaceholder: "#project or status:active",
-			addCount: "Add count",
-			removeCount: "Remove count",
+			addCount: "集計を追加",
+			removeCount: "集計を削除",
 		},
 		metricOptions: {
-			modified: "Notes edited",
-			created: "Notes created",
+			modified: "編集したノート",
+			created: "作成したノート",
 		},
 		savedSearch: {
 			query: "クエリ",
-			queryDesc:
-				"Same syntax as the search bar: plain text for names/bodies, #tag for " +
-				"tags, or key:value for a frontmatter property.",
+			queryDesc: "検索バーと同じ構文です。名前や本文には通常のテキスト、タグには#タグ、frontmatterのプロパティにはkey:valueを使用します。",
 			queryPlaceholder: "#project or status:active or meeting notes",
 			display: "表示",
-			displayDesc: "Show matches as a compact list or as tiles.",
+			displayDesc: "一致する結果をコンパクトなリストまたはタイルで表示します。",
 			displayList: "リスト",
 			displayTiles: "タイル",
-			maxResults: "Max results",
-			maxResultsDesc: "The most matches to show at once.",
-			variables: "Variables",
-			variablesHint:
-				"Click one to insert it where the cursor is. Add a date filter to change the format, e.g. {{today|date:\"YYYY-MM\"}}.",
+			maxResults: "最大結果数",
+			maxResultsDesc: "一度に表示する検索結果の最大件数。",
+			variables: "変数",
+			variablesHint: "クリックするとカーソル位置に挿入します。日付フィルターで書式を変更できます（例：{{today|date:\"YYYY-MM\"}}）。",
 			vars: {
-				today: "Today's date (YYYY-MM-DD)",
-				now: "The date and time now",
-				yesterday: "Yesterday's date",
-				tomorrow: "Tomorrow's date",
+				today: "今日の日付（YYYY-MM-DD）",
+				now: "現在の日時",
+				yesterday: "昨日の日付",
+				tomorrow: "明日の日付",
 			},
 		},
 		searchBar: {
-			placeholder: "Placeholder",
-			placeholderDesc:
-				"Text shown in the empty field. Leave blank to use the one from " +
-				"Settings → Search.",
-			filters: "Filter row",
-			filtersDesc:
-				"Show the file-type chips under the field, the same ones the header " +
-				"search bar offers. They need a taller card to sit in.",
+			placeholder: "プレースホルダー",
+			placeholderDesc: "入力欄が空のときに表示する文字列。空欄なら設定 → 検索の文言を使用します。",
+			filters: "フィルター行",
+			filtersDesc: "入力欄の下にヘッダーの検索バーと同じファイル種類のフィルターボタンを表示します。表示にはカードの高さが必要です。",
 			filterTypes: "フィルターボタン",
-			filterTypesDesc:
-				"Which chips this card offers. A chip only appears when the vault " +
-				"actually holds that kind of file.",
+			filterTypesDesc: "このカードで表示するフィルターボタン。保管庫内に該当種類のファイルが存在する場合のみ表示します。",
 			strictFilters: "指定した種類のみ",
-			strictFiltersDesc:
-				"Search only the file types whose chips this bar shows — every chip counts " +
-				"as picked, so switching one off narrows the search further.",
-			strictFiltersAbove:
-				"Already on for this board or vault-wide in Settings → Search, so it can't " +
-				"be switched off here.",
-			filterTypeGlobalOff: "Hidden for every search bar in Settings → Search → Filter chips.",
+			strictFiltersDesc: "この検索バーでフィルターボタンが表示されているファイル種類のみ検索します。表示中の種類はすべて選択済みとみなされ、1つ非表示にするとさらに絞り込まれます。",
+			strictFiltersAbove: "このダッシュボードまたは設定 → 検索で保管庫全体に対して有効になっているため、ここでは無効にできません。",
+			filterTypeGlobalOff: "設定 → 検索 → フィルターボタンで、すべての検索バーに対して非表示になっています。",
 			instantAnswers: "即時回答",
-			instantAnswersDesc:
-				"Switch answers off for this search bar. Answers off on the board or vault-wide stay off here.",
-			instantAnswerOff: "Switched off on this board or vault-wide.",
+			instantAnswersDesc: "この検索バーの即時回答を無効にします。ダッシュボードまたは保管庫全体で無効にされている回答はここでも無効です。",
+			instantAnswerOff: "このダッシュボードまたは保管庫全体で無効になっています。",
 			instantAnswersVaultOff: "即時回答は設定 → 検索で保管庫全体に対して無効化されています。",
-			button: "Button",
-			buttonDesc:
-				"An action button beside the field: create a new note, or search the " +
-				"web for whatever is typed in the field.",
+			button: "ボタン",
+			buttonDesc: "入力欄の横のアクションボタンです。新規ノートの作成、または入力内容のウェブ検索を行います。",
 			buttonNone: "なし",
 			buttonNewNote: "新規ノート",
 			buttonSearchOnline: "ウェブ検索",
-			seamless: "Seamless",
-			seamlessDesc:
-				"Drop the card frame — no border, background or title row — so this " +
-				"reads as a standalone search bar on the board.",
-			sizeNote:
-				"The field is as thick as the card is tall — drag the card's edge in " +
-				"Arrange to make the bar chunkier or slimmer.",
+			seamless: "枠なし",
+			seamlessDesc: "カードの枠線、背景、タイトル行を非表示にし、独立した検索バーとして表示します。",
+			sizeNote: "入力欄の厚さはカードの高さに連動します。配置変更モードでカードの端をドラッグして太くしたり細くしたりできます。",
 		},
 		tiles: {
 			heading: "ボタン",
-			sizing: "Button sizing",
-			sizingDesc:
-				"Whether the buttons fill the card — every one of them visible however " +
-				"big the card is, growing and shrinking with it — or keep a fixed pixel " +
-				"size, so a card too small for them all scrolls. Filled buttons stop " +
-				"shrinking once they'd be too small to use, in either direction, and a " +
-				"card too small for them at that size scrolls too. Cards made before " +
-				"this setting existed stay on the fixed style until you switch them; " +
-				"each style keeps its own sizes, so switching back restores what you " +
-				"had.",
-			sizingScale: "Fill the card",
-			sizingFixed: "Fixed size (legacy)",
-			across: "Buttons across",
-			acrossDesc:
-				"How many buttons wide the card is, and so how wide one button is: a " +
-				"fraction of the card, down to the minimum size a button keeps. Their " +
-				"height works the same way — the rows share whatever height the card " +
-				"has between them — so a shorter card means shorter buttons rather " +
-				"than hidden ones. A button can still be made two or three cells wide " +
-				"(or tall) by dragging its bottom-right corner in arrange mode — or " +
-				"half a cell, since the grid takes half steps in both directions.",
-			minSize: "Minimum button size",
-			minSizeDesc:
-				"How small a whole button may get, in pixels, before the card scrolls " +
-				"instead of shrinking them any further — a half-cell button stops at " +
-				"half of it. Low by default, so that buttons fit rather than a " +
-				"scrollbar appearing; raise it to keep them comfortable on a card you " +
-				"often make small, and the card scrolls when they no longer fit.",
+			sizing: "ボタンのサイズ調整",
+			sizingDesc: "カード全体に収まるようにすべてのボタンのサイズを伸縮させるか、固定ピクセルサイズを維持するかを設定します。固定サイズではカードに収まらない場合にスクロールできます。自動調整でも最小サイズに達すると縮小を止め、収まらない場合はスクロールします。この設定が追加される前に作成したカードは切り替えるまで固定サイズを維持します。各方式のサイズは個別に保持されます。",
+			sizingScale: "カード全体に合わせる",
+			sizingFixed: "固定サイズ（旧方式）",
+			across: "横に並べるボタン数",
+			acrossDesc: "カードの幅にボタンを何個並べるかを指定し、各ボタンの幅を最小サイズまで調整します。高さも同様に各行に分配され、カードが低くなるとボタンも低くなります。配置変更モードで右下の角をドラッグするとボタンを2～3セル分の幅・高さに変更でき、半セル単位の調整も可能です。",
+			minSize: "ボタンの最小サイズ",
+			minSizeDesc: "ボタンの縮小を止めてスクロールに切り替える最小サイズ（ピクセル）。半セルのボタンはその半分まで縮小します。既定値は小さめでスクロールを抑えます。小さいカードでも操作しやすくするには値を上げてください。",
 		},
 		links: {
 			heading: "リンク",
-			autoShift: "Auto-shift tiles (beta)",
-			autoShiftDesc:
-				"When on, tiles shove each other aside as one is dragged (like phone " +
-				"widgets). Off by default — tiles are pure free-form and may overlap.",
+			autoShift: "タイルを自動移動（ベータ）",
+			autoShiftDesc: "オンの場合はスマートフォンのウィジェットのように、タイルをドラッグすると他のタイルが移動します。既定ではオフで、自由配置のためタイルが重なることがあります。",
 			labelPlaceholder: "ラベル",
 			iconPlaceholder: "アイコン",
-			pickCommand: "Pick command…",
-			targetUrl: "Target (URL)",
-			targetNote: "Target (note path)",
-			targetFolder: "Target (folder path)",
-			folderTarget: "Opening a folder button",
-			folderTargetDesc:
-				"In Hearth's folder browser, or in Obsidian's own file explorer in " +
-				"the sidebar.",
+			pickCommand: "コマンドを選択…",
+			targetUrl: "参照先（URL）",
+			targetNote: "参照先（ノートのパス）",
+			targetFolder: "参照先（フォルダのパス）",
+			folderTarget: "フォルダボタンの開き方",
+			folderTargetDesc: "Hearthのフォルダブラウザー、またはObsidianのサイドバーのファイルエクスプローラーで開きます。",
 			moveUp: "上へ移動",
 			moveDown: "下へ移動",
-			removeLink: "Remove link",
-			addLink: "Add link",
-			addCommand: "Add command",
-			buttonSize: "Button size",
-			buttonSizeDesc:
-				"Default size of the buttons. Resize one by dragging its bottom-right " +
-				"corner in arrange mode.",
+			removeLink: "リンクを削除",
+			addLink: "リンクを追加",
+			addCommand: "コマンドを追加",
+			buttonSize: "ボタンサイズ",
+			buttonSizeDesc: "ボタンの既定サイズ。配置変更モードで右下の角をドラッグすると個別に調整できます。",
 		},
 		templater: {
-			missing: "Templater isn't enabled",
-			missingDesc:
-				"This card creates notes by calling the Templater plugin — install and " +
-				"enable it, and these tiles start working. Nothing else here needs " +
-				"changing in the meantime.",
-			autoShift: "Auto-shift tiles (beta)",
-			autoShiftDesc:
-				"When on, tiles shove each other aside as one is dragged (like phone " +
-				"widgets). Off by default — tiles are pure free-form and may overlap.",
-			buttonSize: "Button size",
-			buttonSizeDesc:
-				"Default size of the tiles. Resize an individual tile by dragging its " +
-				"bottom-right corner.",
-			heading: "Templates",
+			missing: "Templaterが無効です",
+			missingDesc: "このカードはTemplaterプラグインを呼び出してノートを作成します。インストールして有効にするとタイルが動作します。それまでは他の設定を変更する必要はありません。",
+			autoShift: "タイルを自動移動（ベータ）",
+			autoShiftDesc: "オンの場合はスマートフォンのウィジェットのように、タイルをドラッグすると他のタイルが移動します。既定ではオフで、自由配置のためタイルが重なることがあります。",
+			buttonSize: "ボタンサイズ",
+			buttonSizeDesc: "タイルの既定サイズ。右下の角をドラッグして個別に調整できます。",
+			heading: "テンプレート",
 			labelPlaceholder: "ラベル",
 			pickTemplate: "テンプレートを選択…",
-			pickTemplateTooltip: "Choose the Templater template this tile runs",
-			pickFolderTooltip:
-				"Choose the folder the new note goes in. The vault root means “wherever " +
-				"Obsidian puts new notes”.",
+			pickTemplateTooltip: "このタイルで実行するTemplaterテンプレートを選択",
+			pickFolderTooltip: "新規ノートの保存先フォルダを選択。保管庫のルートはObsidianの新規ノートの保存先設定を意味します。",
 			filenamePlaceholder: "ファイル名",
-			filenameTooltip:
-				"Name for the new note, without the extension. {{date}}, {{date:FMT}}, " +
-				"{{time}}, {{time:FMT}} and {{prompt}} are substituted. Leave empty to " +
-				"let Templater name it.",
-			openOn: "Opens the new note — click to file it away silently instead",
-			openOff: "Files the new note away silently — click to open it instead",
-			removeTile: "Remove tile",
-			addTile: "Add a template",
-			tokensHelp:
-				"Filenames may use {{date}}, {{date:YYYY-MM}}, {{time}}, {{time:HH-mm}} " +
-				"and {{prompt}}, which asks you for the rest of the name before the note " +
-				"is made. Everything inside the template itself — <% tp.* %>, your user " +
-				"scripts, tp.system.prompt() — is Templater's own, and runs exactly as it " +
-				"does from Templater's command.",
+			filenameTooltip: "拡張子を除く新規ノートの名前。{{date}}、{{date:FMT}}、{{time}}、{{time:FMT}}、{{prompt}}が置換されます。空欄ならTemplaterが名前を決定します。",
+			openOn: "新規ノートを開きます。クリックすると開かずに保存する設定に切り替わります",
+			openOff: "新規ノートを開かずに保存します。クリックすると開く設定に切り替わります",
+			removeTile: "タイルを削除",
+			addTile: "テンプレートを追加",
+			tokensHelp: "ファイル名には{{date}}、{{date:YYYY-MM}}、{{time}}、{{time:HH-mm}}、{{prompt}}を使用できます。{{prompt}}は作成前に名前の入力を求めます。テンプレート内の<% tp.* %>、ユーザースクリプト、tp.system.prompt()などはTemplaterが処理し、Templaterのコマンドから実行した場合と同様に動作します。",
 			tokensHelpScoped: (folder: string) =>
 				`The picker lists the templates in “${folder}”, Templater's own template ` +
 				"folder. Filenames may use {{date}}, {{date:YYYY-MM}}, {{time}}, " +
@@ -2301,33 +2217,27 @@ export const ja: Translations = {
 		},
 		tasks: {
 			tabs: {
-				heading: "Tab rows",
-				headingDesc:
-					"Rows of tabs above the tasks. Each row filters what the rows above it " +
-					"left — pick a project in the first row, then a priority within that " +
-					"project in the second. The choice is remembered for this session only; " +
-					"switching a tab never rewrites your vault.",
-				add: "Add a row",
+				heading: "タブの行",
+				headingDesc: "タスクの上部に表示するタブの行です。各行は上の行で絞り込んだ結果をさらに絞り込みます。例えば1行目でプロジェクト、2行目でそのプロジェクト内の優先度を選択できます。選択状態は現在のセッション中のみ保持され、タブ切り替えで保管庫は書き換えられません。",
+				add: "行を追加",
 				addDesc: (count: number) => `A card can hold up to ${count} rows.`,
-				empty: "No tab rows. The card shows its tasks as it is.",
+				empty: "タブの行がありません。カードはタスクをそのまま表示します。",
 				untitled: (n: number) => `Row ${n}`,
-				facet: "Tabs are made of",
-				facetDesc:
-					"What each tab in this row reads. In auto mode only values the card's tasks carry " +
-					"get a tab; a fixed row shows exactly the values you list, even when none match.",
-				mode: "Which tabs",
-				modeDesc: "Every value the tasks carry, or only the ones you list — in your order.",
-				modeAuto: "Every value found",
-				modeFixed: "Only the values I list",
-				values: "Values",
-				valuesDesc: "Comma-separated, in tab order. For tags, a leading # is optional.",
+				facet: "タブの参照元",
+				facetDesc: "この行のタブが参照する項目。自動モードではカード内のタスクに存在する値だけをタブにし、固定行では一致するタスクがなくても指定した値を表示します。",
+				mode: "表示するタブ",
+				modeDesc: "タスクに含まれるすべての値、または指定した値のみを指定順に表示します。",
+				modeAuto: "検出したすべての値",
+				modeFixed: "指定した値のみ",
+				values: "値",
+				valuesDesc: "タブの順番にコンマ区切りで指定します。タグの先頭の#は省略できます。",
 				valuesPlaceholder: "work, home, side-project",
-				label: "Row caption",
-				labelDesc: "Shown before the tabs. Empty shows just the row's icon.",
-				labelPlaceholder: "Project",
-				other: "Add an “Other” tab",
-				otherDesc: "A last tab holding the tasks none of this row's tabs match.",
-				all: "Add an “All” tab",
+				label: "行のラベル",
+				labelDesc: "タブの前に表示します。空欄なら行のアイコンのみ表示します。",
+				labelPlaceholder: "プロジェクト",
+				other: "「その他」タブを追加",
+				otherDesc: "この行のどのタブにも一致しないタスクを表示する最後のタブです。",
+				all: "「すべて」タブを追加",
 				allDesc: "A first tab undoing this row's choice. Recommended.",
 				remove: "Remove this row",
 				moveUp: "上へ移動",
