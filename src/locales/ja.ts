@@ -626,102 +626,101 @@ export const ja: Translations = {
 			name: "名前",
 			mode: "ダッシュボードの種類",
 			modeDesc:
-				"A board of Hearth cards, a single Hearth card filling the whole board, or the whole board given over to one plugin's view. Switching type keeps this board's cards — switch back and they return.",
+				"複数のHearthカード、ダッシュボード全体に表示する単一カード、またはプラグインビューのいずれかを選択します。種類を切り替えても既存のカードは保持され、元に戻すと再表示されます。",
 			modeOptions: {
 				cards: "カード",
 				single: "単一カード",
 				plugin: "プラグインビュー",
 			},
 			modePickViewHint:
-				"This board has no view yet — choose one on the Plugin view tab.",
-			modePickCardHint: "This board has no card yet — add one on the Card tab.",
+				"このダッシュボードにはビューがありません。「プラグインビュー」タブで選択してください。",
+			modePickCardHint: "このダッシュボードにはカードがありません。「カード」タブで追加してください。",
 			singleCard: "カード",
 			singleCardDesc:
-				"Which of this board's cards fills it. The others stay on the board and come back if it is switched back to cards.",
+				"ダッシュボード全体に表示するカードを選択します。他のカードは保持され、複数カードの表示に戻すと再表示されます。",
 			singleCardEdit: "カードを編集",
 			singleCardAdd: "新規カードを追加",
 			pluginViewType: "ビュー",
 			pluginViewTypeDesc:
-				"Which registered view fills this board. The list is every view the app has right now, so it follows which plugins are enabled.",
+				"ダッシュボード全体に表示する登録済みビューを選択します。一覧には現在利用可能なすべてのビューが表示され、有効なプラグインに応じて変わります。",
 			pluginViewTypeNone: "ビューを選択…",
 			pluginViewFile: "ファイル",
 			pluginViewFileDesc:
-				"Open the view on a specific file — a Canvas, an Excalidraw drawing. Leave empty to host the view on its own.",
+				"CanvasやExcalidraw図面など、特定のファイルをビューで開きます。空欄にするとビュー自体を表示します。",
 			pluginViewFileRequiredDesc:
-				"This view needs a file to show. Pick the note, PDF or image this board opens.",
+				"このビューの表示にはファイルが必要です。ダッシュボードで開くノート、PDF、画像を選択してください。",
 			pluginViewHideHeader: "ビュー固有のヘッダーを非表示",
 			pluginViewHideHeaderDesc:
-				"Drop the hosted view's breadcrumbs, back/forward arrows and kebab menu. Its own toolbars and tabs are untouched.",
+				"埋め込んだビューのパンくずリスト、戻る・進むボタン、その他メニューを非表示にします。ビュー固有のツールバーやタブはそのままです。",
 			pluginViewKeepMounted: "バックグラウンドで実行を継続",
 			pluginViewKeepMountedDesc:
-				"Stay loaded while another dashboard is showing, so coming back is instant instead of a reload. Turn off for a heavy plugin you'd rather not leave running. Only a few boards are ever kept loaded at once.",
+				"他のダッシュボードを表示中も読み込んだ状態を維持し、戻ったときに再読み込みせず表示します。処理負荷の高いプラグインではオフにしてください。同時に保持するダッシュボードの数は制限されています。",
 			pluginViewFocusable: "ビューへのフォーカスを許可（実験的機能）",
 			pluginViewFocusableDesc:
-				"Make this the active pane while you're working in it, so the plugin's own commands and hotkeys find it. Obsidian also opens notes into the active pane, so a link you click may replace the view until you switch boards.",
+				"操作中はこのビューをアクティブなペインにし、プラグイン固有のコマンドやホットキーを使用できるようにします。Obsidianはアクティブなペインにノートを開くため、リンクをクリックするとダッシュボードを切り替えるまでビューが置き換わる場合があります。",
 			pluginViewPerfNote:
-				"A hosted view is the plugin doing its full job, not a preview of it — it costs what opening that plugin costs. Views that are slow in their own tab are slow here too.",
+				"埋め込みビューはプレビューではなくプラグインの機能をそのまま実行するため、通常のタブで開く場合と同じ負荷がかかります。元のタブで動作が遅いビューはここでも遅くなります。",
 			switcherIcon: "切り替えアイコン",
 			switcherIconDesc:
-				"An emoji or short text shown on the switcher button. Empty = number.",
+				"切り替えボタンに表示する絵文字または短い文字列です。空欄なら番号を表示します。",
 			switcherLucide: "切り替え用Lucideアイコン",
 			switcherLucideDesc:
-				"A Lucide icon (e.g. “home”, “star”, “layout-dashboard”) — browse the set, or type an id. Takes precedence over the emoji above.",
+				"Lucideアイコン（例：「home」「star」「layout-dashboard」）。一覧から選択するかIDを入力します。上の絵文字より優先されます。",
 			linkedWorkspace: "連携ワークスペース",
 			linkedWorkspaceDesc:
-				"Auto-switch to this dashboard when this workspace loads. Requires the core Workspaces plugin.",
+				"指定したワークスペースを読み込むと、自動的にこのダッシュボードに切り替えます。コアプラグインのワークスペースが必要です。",
 			linkedWorkspaceNone: "なし",
 			mobileDefault: "モバイルでの既定値",
 			mobileDefaultDesc:
-				"Open this dashboard when Hearth loads on a phone or tablet. Only one board can be the mobile default; enabling this clears it on the others.",
+				"スマートフォンやタブレットでHearthを読み込む際にこのダッシュボードを開きます。モバイルの既定ダッシュボードは1つだけで、有効にすると他のダッシュボードの指定が解除されます。",
 			titleVisibility: "タイトルの表示",
 			titleVisibilityDesc:
-				"Show or hide only the title block for this dashboard. Overrides the global setting.",
+				"このダッシュボードのタイトル部分だけを表示・非表示にします。全体設定を上書きします。",
 			titleVisibilityDefault: (state: string) => `全体の既定値を使用（${state}）`,
 			searchVisibility: "検索バーの表示",
 			searchVisibilityDesc:
-				"Show or hide the search and command bar with its results and filter buttons on this dashboard. Overrides the global setting.",
+				"このダッシュボードの検索・コマンドバー、検索結果、フィルターボタンを表示・非表示にします。全体設定を上書きします。",
 			searchVisibilityShow: "検索バーを表示",
 			searchVisibilityHide: "検索バーを非表示",
 			searchPlaceholder: "検索欄のプレースホルダー",
 			searchPlaceholderDesc:
-				"The greyed-out text in this board's search field. Leave the field empty for the built-in wording.",
+				"このダッシュボードの検索欄に薄く表示する案内文。空欄なら既定の文言を使用します。",
 			newNoteButton: "検索欄の横のボタン",
 			newNoteButtonDesc:
-				"Show or hide the button next to this board's search field.",
+				"このダッシュボードの検索欄の横にあるボタンを表示・非表示にします。",
 			newNoteButtonStateOn: "表示",
 			newNoteButtonStateOff: "非表示",
 			newNoteButtonMode: "ボタンの動作",
 			newNoteButtonModeDesc:
-				"Make a new note, or web-search whatever is typed in the search field.",
+				"新規ノートを作成するか、検索欄の入力内容でウェブ検索します。",
 			newNoteButtonModeOptions: {
 				newNote: "新規ノート",
 				searchOnline: "ウェブ検索",
 			},
 			newNoteButtonLabel: "ボタンのラベル",
 			newNoteButtonLabelDesc:
-				"The text on that button on this board. Leave it empty for the built-in wording.",
+				"このダッシュボードのボタンに表示する文字列です。空欄なら既定の文言を使用します。",
 			hiddenFilters: "フィルターボタン",
 			hiddenFiltersDesc:
-				"Choose which file-type chips this board shows under the search bar, instead of following the vault-wide choice.",
+				"保管庫全体の設定に従う代わりに、このダッシュボードの検索バー下に表示するファイル種類のフィルターを選択します。",
 			hiddenFiltersFollowing: (count: number) =>
 				count === 0
 					? "Following the vault, which hides none."
 					: `Following the vault, which hides ${count}.`,
 			strictFilters: "指定した種類のみ",
 			strictFiltersDesc:
-				"Search only the file types whose chips this board shows. Following the " +
-				"vault keeps this board in step with Settings → Search.",
+				"このダッシュボードでフィルターが表示されているファイル種類のみ検索します。保管庫全体の設定に従う場合は、設定 → 検索と連動します。",
 			strictFiltersOptionOn: "フィルターに表示された種類のみ",
 			strictFiltersOptionOff: "すべての種類",
 			strictFiltersStateOn: "フィルターに表示された種類のみ",
 			strictFiltersStateOff: "すべての種類",
 			hiddenInstant: "即時回答",
-			hiddenInstantDesc: "Switch answers off for this board's search bars. Answers off vault-wide stay off.",
-			hiddenInstantOffVault: "Switched off vault-wide in Settings → Search.",
-			hiddenInstantVaultOff: "Instant answers are switched off vault-wide in Settings → Search.",
+			hiddenInstantDesc: "このダッシュボードの検索バーの即時回答を個別に無効化します。保管庫全体で無効な回答は有効になりません。",
+			hiddenInstantOffVault: "設定 → 検索で保管庫全体に対して無効化されています。",
+			hiddenInstantVaultOff: "即時回答は設定 → 検索で保管庫全体に対して無効化されています。",
 			stackOnNarrow: "狭い画面では縦に並べる",
 			stackOnNarrowDesc:
-				"Reflow this board into one full-width column once the pane is too narrow for the free-form layout — a phone, or a narrow split.",
+				"スマートフォンや狭い分割ペインなど、自由配置に必要な幅が不足した場合は全幅の1列に並べ替えます。",
 			stackOnNarrowStateOn: "縦に並べる",
 			stackOnNarrowStateOff: "レイアウトを維持",
 			stackOnNarrowOptionOn: "1列に並べる",
@@ -729,10 +728,10 @@ export const ja: Translations = {
 			narrowWidth: "狭い画面と判定する幅",
 			arrangeVisibility: "配置変更ボタン",
 			arrangeVisibilityDesc:
-				"Whether the Arrange button stays visible on this board or fades in on hover.",
+				"配置変更ボタンを常に表示するか、ホバー時に表示するかを設定します。",
 			switcherVisibility: "ダッシュボード切り替え",
 			switcherVisibilityDesc:
-				"Whether the dashboard switcher stays visible while this board is showing, or fades in on hover.",
+				"このダッシュボードの表示中に切り替えボタンを常に表示するか、ホバー時に表示するかを設定します。",
 			chromeOptions: {
 				always: "常に表示",
 				hover: "ホバー時に表示",
@@ -743,7 +742,7 @@ export const ja: Translations = {
 			},
 			skyAnimate: "空のアニメーション",
 			skyAnimateDesc:
-				"Let this board's painted weather drift, fall and twinkle. The performance tier and the reader's reduced-motion setting can still hold it still.",
+				"天気の背景に雲の移動、雨、星の明滅などのアニメーションを表示します。パフォーマンス設定やOSの視覚効果を減らす設定によって無効になる場合があります。",
 			skyAnimateStateOn: "アニメーションあり",
 			skyAnimateStateOff: "静止",
 			skyAnimateOptionOn: "アニメーション",
@@ -882,7 +881,7 @@ export const ja: Translations = {
 		/** One line per category, shown on its index row and again at the top of
 		 * its page: what a reader will find if they open it. */
 		tabDescs: {
-			appearance: "Design, title, title icon, background, and low power mode.",
+			appearance: "デザイン、タイトル、タイトルアイコン、背景、省電力モード。",
 			search: "検索バーと検索結果の設定。",
 			dashboard: "グリッド、カードの外観、操作項目の設定。",
 			behaviour: "起動、ノートの開き方、プライバシー設定。",
@@ -895,7 +894,7 @@ export const ja: Translations = {
 		 * single failing section can no longer blank the whole settings pane. */
 		sectionError: (name: string) => `The "${name}" section couldn't be shown.`,
 		sectionErrorHint:
-			"Open the developer console (Cmd/Ctrl+Option+I) to see the error, then please report it on GitHub. The other settings are unaffected.",
+			"開発者コンソール（Cmd/Ctrl+Option+I）を開いてエラーを確認し、GitHubで報告してください。他の設定への影響はありません。",
 		/** Category ribbon at the top of the settings tab. */
 		tabs: {
 			appearance: "外観",
@@ -911,10 +910,10 @@ export const ja: Translations = {
 		sections: {
 			performance: "パフォーマンス",
 			performanceDesc:
-				"How much of the decoration to pay for. Trade visual effects for battery life and smoothness on slower hardware.",
+				"視覚効果の描画負荷を調整します。バッテリー駆動時間の延長や低速な端末での動作改善を優先できます。",
 			home: "ホーム",
 			homeDesc:
-				"Title, title and tab icons, search visibility and overall content width.",
+				"タイトル、タイトル・タブのアイコン、検索の表示、コンテンツ全体の幅。",
 			searchBar: "検索バー",
 			searchBarDesc: "検索欄の外観と動作。",
 			grid: "グリッドと間隔",
@@ -923,46 +922,40 @@ export const ja: Translations = {
 			dashboardControlsDesc: "ダッシュボードの操作項目の表示設定。",
 			cardSurface: "カードの外観",
 			cardSurfaceDesc:
-				"Transparency and frosted-glass blur applied to every card.",
+				"すべてのカードに適用する透明度とすりガラス効果。",
 			startup: "起動とタブ",
 			startupDesc: "ホームビューを開くタイミングと場所。",
 			opening: "ノートを開く動作",
 			openingDesc: "Hearthでクリックしたノートを開く場所。",
 			mobileMode: "レイアウト",
 			mobileModeDesc:
-				"How the board is laid out when the screen is too narrow for its own layout.",
+				"画面幅が元のレイアウトに対して不足している場合の配置方法。",
 			privacy: "プライバシーとネットワーク",
-			privacyDesc: "Control the outbound requests Hearth is allowed to make.",
+			privacyDesc: "Hearthから許可する外部通信を制御します。",
 		},
 		about: {
 			heading: "Hearthについて",
 			headingDesc: "プロジェクトのリンク、サポート、バージョン情報。",
 			setup: "Hearthを設定",
 			setupDesc:
-				"Answer a few questions about how you work and what's installed, and Hearth " +
-				"builds a dashboard to match. It's added as a new board — nothing you " +
-				"already have is changed.",
+				"作業スタイルやインストール済みのプラグインについての質問に答えると、Hearthが適したダッシュボードを作成します。新規ダッシュボードとして追加され、既存の設定は変更されません。",
 			setupAgain: "ダッシュボードを作成",
 			setupAgainDesc:
-				"Run the setup wizard again to generate another dashboard. It's always " +
-				"added as a new board, so your existing dashboards are never touched — " +
-				"and everything it sets lands on that one board, not on your vault-wide " +
-				"settings.",
+				"初期設定ウィザードを再実行して別のダッシュボードを作成します。常に新規ダッシュボードとして追加するため既存のダッシュボードは変更されません。設定はそのダッシュボードにのみ適用され、保管庫全体の設定には影響しません。",
 			setupButton: "設定を開始",
 			whatsNew: "新機能",
 			whatsNewDesc: "現在および過去のバージョンのリリースノートを表示します。",
 			whatsNewButton: "変更履歴を表示",
 			github: "GitHubリポジトリ",
-			githubDesc: "Browse the source, star the project, or read the changelog.",
+			githubDesc: "ソースコードや変更履歴を参照したり、プロジェクトにスターを付けたりできます。",
 			githubButton: "GitHubを開く",
 			reportIssue: "問題を報告",
 			reportIssueDesc:
-				"Hit a bug or have a feature idea? Open an issue on GitHub.",
+				"不具合や機能の提案がある場合はGitHubでIssueを作成してください。",
 			reportIssueButton: "問題を報告",
 			kofi: "Hearthを支援",
 			kofiDesc:
-				"Hearth is free and always will be. If it's earned a spot on your home " +
-				"screen, you can leave a tip — completely optional, no features are locked.",
+				"Hearthは今後も無料で利用できます。ホーム画面で役立っている場合は、任意で寄付できます。寄付の有無による機能制限はありません。",
 			/** Shared by every surface that shows the tip button: this row, the
 			 * "What's new" dialog and the card picker's request page. */
 			kofiButton: "Ko-fiで支援",
@@ -971,30 +964,23 @@ export const ja: Translations = {
 		},
 		appearance: {
 			heading: "外観",
-			headingDesc: "Title, title icon, search bar and overall content width.",
+			headingDesc: "タイトル、タイトルアイコン、検索バー、コンテンツ全体の幅。",
 			showTitle: "タイトルを表示",
 			showTitleDesc: "上部に大きなタイトルとアイコンを表示します。",
 			showSearch: "検索セクションを表示",
 			showSearchDesc:
-				"Display the search and command bar with its results and filter buttons. " +
-				"Individual dashboards can override this in their settings.",
+				"検索・コマンドバー、検索結果、フィルターボタンを表示します。ダッシュボードごとの設定で上書きできます。",
 			title: "タイトル",
 			titleDesc: "ホームビュー上部に表示する見出しです。",
 			titleIcon: "タイトルアイコン",
 			titleIconDesc:
-				"The mark drawn next to the title. It takes any of: a Lucide icon id " +
-				"(browse the set with the 🔍 button), an emoji or a couple of " +
-				"characters, the vault path of an image (📷 button), or the URL of an " +
-				"image on the web. Leave it empty for the Hearth crystal. Each " +
-				"dashboard can override it in its own settings.",
+				"タイトル横に表示するマークです。LucideアイコンID（検索ボタンから選択可能）、絵文字や短い文字列、保管庫内の画像パス（画像ボタンで選択可能）、ウェブ画像のURLを指定できます。空欄ならHearthのクリスタルを表示します。ダッシュボードごとに上書きできます。",
 			tabIcon: "タブアイコン",
 			tabIconDesc:
-				"A Lucide icon for Hearth's tab header and ribbon button, in place of " +
-				"the Hearth crystal. Browse the set or type an id; leave empty for the crystal.",
+				"Hearthのタブヘッダーとリボンボタンに表示するLucideアイコンです。一覧から選ぶかIDを入力してください。空欄ならクリスタルを表示します。",
 			themeColorTarget: "テーマのアイコン色を使用",
 			themeColorTargetDesc:
-				"Draw the crystal icon and/or the title text in your theme's icon " +
-				"color instead of the default purple crystal and normal text.",
+				"既定の紫色のクリスタルと通常の文字色の代わりに、クリスタルアイコンやタイトルをテーマのアイコン色で表示します。",
 			themeColorNone: "オフ",
 			themeColorIcon: "アイコン",
 			themeColorTitle: "タイトル",
@@ -1002,149 +988,108 @@ export const ja: Translations = {
 			searchPlaceholder: "検索欄のプレースホルダー",
 			searchInstantAnswers: "即時回答",
 			searchInstantAnswersDesc:
-				"Answer the query itself above the notes — a sum, a currency, a stock, " +
-				"the weather, a Wikipedia summary and more. Choose which answers below. " +
-				"Online answers are fetched only for queries that ask for them.",
+				"ノートの検索結果の上に計算、為替、株価、天気、Wikipediaの要約などの回答を表示します。利用する回答を下で選択できます。オンラインの回答は必要な検索語が入力された場合のみ取得します。",
 			searchTips: "検索のヒント",
 			searchTipsDesc: "検索バーで利用できる機能と入力例です。",
 			searchTipsButton: "表示",
 			searchContents: "ノート本文を検索",
 			searchContentsDesc:
-				"Also match text inside note bodies, not just names, tags and " +
-				"properties. Body matches appear after name matches with a snippet.",
+				"名前、タグ、プロパティに加えてノート本文も検索します。本文に一致する項目は名前の一致結果の後に抜粋付きで表示されます。",
 			searchScrollToMatch: "検索結果の一致箇所へ移動",
 			searchScrollToMatchDesc:
-				"When opening a note from search results, jump to the first match " +
-				"in the note body and highlight it.",
+				"検索結果からノートを開く際に、本文内の最初の一致箇所に移動して強調表示します。",
 			searchEngine: "検索エンジン",
 			searchEngineDesc:
-				"Which engine powers the search bar. Quick switcher matches the way " +
-				"Obsidian’s Quick switcher does: files only, aliases included. " +
-				"Omnisearch requires the Omnisearch community plugin to be installed " +
-				"and enabled.",
+				"検索バーで使用する検索エンジンです。クイックスイッチャーはObsidianのクイックスイッチャーと同様にファイル（エイリアスを含む）のみ検索します。Omnisearchを使用するにはコミュニティプラグインのインストールと有効化が必要です。",
 			searchEngineBuiltin: "Hearth（内蔵）",
 			searchEngineOmnisearch: "Omnisearch",
 			searchEngineQuickSwitcher: "クイックスイッチャー",
 			numberFormat: "数値の表示形式",
-			numberFormatDesc: "How numbers are written in the calculator card and in the search bars' answers: 1,234.5 keeps a dot decimal, 1 234,5 a comma. A calculator card can choose its own.",
+			numberFormatDesc: "計算機カードや検索バーの回答における数値の表示形式です。1,234.5は小数点、1 234,5は小数コンマを使用します。計算機カードでは個別に設定できます。",
 			numberFormatDot: "1,234.5（小数点）",
 			numberFormatComma: "1 234,5（小数コンマ）",
 			omnisearchMissing:
-				"Omnisearch isn’t installed or enabled. Install and enable it, " +
-				"then select it again.",
+				"Omnisearchがインストールされていないか、無効です。インストールして有効にした後、再度選択してください。",
 			omnisearchInstallLink: "コミュニティプラグインでOmnisearchを開く",
 			showNewNoteButton: "「新規ノート」ボタンを表示",
 			showNewNoteButtonDesc: "検索欄の横にアクションボタンを表示します。",
 			newNoteButtonMode: "検索バーのボタン",
 			newNoteButtonModeDesc:
-				"What the button beside the search bar does: create a new note, or " +
-				"search the web for the current search-field contents.",
+				"検索バー横のボタンの動作です。新規ノートを作成するか、検索欄の現在の内容でウェブ検索します。",
 			newNoteButtonModeNewNote: "新規ノート",
 			newNoteButtonModeSearchOnline: "ウェブ検索",
 			webSearchEngine: "ウェブ検索エンジン",
 			webSearchEngineDesc:
-				"Which engine the “Search online” button opens. The arrow beside " +
-				"the button searches with any of the others for one query, without " +
-				"changing this choice.",
+				"「ウェブ検索」ボタンで開く検索エンジンです。ボタン横の矢印から、設定を変更せずに1回だけ別の検索エンジンを利用できます。",
 			newNoteHeading: "「新規ノート」ボタン",
 			newNoteHeadingDesc:
-				"What the button makes, and where. The same settings drive the " +
-				"button beside the search bar, the one on a search-bar card, and " +
-				"Hearth’s “Create new note” command.",
+				"ボタンで作成するノートの内容と保存先です。検索バー横のボタン、検索バーカードのボタン、Hearthの「新規ノートを作成」コマンドで共通の設定を使用します。",
 			newNoteButtonLabel: "ボタンのテキスト",
 			newNoteButtonLabelDesc:
-				"Text on the button. Leave empty for “New note”.",
+				"ボタンに表示する文字列です。空欄の場合は「新規ノート」と表示します。",
 			newNoteTemplate: "テンプレート",
 			newNoteTemplateDesc:
-				"Make the note from a Templater template instead of a blank one. " +
-				"Templater does the templating — your user scripts, " +
-				"tp.system.prompt() dialogs and cursor placement all behave as they " +
-				"do from its own command.",
+				"空のノートではなくTemplaterのテンプレートから作成します。テンプレートの処理はTemplaterが行うため、ユーザースクリプト、tp.system.prompt()のダイアログ、カーソル配置はTemplater自身のコマンドと同様に動作します。",
 			newNoteTemplateNone: "空のノート",
 			newNoteTemplatePick: "テンプレートを選択…",
 			newNoteTemplateClear: "空のノートを使用",
 			newNoteTemplaterMissing:
-				"Templater isn’t enabled. Install and enable it to use a template " +
-				"here; until then the button makes a blank note.",
+				"Templaterが無効です。テンプレートを使用するにはインストールして有効にしてください。それまではボタンで空のノートを作成します。",
 			newNoteFolder: "保存場所",
 			newNoteFolderDesc:
-				"Folder the new note goes in, created if it doesn’t exist yet. " +
-				"“Default location” means wherever Obsidian puts new notes.",
+				"新規ノートの保存先フォルダです。存在しなければ作成します。「既定の場所」はObsidianで設定された新規ノートの保存先です。",
 			newNoteFolderClear: "既定の場所を使用",
 			newNoteFilename: "ファイル名",
 			newNoteFilenameDesc:
-				"Name for the new note, without the extension. {{date}}, " +
-				"{{date:FMT}}, {{time}}, {{time:FMT}} and {{prompt}} are " +
-				"substituted — {{prompt}} asks you for the name on each click. " +
-				"Leave empty for “Untitled”.",
+				"拡張子を除いた新規ノートの名前です。{{date}}、{{date:FMT}}、{{time}}、{{time:FMT}}、{{prompt}} が置換されます。{{prompt}} はクリックのたびに名前の入力を求めます。空欄なら「無題」となります。",
 			newNoteFilenamePlaceholder: "無題",
 			newNoteDestination: (destination: string) => `${destination} を作成`,
 			contentWidth: "コンテンツ幅",
 			contentWidthDesc:
-				"The widest the home content may grow, in pixels. It is a ceiling, " +
-				"not a width — the content still shrinks to fit a narrower pane.",
+				"ホームコンテンツの最大幅（ピクセル）。固定幅ではなく上限です。狭いペインでは幅に合わせて縮小します。",
 			fullWidth: "全幅",
 			fullWidthDesc:
-				"Let the content fill the pane instead of stopping at the width " +
-				"below. Cards keep their proportions as the pane widens, but text " +
-				"does not grow with them, so a very wide board reads sparser.",
+				"下の最大幅で制限せず、コンテンツをペイン全体に表示します。幅が広がってもカードの縦横比は維持されますが、文字サイズは変わらないため、非常に広いダッシュボードでは余白が増えます。",
 		},
 		performance: {
 			tier: "パフォーマンス設定",
 			tierDesc:
-				"Each step down drops the next most expensive thing the board does. " +
-				"Nothing below is overwritten — your settings come back exactly as " +
-				"they were when you move back up.",
+				"段階を下げるたびに、処理負荷の高い機能から順に軽量化します。下の設定値は変更されず、段階を戻すと元の設定が復元されます。",
 			tierFull: "最大品質 — すべて有効",
 			tierBalanced: "バランス — 空の描画を軽量化",
 			tierReduced: "軽量 — アニメーションなし",
 			tierMinimal: "最小 — シンプルな静止画面",
 			/** One line per tier, shown under the dropdown for the selected one. */
 			tierFullDesc:
-				"Every effect at full strength. The painted weather sky is the most " +
-				"expensive thing here: if the board is warming up your machine, this " +
-				"is the setting to step down.",
+				"すべての効果を最大品質で表示します。天気の空の描画が最も負荷が高いため、端末が発熱する場合は設定を下げてください。",
 			tierBalancedDesc:
-				"The painted sky is drawn at half density — fewer raindrops, stars, " +
-				"clouds and wisps of fog. Nothing is switched off and nothing stops " +
-				"moving; there is simply less of it, for about a third less work.",
+				"空の描画密度を半分にし、雨粒、星、雲、霧の量を減らします。機能や動きは停止せず、描画量を減らすことで処理負荷を約3分の1軽減します。",
 			tierReducedDesc:
-				"Nothing on the board moves, and the frosted glass behind cards is " +
-				"off. Your wallpaper stays, cards stay translucent, and every card " +
-				"still refreshes on its timer — the board just holds still.",
+				"ダッシュボード上の動きを停止し、カードのすりガラス効果を無効にします。壁紙とカードの半透明表示は維持され、カードはタイマーに従って更新されます。",
 			tierMinimalDesc:
-				"The frugal end: a flat colour instead of the wallpaper, opaque " +
-				"cards, no motion, and no card refreshing itself on a timer.",
+				"最も軽量な設定です。壁紙の代わりに単色背景を使用し、カードは不透明、動きやタイマーによるカードの自動更新はありません。",
 			pauseWhenUnfocused: "Obsidianが前面にないときはアニメーションを停止",
 			pauseWhenUnfocusedDesc:
-				"Hold every animation while you are working in another app or " +
-				"another window. A Hearth tab hidden behind another tab already " +
-				"costs nothing; this covers a visible board in a window you are not " +
-				"using — beside a browser, or on a second screen. Turn it off if you " +
-				"keep the dashboard running on a second display.",
+				"別のアプリやウィンドウで作業中はすべてのアニメーションを停止します。他のタブの背後にあるHearthタブはすでに処理を停止しています。この設定はブラウザーの横や別画面など、非アクティブなウィンドウで見えているダッシュボードに適用されます。別ディスプレイで動かし続ける場合はオフにしてください。",
 			color: "最小モードの背景",
 			colorDesc:
-				"The flat colour shown behind the home view on the minimal tier. " +
-				"Any CSS colour, e.g. #4a4459.",
+				"最小設定でホームビューの背後に表示する単色の背景です。任意のCSS色（例：#4a4459）を指定できます。",
 			/** Bullet list of what the selected tier changes, shown under the dropdown. */
 			effects: "この設定では：",
-			effectSkyHalf: "the painted weather sky is drawn at half density",
-			effectBackground: "the background is a flat colour — no image, GIF, opacity layer or blur",
-			effectOpaque: "cards are opaque rather than translucent",
-			effectFrost: "no frosted-glass blur behind cards",
-			effectMotion: "transitions, hover lifts, shadows and animations are off",
+			effectSkyHalf: "天気の空の描画密度が半分になる",
+			effectBackground: "背景が単色になる（画像、GIF、透明度レイヤー、ぼかしなし）",
+			effectOpaque: "カードが半透明ではなく不透明になる",
+			effectFrost: "カードの背後のすりガラス効果なし",
+			effectMotion: "切り替え効果、ホバー時の浮き上がり、影、アニメーションが無効になる",
 			effectRefresh:
-				"web, RSS, calendar-subscription and Jira cards stop refreshing on a timer (manual refresh still works)",
-			effectLiveRefresh: "the dashboard stops rebuilding itself on vault changes",
-			effectClock: "clock cards drop seconds and the sweeping second hand",
-			effectSlideshow: "slideshow cards hold one picture instead of rotating",
+				"ウェブ、RSS、購読カレンダー、Jiraカードのタイマー更新を停止する（手動更新は可能）",
+			effectLiveRefresh: "保管庫の変更時にダッシュボードを自動再構築しない",
+			effectClock: "時計カードの秒表示と連続的な秒針の動きを省略する",
+			effectSlideshow: "スライドショーカードは切り替えず1枚の画像を表示する",
 			/** Shown beside the card blur when Obsidian's translucent window is on
 			 * and the blur is therefore being withheld (#272). */
 			vibrancyFrost:
-				"Frosted glass is off while Obsidian's Translucent window is on: a " +
-				"blur and macOS vibrancy re-blend the whole window against each " +
-				"other, which flickers the tab bar. Your blur setting is kept and " +
-				"comes back as soon as you turn the translucent window off.",
+				"Obsidianの半透明ウィンドウがオンの間はすりガラス効果を無効にします。ぼかしとmacOSの半透明効果がウィンドウ全体で重なり、タブバーがちらつくためです。ぼかしの設定値は保持され、半透明ウィンドウをオフにすると復元されます。",
 			/** Shown in the sections whose settings the tier currently overrides. */
 			overridden:
 				"The performance tier overrides these right now. They are kept as " +
@@ -2560,7 +2505,7 @@ export const ja: Translations = {
 			instantAnswersDesc:
 				"Switch answers off for this search bar. Answers off on the board or vault-wide stay off here.",
 			instantAnswerOff: "Switched off on this board or vault-wide.",
-			instantAnswersVaultOff: "Instant answers are switched off vault-wide in Settings → Search.",
+			instantAnswersVaultOff: "即時回答は設定 → 検索で保管庫全体に対して無効化されています。",
 			button: "Button",
 			buttonDesc:
 				"An action button beside the field: create a new note, or search the " +
