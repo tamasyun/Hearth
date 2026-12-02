@@ -482,3 +482,29 @@ describe("search tips", () => {
 		}
 	});
 });
+
+
+describe("detectInstant — Japanese", () => {
+	it("recognizes Japanese search phrases", () => {
+		expect(detectInstant("東京の時刻", ZONES)).toMatchObject({ kind: "time", zone: "Asia/Tokyo" });
+		expect(detectInstant("ロンドンの時刻", ZONES)).toMatchObject({ kind: "time", zone: "Europe/London" });
+		expect(detectInstant("那覇の天気予報")).toEqual({ kind: "weather", place: "那覇" });
+		expect(detectInstant("Appleの株価")).toMatchObject({ kind: "market", query: "Apple" });
+		expect(detectInstant("ウィキペディア:琉球大学")).toEqual({ kind: "wiki", query: "琉球大学", lang: "ja" });
+		expect(detectInstant("100米ドルを日本円に換算")).toMatchObject({ kind: "currency", from: "usd", to: "jpy" });
+		expect(detectInstant("20ユーロを円に換算")).toMatchObject({ kind: "currency", from: "eur", to: "jpy" });
+		expect(detectInstant("10 km を mi に変換")?.kind).toBe("calc");
+		expect(detectInstant("計算: 1+2")?.kind).toBe("calc");
+		expect(detectInstant("コイントス")).toEqual({ kind: "coin" });
+		expect(detectInstant("サイコロを振る")).toEqual({ kind: "dice", count: 1, sides: 6 });
+		expect(detectInstant("サイコロ 2d6")).toEqual({ kind: "dice", count: 2, sides: 6 });
+		expect(detectInstant("乱数 1〜10")).toEqual({ kind: "random", min: 1, max: 10 });
+		expect(detectInstant("2026年12月24日まであと何日")).toMatchObject({ kind: "date", date: "2026-12-24", count: "until" });
+		expect(detectInstant("2026-07-01から何日")).toMatchObject({ kind: "date", date: "2026-07-01", count: "since" });
+		expect(detectInstant("今日 + 45日")?.kind).toBe("date");
+		expect(detectInstant("来週金曜日")?.kind).toBe("date");
+	});
+	it("leaves ordinary Japanese note titles alone", () => {
+		for (const title of ["授業ノート", "会議の記録", "東京旅行", "天気予報", "株価", "2026年12月24日", "日本円", "読書の時間"]) expect(detectInstant(title, ZONES), title).toBeNull();
+	});
+});

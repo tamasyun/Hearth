@@ -603,6 +603,8 @@ function normalizeCurrencySymbols(input: string): string {
 function normalizeConnectors(input: string): string {
 	return input
 		.replace(/\s*(?:[兑兌][换換]成|[换換]算成|[转轉][换換]成|[兑兌][换換][为為]|[换換]成|[兑兌]成|[转轉]成|[兑兌][换換]|等[于於]多少|是多少)\s*/g, " to ")
+		.replace(/\s*(?:を\s*|から\s*)(?=[\p{L}°µ])/gu, " to ")
+		.replace(/\s*(?:に換算|に変換)(?:して)?[?？]?\s*$/, "")
 		.replace(/\s+(?:nach|en)\s+/gi, " to ")
 		.trim();
 }
@@ -611,6 +613,8 @@ function normalizeConnectors(input: string): string {
 function stripFiller(input: string): string {
 	let s = normalizeConnectors(input.trim());
 	s = s.replace(/^\s*(what\s+is|whats|what's|calculate|compute|convert|how\s+much\s+is|evaluate|combien\s+(?:font|fait|vaut|valent)|convertir|calculer)\s+/i, "");
+	s = s.replace(/^(?:計算して[:：]?\s*|計算[:：]\s*)/, "");
+	s = s.replace(/(?:は何|はいくつ)[?？]?\s*$/, "");
 	s = s.replace(/^=\s*/, "");
 	s = s.replace(/[=?]+\s*$/, "");
 	return s.trim();
@@ -811,7 +815,7 @@ function extractTrailingUnit(
 	// Match a trailing unit token as the candidate unit. The token must start
 	// with a letter/symbol (so a bare number isn't mistaken for a unit) but may
 	// carry trailing digits/superscripts so area aliases (m2, ft2, m², cm3) match.
-	const m = /^(.*?)([a-zµπ°\p{Script=Han}][a-z0-9µπ°/²³\p{Script=Han}]*)\s*$/iu.exec(trimmed);
+	const m = /^(.*?)([a-zµπ°\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}][a-z0-9µπ°/²³ー\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]*)\s*$/iu.exec(trimmed);
 	if (!m) return null;
 	const unitRaw = m[2];
 	const exprPart = m[1].trim();
