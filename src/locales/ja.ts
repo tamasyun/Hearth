@@ -258,9 +258,9 @@ export const ja: Translations = {
 		},
 		/** The heading at the top of each step. */
 		stepTitles: {
-			purpose: "What's your vault for?",
-			look: "Pick a look",
-			finish: "Here's your home screen",
+			purpose: "保管庫を何に使いますか？",
+			look: "外観を選択",
+			finish: "ホーム画面のプレビュー",
 		},
 		/** The line under each heading. */
 		stepDescs: {
@@ -273,28 +273,28 @@ export const ja: Translations = {
 		nav: {
 			back: "戻る",
 			next: "次へ",
-			finish: "Build my dashboard",
-			skip: "Skip setup",
+			finish: "ダッシュボードを作成",
+			skip: "初期設定をスキップ",
 		},
 		vault: {
 			title: "タイトル",
-			titleDesc: "Shown large across the top of the dashboard.",
-			showTitle: "Show the title",
-			showTitleDesc: "Turn off for a board with no heading at all.",
+			titleDesc: "ダッシュボード上部に大きく表示されます。",
+			showTitle: "タイトルを表示",
+			showTitleDesc: "見出しのない画面にする場合はオフにします。",
 			titleIcon: "タイトルアイコン",
 			titleIconDesc:
 				"An emoji, a couple of characters, a Lucide icon id, a vault image path or " +
 				"an image URL, shown beside the title. Leave empty for the Hearth crystal.",
-			themeColor: "Follow the theme's accent colour",
-			themeColorDesc: "Which parts of the brand mark take your theme's colour.",
+			themeColor: "テーマのアクセントカラーを使用",
+			themeColorDesc: "テーマの色を適用する箇所を選択します。",
 			themeColorOptions: {
 				none: "どちらでもない",
 				icon: "アイコン",
 				title: "タイトル",
 				both: "両方",
 			},
-			showSearch: "Show the search bar",
-			showSearchDesc: "The search and command field under the title.",
+			showSearch: "検索バーを表示",
+			showSearchDesc: "タイトル下の検索・コマンド入力欄です。",
 		},
 		look: {
 			designHeading: "デザイン",
@@ -303,16 +303,16 @@ export const ja: Translations = {
 			surfaceHeading: "カード",
 			backgroundHeading: "背景",
 			color: "色",
-			colorDesc: "The flat colour painted behind the board.",
+			colorDesc: "ダッシュボードの背景色です。",
 			weatherDesc:
 				"A live sky for a place, or one condition pinned and kept. Pick where it " +
 				"comes from below.",
-			layout: "Where the background goes",
+			layout: "背景の配置",
 			layoutDesc:
 				"Behind the whole board, or as a banner strip across the top with your " +
 				"cards on the theme's own surface below it.",
-			layoutFull: "Behind everything",
-			layoutBanner: "A banner at the top",
+			layoutFull: "画面全体の背後",
+			layoutBanner: "上部のバナー",
 			spacing: "間隔",
 			spacingDesc:
 				"How much padding the board leaves around its cards and along the " +
@@ -321,13 +321,13 @@ export const ja: Translations = {
 		surfaces: {
 			glass: {
 				icon: "layers",
-				name: "Frosted",
+				name: "すりガラス",
 				desc: "Translucent cards with a soft blur of the background behind them.",
 			},
 			solid: {
 				icon: "square",
-				name: "Solid",
-				desc: "Opaque panels. Easiest to read over a busy photograph.",
+				name: "不透明",
+				desc: "不透明なパネル。複雑な写真を背景にしても読みやすくなります。",
 			},
 			minimal: {
 				icon: "minus",
@@ -355,28 +355,28 @@ export const ja: Translations = {
 		backgrounds: {
 			default: {
 				icon: "image",
-				name: "Hearth's wallpaper",
+				name: "Hearthの壁紙",
 				desc: "Hills drawn by Hearth, by day or by night with your theme.",
 			},
 			harbour: {
 				icon: "anchor",
-				name: "A harbour town",
+				name: "港町",
 				desc: "A lighthouse, boats and houses on the hill, drawn in flat Expressive shapes in your accent colour.",
 			},
 			weather: {
 				icon: "cloud-sun",
-				name: "Live sky",
+				name: "リアルタイムの空",
 				desc: "A sky drawn from the weather where you are — or one you pin.",
 			},
 			color: {
 				icon: "paintbrush",
-				name: "A flat colour",
-				desc: "One colour, no image. The lightest option there is.",
+				name: "単色",
+				desc: "画像を使用しない単色背景。最も軽量です。",
 			},
 			none: {
 				icon: "ban",
 				name: "なし",
-				desc: "Your theme's own background, untouched.",
+				desc: "テーマの背景をそのまま使用します。",
 			},
 		},
 		purposes: {
@@ -394,7 +394,7 @@ export const ja: Translations = {
 			},
 			browsing: {
 				name: "ノートを探す",
-				desc: "What you touched recently, plus a shelf of favourites.",
+				desc: "最近アクセスしたファイルとお気に入りを表示します。",
 			},
 			capture: {
 				name: "クイック記録と起動",
@@ -402,11 +402,11 @@ export const ja: Translations = {
 			},
 			insights: {
 				name: "保管庫の統計",
-				desc: "How big the vault is and how active you've been.",
+				desc: "保管庫の規模と利用状況を表示します。",
 			},
 			reading: {
 				name: "読書とフィード",
-				desc: "An RSS card for a site you follow.",
+				desc: "購読サイトのRSSカードです。",
 			},
 			ambience: {
 				name: "ちょっとした楽しみ",
@@ -416,26 +416,26 @@ export const ja: Translations = {
 		purpose: {
 			count: (n: number) =>
 				n === 1 ? "That's 1 card so far." : `That's ${n} cards so far.`,
-			integrationsHeading: "Found in your vault",
-			feed: "Feed to follow",
+			integrationsHeading: "保管庫内で検出",
+			feed: "購読するフィード",
 			feedDesc: "The RSS or Atom address of a site you read. More can be added on the card.",
 			feedMissing: "Add a feed address and the Reading card joins the board.",
-			weatherPlace: "Weather for",
-			weatherMissing: "Pick a place and the Weather card joins the board.",
+			weatherPlace: "天気を表示する場所",
+			weatherMissing: "場所を選ぶと天気カードが追加されます。",
 		},
 		integrations: {
 			lead:
 				"Each one Hearth turns on here adds a card to this board, configured for " +
 				"you — nothing is installed or changed in the other plugin, and nothing " +
 				"outside this dashboard is touched.",
-			recommended: "Recommended",
+			recommended: "おすすめ",
 			effects: {
 				tasknotes:
 					"Add a Tasks card reading your TaskNotes tasks, with the field names and " +
 					"completed statuses TaskNotes is set to stored on the card itself.",
 				kanban: "Add a Tasks card showing your Kanban board as columns you can drag between.",
-				dataview: "Add a Dataview card, seeded with a query you can edit.",
-				datacore: "Add a Datacore card ready for a query.",
+				dataview: "編集可能なクエリを含むDataviewカードを追加します。",
+				datacore: "クエリを実行するDatacoreカードを追加します。",
 				templater:
 					"Add a card of buttons — one per template you already have — that make a " +
 					"note from it in one click.",
@@ -444,42 +444,42 @@ export const ja: Translations = {
 					"Add an Operon tasks card, reading through Operon's Developer API. " +
 					"You'll be asked to approve Hearth in Operon's own settings the first " +
 					"time the card loads; until then it says what it's waiting for.",
-				bases: "Add a card embedding a base from your vault.",
+				bases: "保管庫のBaseを埋め込むカードを追加します。",
 				dailyNotes: "Add a card showing today's daily note, editable in place.",
-				bookmarks: "Add a card listing your bookmarks.",
+				bookmarks: "ブックマークの一覧カードを追加します。",
 			},
-			taskNotesTitle: "Read from your TaskNotes settings, onto this card",
+			taskNotesTitle: "TaskNotesの設定を読み込み、このカードに反映します",
 			taskNotesStatus: "ステータスのプロパティ",
-			taskNotesDue: "Due field",
+			taskNotesDue: "期限のプロパティ",
 			taskNotesPriority: "優先度のプロパティ",
-			taskNotesDone: "Counts as done",
+			taskNotesDone: "完了とみなす値",
 			taskNotesDoneNone: "none defined — Hearth will use \"done\"",
 		},
 		finish: {
 			empty:
 				"No cards were selected. You can still finish — the board will be empty and " +
 				"you can add cards from the dashboard's Arrange button.",
-			target: "Where this board goes",
+			target: "ダッシュボードの保存先",
 			targetDesc:
 				"Replace the dashboard you're on, or add this as a new one you can switch to.",
-			targetReplace: "Replace my current dashboard",
-			targetNew: "Add it as a new dashboard",
+			targetReplace: "現在のダッシュボードを置き換える",
+			targetNew: "新規ダッシュボードとして追加",
 			targetForcedNew:
 				"This will be added as a new dashboard. Every board you already have is " +
 				"left exactly as it is — nothing is replaced or removed.",
-			name: "Dashboard name",
-			nameDesc: "Shown in the dashboard switcher.",
+			name: "ダッシュボード名",
+			nameDesc: "ダッシュボード切り替え欄に表示されます。",
 			/** Seed for the new dashboard's name; numbered if already taken. */
 			defaultName: "ホーム",
-			calloutTitle: "A starting point, not a preset",
+			calloutTitle: "自由に変更できる初期構成",
 			calloutHint:
 				"Every card can be moved, resized, reconfigured or removed with Arrange " +
 				"(top-right of the board); Settings → Hearth has the rest. You can run this " +
 				"wizard again any time from Settings → About.",
 			clock: "時計",
 			clockDesc: "A small clock and greeting at the top of the side column.",
-			more: "Title and header",
-			why: "Why these cards",
+			more: "タイトルとヘッダー",
+			why: "カードを選んだ理由",
 		},
 		plan: {
 			/** Fallback names for planned cards that carry no title of their own. */
@@ -513,25 +513,25 @@ export const ja: Translations = {
 			},
 			/** Why each card is on the board, shown beside it in the review list. */
 			reasons: {
-				clock: "You asked for a clock",
+				clock: "時計を選択したため",
 				daily: "デイリーノートと日記",
-				dailyNotes: "Daily notes is enabled",
+				dailyNotes: "デイリーノートが有効",
 				tasks: "タスクとToDo",
-				tasknotes: "Set up for TaskNotes",
-				kanban: "Reading your Kanban board",
+				tasknotes: "TaskNotes向けに設定済み",
+				kanban: "Kanbanボードを読み込み",
 				planning: "計画とカレンダー",
 				browsing: "ノートを探す",
-				bookmarks: "Bookmarks is enabled",
+				bookmarks: "ブックマークが有効",
 				capture: "クイック記録と起動",
 				insights: "保管庫の統計",
 				reading: "読書とフィード",
 				ambience: "ちょっとした楽しみ",
-				dataview: "Dataview is installed",
-				datacore: "Datacore is installed",
-				templater: "Templater templates were found",
-				git: "Git is installed",
-				operon: "Operon's developer API is available",
-				bases: "A base was found in your vault",
+				dataview: "Dataviewがインストール済み",
+				datacore: "Datacoreがインストール済み",
+				templater: "Templaterテンプレートを検出",
+				git: "Gitがインストール済み",
+				operon: "Operonの開発者APIが利用可能",
+				bases: "保管庫にBaseを検出",
 			},
 		},
 		notice: {
@@ -713,8 +713,8 @@ export const ja: Translations = {
 				"vault keeps this board in step with Settings → Search.",
 			strictFiltersOptionOn: "フィルターに表示された種類のみ",
 			strictFiltersOptionOff: "すべての種類",
-			strictFiltersStateOn: "only the chip types",
-			strictFiltersStateOff: "every type",
+			strictFiltersStateOn: "フィルターに表示された種類のみ",
+			strictFiltersStateOff: "すべての種類",
 			hiddenInstant: "即時回答",
 			hiddenInstantDesc: "Switch answers off for this board's search bars. Answers off vault-wide stay off.",
 			hiddenInstantOffVault: "Switched off vault-wide in Settings → Search.",
@@ -722,8 +722,8 @@ export const ja: Translations = {
 			stackOnNarrow: "狭い画面では縦に並べる",
 			stackOnNarrowDesc:
 				"Reflow this board into one full-width column once the pane is too narrow for the free-form layout — a phone, or a narrow split.",
-			stackOnNarrowStateOn: "stack",
-			stackOnNarrowStateOff: "keep the layout",
+			stackOnNarrowStateOn: "縦に並べる",
+			stackOnNarrowStateOff: "レイアウトを維持",
 			stackOnNarrowOptionOn: "1列に並べる",
 			stackOnNarrowOptionOff: "縮小したレイアウトを維持",
 			narrowWidth: "狭い画面と判定する幅",
@@ -744,14 +744,14 @@ export const ja: Translations = {
 			skyAnimate: "空のアニメーション",
 			skyAnimateDesc:
 				"Let this board's painted weather drift, fall and twinkle. The performance tier and the reader's reduced-motion setting can still hold it still.",
-			skyAnimateStateOn: "animated",
-			skyAnimateStateOff: "still",
+			skyAnimateStateOn: "アニメーションあり",
+			skyAnimateStateOff: "静止",
 			skyAnimateOptionOn: "アニメーション",
-			skyAnimateOptionOff: "Hold still",
+			skyAnimateOptionOff: "静止させる",
 			cardDesign: "デザイン",
 			cardDesignDesc:
 				"How this board is drawn — its cards, its buttons and the dialogs and menus opened from it — unless a card chooses for itself: Classic, or Material 3 Expressive.",
-			skyDesign: "Background design",
+			skyDesign: "背景デザイン",
 			skyDesignDesc:
 				"The classic painted sky, or the flat Material 3 Expressive one, on this board.",
 			wallpaperDesignDesc:
@@ -763,43 +763,43 @@ export const ja: Translations = {
 			visibilityShown: "表示",
 			visibilityHidden: "非表示",
 			visibilityShow: "タイトルを表示",
-			visibilityHide: "Hide title",
-			titleText: "Title text",
-			titleTextDesc: "Override the global title text for this dashboard.",
+			visibilityHide: "タイトルを非表示",
+			titleText: "タイトルのテキスト",
+			titleTextDesc: "このダッシュボードのタイトルを個別に設定します。",
 			titleIcon: "タイトルアイコン",
 			titleIconDesc:
 				"The mark beside this dashboard's title: a Lucide icon id, an emoji or short text, a vault image path, or an image URL. Clear it to wear the Hearth crystal on this board alone.",
-			titleAlign: "Title alignment",
+			titleAlign: "タイトルの配置",
 			titleAlignDesc:
 				"Align only the title block. The search bar keeps its own layout.",
-			alignDefault: "Default (center)",
+			alignDefault: "既定（中央）",
 			alignLeft: "左",
 			alignCenter: "中央",
 			alignRight: "右",
-			titleSize: "Title size",
-			titleIconSize: "Title icon size",
-			titleTopMargin: "Title top margin",
-			headerSpacingBelow: "Spacing below title/header",
+			titleSize: "タイトルのサイズ",
+			titleIconSize: "タイトルアイコンのサイズ",
+			titleTopMargin: "タイトル上部の余白",
+			headerSpacingBelow: "タイトル・ヘッダー下部の余白",
 			contentWidth: "コンテンツ幅",
 			fullWidth: "全幅",
-			fullWidthDesc: "Override the width limit for this board.",
+			fullWidthDesc: "このダッシュボードの幅制限を個別に設定します。",
 			fullWidthDefault: (state: string) => `全体の既定値を使用（${state}）`,
-			fullWidthOptionOn: "Fill the pane",
-			fullWidthOptionOff: "Limit the width",
-			fullWidthStateOn: "fill the pane",
-			fullWidthStateOff: "limited",
+			fullWidthOptionOn: "ペイン全体に表示",
+			fullWidthOptionOff: "幅を制限",
+			fullWidthStateOn: "ペイン全体",
+			fullWidthStateOff: "制限あり",
 			fitToPage: "ページに合わせる",
-			fitToPageDesc: "Override scrolling for this board.",
+			fitToPageDesc: "このダッシュボードのスクロール動作を個別に設定します。",
 			fitDefault: (state: string) => `全体の既定値を使用（${state}）`,
-			fitStateFit: "fit",
-			fitStateScroll: "scroll",
-			fitOptionFit: "Fit to one page",
-			fitOptionScroll: "Allow scrolling",
+			fitStateFit: "画面に合わせる",
+			fitStateScroll: "スクロール",
+			fitOptionFit: "1画面に収める",
+			fitOptionScroll: "スクロールを許可",
 			fitToPagePluginNote:
 				"A plugin board always fits the pane — the hosted view fills it and scrolls itself.",
 			fitToPageSingleNote:
 				"A single-card board always fits the pane — the card fills it and scrolls itself.",
-			themeColorTarget: "Accent colour on the title",
+			themeColorTarget: "タイトルにアクセントカラーを使用",
 			themeColorTargetDesc:
 				"Which parts of this board's brand mark follow the theme's icon colour. Overrides the global setting for this board; Hearth's tab and ribbon icons keep following the global one.",
 			themeColorTargetDefault: (state: string) => `全体の既定値を使用（${state}）`,
@@ -810,14 +810,14 @@ export const ja: Translations = {
 				both: "両方",
 			},
 			spacing: "間隔",
-			spacingDesc: "Override the global spacing for this board.",
+			spacingDesc: "このダッシュボードの間隔を個別に設定します。",
 			spacingDefault: (state: string) => `全体の既定値を使用（${state}）`,
 			cardOpacity: "カードの不透明度",
 			cardBlur: "カードのぼかし",
 			cardRadius: "カードの角丸",
 			cardBorderWidth: "カードの枠線",
 			done: "完了",
-			overriding: "Overriding the global default.",
+			overriding: "全体の既定値を上書きしています。",
 			usingGlobal: (value: number | string) =>
 				`Using global default (${value}).`,
 			usingDefault: (value: number | string) =>
@@ -825,7 +825,7 @@ export const ja: Translations = {
 			usingDefaultText: (value: string) =>
 				`Using default (${value}).`,
 			background: "背景",
-			backgroundDesc: "Override the global background for this dashboard.",
+			backgroundDesc: "このダッシュボードの背景を個別に設定します。",
 			backgroundValue: "背景の値",
 			opacity: "不透明度",
 			blur: "ぼかし",
@@ -833,11 +833,11 @@ export const ja: Translations = {
 			bannerHeight: "バナーの高さ",
 			bannerFade: "下端をフェード",
 			bannerFullWidth: "全幅",
-			clearOverride: "Follow the global setting",
+			clearOverride: "全体設定に従う",
 		},
 		useGlobal: "全体の既定値を使用",
-		on: "on",
-		off: "off",
+		on: "オン",
+		off: "オフ",
 		backgroundLayoutOptions: {
 			full: "背景全体",
 			banner: "バナー",
@@ -854,10 +854,10 @@ export const ja: Translations = {
 			weather: "リアルタイム天気の空",
 		},
 		backgroundValueDesc: {
-			color: "A CSS color, e.g. #1e1e2e.",
-			image: "A vault image path, e.g. Attachments/bg.png.",
-			url: "A direct image URL.",
-			video: "A vault video path, e.g. Attachments/loop.mp4.",
+			color: "CSSの色指定（例：#1e1e2e）。",
+			image: "保管庫内の画像パス（例：Attachments/bg.png）。",
+			url: "画像への直接URL。",
+			video: "保管庫内の動画パス（例：Attachments/loop.mp4）。",
 		},
 	},
 
@@ -883,13 +883,13 @@ export const ja: Translations = {
 		 * its page: what a reader will find if they open it. */
 		tabDescs: {
 			appearance: "Design, title, title icon, background, and low power mode.",
-			search: "The search bar and which results it offers.",
-			dashboard: "Grid, card surface, and the controls around the board.",
-			behaviour: "Startup, how notes open, and privacy.",
-			mobile: "The stacked layout on a phone, and the action bar.",
-			integrations: "TaskNotes, file icons, and every plugin Hearth reads.",
-			backup: "Export and import your layout and settings.",
-			about: "Version, what's new, and where to report things.",
+			search: "検索バーと検索結果の設定。",
+			dashboard: "グリッド、カードの外観、操作項目の設定。",
+			behaviour: "起動、ノートの開き方、プライバシー設定。",
+			mobile: "スマートフォンの縦並びレイアウトとアクションバー。",
+			integrations: "TaskNotes、ファイルアイコン、Hearthが参照する各プラグイン。",
+			backup: "レイアウト・設定のエクスポートとインポート。",
+			about: "バージョン、新機能、問題の報告先。",
 		},
 		/** Shown in place of a settings section (or tab) whose render threw, so a
 		 * single failing section can no longer blank the whole settings pane. */
@@ -916,18 +916,18 @@ export const ja: Translations = {
 			homeDesc:
 				"Title, title and tab icons, search visibility and overall content width.",
 			searchBar: "検索バー",
-			searchBarDesc: "How the search field looks and what it does.",
+			searchBarDesc: "検索欄の外観と動作。",
 			grid: "グリッドと間隔",
-			gridDesc: "How the card grid is sized and spaced.",
+			gridDesc: "カードグリッドのサイズと間隔。",
 			dashboardControls: "ダッシュボードの操作項目",
-			dashboardControlsDesc: "Visibility for controls around the dashboard.",
+			dashboardControlsDesc: "ダッシュボードの操作項目の表示設定。",
 			cardSurface: "カードの外観",
 			cardSurfaceDesc:
 				"Transparency and frosted-glass blur applied to every card.",
 			startup: "起動とタブ",
-			startupDesc: "When and where the home view opens.",
+			startupDesc: "ホームビューを開くタイミングと場所。",
 			opening: "ノートを開く動作",
-			openingDesc: "Where a note opens when you click it in Hearth.",
+			openingDesc: "Hearthでクリックしたノートを開く場所。",
 			mobileMode: "レイアウト",
 			mobileModeDesc:
 				"How the board is laid out when the screen is too narrow for its own layout.",
@@ -950,7 +950,7 @@ export const ja: Translations = {
 				"settings.",
 			setupButton: "設定を開始",
 			whatsNew: "新機能",
-			whatsNewDesc: "Read the release notes for this and every past version.",
+			whatsNewDesc: "現在および過去のバージョンのリリースノートを表示します。",
 			whatsNewButton: "変更履歴を表示",
 			github: "GitHubリポジトリ",
 			githubDesc: "Browse the source, star the project, or read the changelog.",
@@ -973,13 +973,13 @@ export const ja: Translations = {
 			heading: "外観",
 			headingDesc: "Title, title icon, search bar and overall content width.",
 			showTitle: "タイトルを表示",
-			showTitleDesc: "Display the big title and its icon at the top.",
+			showTitleDesc: "上部に大きなタイトルとアイコンを表示します。",
 			showSearch: "検索セクションを表示",
 			showSearchDesc:
 				"Display the search and command bar with its results and filter buttons. " +
 				"Individual dashboards can override this in their settings.",
 			title: "タイトル",
-			titleDesc: "The heading text shown at the top of the home view.",
+			titleDesc: "ホームビュー上部に表示する見出しです。",
 			titleIcon: "タイトルアイコン",
 			titleIconDesc:
 				"The mark drawn next to the title. It takes any of: a Lucide icon id " +
@@ -1006,7 +1006,7 @@ export const ja: Translations = {
 				"the weather, a Wikipedia summary and more. Choose which answers below. " +
 				"Online answers are fetched only for queries that ask for them.",
 			searchTips: "検索のヒント",
-			searchTipsDesc: "Everything the search bar understands, with examples.",
+			searchTipsDesc: "検索バーで利用できる機能と入力例です。",
 			searchTipsButton: "表示",
 			searchContents: "ノート本文を検索",
 			searchContentsDesc:
@@ -1034,7 +1034,7 @@ export const ja: Translations = {
 				"then select it again.",
 			omnisearchInstallLink: "コミュニティプラグインでOmnisearchを開く",
 			showNewNoteButton: "「新規ノート」ボタンを表示",
-			showNewNoteButtonDesc: "Show the action button beside the search field.",
+			showNewNoteButtonDesc: "検索欄の横にアクションボタンを表示します。",
 			newNoteButtonMode: "検索バーのボタン",
 			newNoteButtonModeDesc:
 				"What the button beside the search bar does: create a new note, or " +
@@ -1154,12 +1154,12 @@ export const ja: Translations = {
 			heading: "背景",
 			headingDesc:
 				"The backdrop behind the home view, and how much it shows through.",
-			type: "Background type",
-			typeDesc: "What to show behind the home view.",
+			type: "背景の種類",
+			typeDesc: "ホームビューの背後に表示する内容。",
 			value: "背景の値",
-			valueColorDesc: "A CSS color, e.g. #1e1e2e or rgb(30,30,46).",
-			valueImageDesc: "A vault image path, e.g. Attachments/bg.png.",
-			valueUrlDesc: "A direct image URL.",
+			valueColorDesc: "CSSの色指定（例：#1e1e2e または rgb(30,30,46)）。",
+			valueImageDesc: "保管庫内の画像パス（例：Attachments/bg.png）。",
+			valueUrlDesc: "画像への直接URL。",
 			valueVideoDesc: "A video path in your vault, e.g. Attachments/loop.mp4. It plays muted on a loop.",
 			videoNote:
 				"A video backdrop is the heaviest thing Hearth can paint — it decodes a frame for as long as the board is open. It plays on the Full performance tier only; from Balanced down it stays frozen on its first frame.",
@@ -1171,7 +1171,7 @@ export const ja: Translations = {
 			opacityDesc:
 				"How much the background shows through. Lower is more subtle.",
 			blur: "ぼかし",
-			blurDesc: "Background blur in pixels.",
+			blurDesc: "背景のぼかし（ピクセル）。",
 			layout: "背景のレイアウト",
 			layoutDesc:
 				"Fill the whole view with the background, or wear it as a banner — " +
@@ -1183,7 +1183,7 @@ export const ja: Translations = {
 				banner: "バナー",
 			},
 			bannerHeight: "バナーの高さ",
-			bannerHeightDesc: "How tall the banner strip is, in pixels.",
+			bannerHeightDesc: "バナーの高さ（ピクセル）。",
 			bannerFade: "下端をフェード",
 			bannerFadeDesc:
 				"Let the banner dissolve into the page instead of ending on a hard line.",
@@ -1200,26 +1200,26 @@ export const ja: Translations = {
 				video: "保管庫内の動画",
 				weather: "リアルタイム天気の空",
 			},
-			weatherHeading: "Weather sky",
+			weatherHeading: "天気に連動する空",
 			weatherDesc:
 				"The board's backdrop becomes a painted sky — the same one the weather " +
 				"card's artistic style uses, spread across the whole window. Follow the " +
 				"real conditions over a place (from Open-Meteo; only the coordinates are " +
 				"sent, and nothing is fetched while external calls are off), or pin one " +
 				"sky and keep it, which needs no location and never goes online.",
-			weatherNoPlace: "Pick a location below to paint the sky.",
-			skySource: "Sky",
+			weatherNoPlace: "空を描画する地点を以下で選択してください。",
+			skySource: "空",
 			skySourceDesc:
 				"Follow the real weather somewhere, or keep one sky whatever it's doing outside.",
-			skySourceLive: "Live weather",
-			skySourceFixed: "A fixed sky",
+			skySourceLive: "リアルタイムの天気",
+			skySourceFixed: "固定の空",
 			skyCondition: "条件",
-			skyConditionDesc: "The weather this sky always shows.",
-			skyDaylight: "Time of day",
+			skyConditionDesc: "常に表示する天気の状態。",
+			skyDaylight: "時間帯",
 			skyDaylightDesc: "Whether the sky follows your clock or stays day or night.",
-			skyDaylightAuto: "Follow the clock",
-			skyDaylightDay: "Always day",
-			skyDaylightNight: "Always night",
+			skyDaylightAuto: "現在時刻に従う",
+			skyDaylightDay: "常に昼",
+			skyDaylightNight: "常に夜",
 			skyAnimate: "空のアニメーション",
 			skyAnimateDesc:
 				"Drifting clouds, falling rain and twinkling stars behind the board. Always " +
@@ -1231,43 +1231,43 @@ export const ja: Translations = {
 				"Classic hills with a cabin — a morning in a light theme, a moonlit night in a dark one — " +
 				"or flat Material 3 Expressive shapes in tones of your accent colour. Drawn by Hearth, " +
 				"so nothing is downloaded.",
-			skyDesignClassic: "Classic (painted)",
-			skyDesignExpressive: "Expressive (flat)",
+			skyDesignClassic: "クラシック（描画）",
+			skyDesignExpressive: "表現豊か（フラット）",
 		},
 		behaviour: {
 			heading: "動作",
 			headingDesc:
 				"When and where Hearth opens, and the phone/tablet search-only mode.",
-			openOnStartup: "Open on startup",
-			openOnStartupDesc: "Open the home view when the vault loads.",
-			replaceNewTabs: "Replace new tabs",
-			replaceNewTabsDesc: "Show the home view instead of an empty new tab.",
-			focusSearchOnOpen: "Focus search on open",
+			openOnStartup: "起動時に開く",
+			openOnStartupDesc: "保管庫を読み込むときにホームビューを開きます。",
+			replaceNewTabs: "新規タブを置き換える",
+			replaceNewTabsDesc: "空の新規タブの代わりにホームビューを表示します。",
+			focusSearchOnOpen: "開いたときに検索欄へフォーカス",
 			focusSearchOnOpenDesc:
 				"Place the cursor in the search field whenever a home view opens, so " +
 				"you can start typing right away. Desktop only.",
-			liveRefresh: "Live refresh on vault changes",
+			liveRefresh: "保管庫の変更時にリアルタイム更新",
 			liveRefreshDesc:
 				"Keep an open home view current as the vault changes — Recent, Bookmarks " +
 				"and saved-query cards update without reopening the tab. Switching back to " +
 				"the Hearth tab always refreshes it regardless of this setting.",
-			liveSettingsSync: "Pick up synced changes",
+			liveSettingsSync: "同期された変更を反映",
 			liveSettingsSyncDesc:
 				"Apply dashboard changes made on another device as soon as sync brings " +
 				"them in, instead of at the next Obsidian restart. Leave this on unless " +
 				"a board reloading mid-session gets in your way.",
-			deviceLocalState: "Keep view state on this device",
+			deviceLocalState: "ビューの状態をこの端末に保持",
 			deviceLocalStateDesc:
 				"Remember the active dashboard and scroll position on this device only, " +
 				"so switching boards doesn't change data.json and scrolling doesn't " +
 				"rewrite workspace.json. Useful when the vault is synced with Git. " +
 				"Scroll positions are then forgotten when Obsidian restarts.",
-			legacyTag: "Legacy",
-			mobileSearchOnly: "Mobile mode (search only)",
+			legacyTag: "旧方式",
+			mobileSearchOnly: "モバイルモード（検索のみ）",
 			mobileSearchOnlyDesc:
 				"On phones and tablets, hide the dashboard and show only the search " +
 				"field. No effect on desktop.",
-			stackOnNarrow: "Stack cards on narrow screens",
+			stackOnNarrow: "狭い画面ではカードを縦に並べる",
 			stackOnNarrowDesc:
 				"When the board is too narrow for its layout — a phone, or a narrow " +
 				"pane on the desktop — show the cards as one full-width column " +
@@ -1280,121 +1280,121 @@ export const ja: Translations = {
 				"to have a half-screen window switch to the narrow layout; lower it " +
 				"to keep the free-form layout in tighter panes. Individual " +
 				"dashboards can override this.",
-			mobilePerformanceTier: "Performance tier on mobile",
+			mobilePerformanceTier: "モバイルのパフォーマンス設定",
 			mobilePerformanceTierDesc:
 				"The tier to use on phones and tablets, where the animated sky and " +
 				"frosted glass are drawn on the smallest screen and paid for out of a " +
 				"battery. Your desktop tier is kept separately and is not changed.",
-			mobileTierMatch: "Match desktop",
-			disableExternalCalls: "Disable external calls",
+			mobileTierMatch: "デスクトップと同じ",
+			disableExternalCalls: "外部通信を無効化",
 			disableExternalCallsDesc:
 				"Block all outbound network requests Hearth makes, including Jira, " +
 				"external calendars, RSS feeds, the calculator's currency-rate lookup, " +
 				"and background images and title icons given as a web address — those " +
 				"fall back to no picture and the Hearth crystal.",
-			openIn: "Open notes in",
+			openIn: "ノートを開く場所",
 			openInDesc:
 				"Where a note goes when you open one from Hearth. \"Current tab\" replaces " +
 				"the home view, so Hearth behaves like any other tab. Ctrl/Cmd-click always " +
 				"opens a new tab regardless.",
 			openInModes: {
-				tab: "A new tab",
-				same: "The current tab (replace Hearth)",
-				split: "A split pane",
-				window: "A new window",
+				tab: "新規タブ",
+				same: "現在のタブ（Hearthを置き換え）",
+				split: "分割ペイン",
+				window: "新規ウィンドウ",
 			},
 			/** The extra choice each per-source dropdown offers on top of the four
 			 * destinations: follow whatever "Open notes in" is set to. */
-			openInFollow: "Same as above",
+			openInFollow: "上と同じ",
 			openInSources: {
 				link: "リンク",
-				linkDesc: "Links inside notes, tasks and the Links card.",
-				search: "Search results",
-				searchDesc: "Hits from the search bar and the Search card.",
-				card: "Notes in cards",
+				linkDesc: "ノート、タスク、リンクカード内のリンク。",
+				search: "検索結果",
+				searchDesc: "検索バーと検索カードの検索結果。",
+				card: "カード内のノート",
 				cardDesc:
 					"Notes listed by Recent, Bookmarks, Favourites, Calendar, Heatmap and " +
 					"Tasks cards, and by mobile action buttons.",
-				newNote: "Notes Hearth creates",
+				newNote: "Hearthが作成するノート",
 				newNoteDesc: "New notes, daily notes and event notes, opened as they're made.",
 			},
-			openFromOutside: "Notes opened from outside Hearth",
+			openFromOutside: "Hearth以外から開くノート",
 			openFromOutsideDesc:
 				"The file explorer, the quick switcher, the graph — and anything a card " +
 				"embeds that opens links itself. Obsidian hands those to whichever tab " +
 				"is focused, so a Hearth tab gets taken over. Choose \"a new tab\" to keep " +
 				"the Hearth tab; the file explorer then stops following what you open.",
 			openFromOutsideModes: {
-				same: "The current tab (replace Hearth)",
-				tab: "A new tab (keep Hearth open)",
+				same: "現在のタブ（Hearthを置き換え）",
+				tab: "新規タブ（Hearthを開いたままにする）",
 			},
 		},
 		mobileActions: {
-			heading: "Mobile action bar",
+			heading: "モバイルアクションバー",
 			headingDesc:
 				"In Mobile mode (search only), this row of buttons replaces the " +
 				"“New note” button beside the search bar, appearing under the " +
 				"search field and filters instead. Each button can run a command, " +
 				"open a note or file, or open a URL — just like a launchpad tile.",
-			showActionBar: "Show action bar",
+			showActionBar: "アクションバーを表示",
 			showActionBarDesc:
 				"Show the row of action buttons beneath the search field in Mobile mode.",
 			labelPlaceholder: "ラベル",
 			iconPlaceholder: "アイコン",
 			commandTooltip: (id: string) => `Command: ${id}`,
-			pickCommand: "Pick a command",
+			pickCommand: "コマンドを選択",
 			moveUp: "上へ移動",
 			moveDown: "下へ移動",
-			removeButton: "Remove button",
-			addButton: "Add button",
-			resetDefaults: "Reset to defaults",
+			removeButton: "ボタンを削除",
+			addButton: "ボタンを追加",
+			resetDefaults: "既定値に戻す",
 		},
 		/** The full catalogue shown at the top of the Integrations tab. Every
 		 * integration is listed here whether or not it has a setting and whether
 		 * or not the plugin is installed — see `src/integrations.ts`. */
 		integrations: {
-			heading: "All integrations",
+			heading: "すべての連携",
 			headingDesc:
 				"Everything Hearth can work with, listed whether or not it's installed. " +
 				"Most integrations need no setup — the ones that do say where their " +
 				"settings live.",
 			groups: {
-				plugin: "Community plugins",
+				plugin: "コミュニティプラグイン",
 				pluginDesc: "Hearth picks these up automatically once they're enabled.",
-				core: "Obsidian core plugins",
+				core: "Obsidianコアプラグイン",
 				coreDesc:
 					"Built into Obsidian. Enable them in Settings → Core plugins if a " +
 					"card says one is missing.",
-				service: "External services",
+				service: "外部サービス",
 				serviceDesc:
 					"Cards that fetch over the network. All of them are silenced at once " +
 					"by “Disable external calls” under Behaviour → Privacy & network.",
 			},
 			status: {
-				enabled: "Enabled",
-				disabled: "Disabled",
-				missing: "Not installed",
-				external: "Network",
-				always: "Always available",
+				enabled: "有効",
+				disabled: "無効",
+				missing: "未インストール",
+				external: "ネットワーク",
+				always: "常に利用可能",
 			},
 			/** Tooltip on the status pill, spelling out what it means for Hearth. */
 			statusTooltip: {
 				enabled: "Installed and enabled — Hearth is using it.",
 				disabled: "Installed but turned off, so Hearth can't use it right now.",
 				missing: "Not installed. Everything else in Hearth works without it.",
-				external: "An outbound request, not a plugin.",
-				always: "Nothing to install.",
+				external: "外部通信を使用します。プラグインではありません。",
+				always: "インストールは不要です。",
 			},
 			/** Where this integration's settings live, shown under the description. */
 			where: {
-				section: "Settings below on this tab.",
+				section: "このタブの下部で設定できます。",
 				tab: (tab: string) => `Settings under ${tab}.`,
-				card: "Configured on the card itself, on your dashboard.",
+				card: "ダッシュボード上のカードで設定します。",
 				pluginSettings: "Uses that plugin's own settings — nothing to set in Hearth.",
-				none: "Nothing to configure.",
+				none: "設定は不要です。",
 			},
 			/** Row buttons. */
-			install: "Install",
+			install: "インストール",
 			installTooltip: "Open this plugin in Obsidian's community plugin browser.",
 			goToSection: "表示",
 			goToTab: "開く",
@@ -1545,7 +1545,7 @@ export const ja: Translations = {
 						"full results.",
 				},
 				fileExplorer: {
-					name: "File explorer",
+					name: "ファイルエクスプローラー",
 					desc: "Powers “Reveal in file explorer” on Hearth's search results.",
 				},
 				workspaces: {
@@ -1553,13 +1553,13 @@ export const ja: Translations = {
 					desc: "A dashboard can switch to a saved workspace when you open it.",
 				},
 				audioRecorder: {
-					name: "Audio recorder",
+					name: "オーディオレコーダー",
 					desc:
 						"The “Record voice” mobile action button starts and stops Obsidian's " +
 						"own recorder.",
 				},
 				leafViews: {
-					name: "Any plugin with a side panel",
+					name: "サイドパネルを備えた任意のプラグイン",
 					desc:
 						"The Plugin view card hosts another plugin's registered view — " +
 						"calendars, kanban boards, outlines, tag panes — right inside a card. " +
@@ -1572,28 +1572,28 @@ export const ja: Translations = {
 						"its REST API, using credentials you enter on the card.",
 				},
 				rss: {
-					name: "RSS & Atom feeds",
+					name: "RSS・Atomフィード",
 					desc: "RSS cards fetch and parse any RSS 2.0 or Atom feed you point them at.",
 				},
 				ics: {
-					name: "iCalendar feeds",
+					name: "iCalendarフィード",
 					desc:
 						"Mini calendar cards can subscribe to external ICS/webcal calendars — " +
 						"Google, iCloud, Fastmail, Nextcloud and friends.",
 				},
 				currency: {
-					name: "Exchange rates",
+					name: "為替レート",
 					desc:
 						"The Calculator card and the search bar convert currencies using the " +
 						"ECB's own daily reference rates, fetched straight from the European " +
 						"Central Bank; the Frankfurter mirror is asked only if that fails.",
 				},
 				markets: {
-					name: "Market quotes",
+					name: "市場価格",
 					desc: "Markets cards read quotes from free, key-less sources: Yahoo Finance for most of the world's exchanges, forex and crypto; Tencent for Shanghai, Shenzhen, Beijing and Hong Kong listings; Eastmoney for Chinese off-exchange funds; CoinGecko for coins; and the ECB via Frankfurter for currency pairs. None is an official API, so a card falls back to another source when one fails. Only the symbols on your cards are sent.",
 				},
 				weather: {
-					name: "Weather forecasts",
+					name: "天気予報",
 					desc:
 						"Weather cards — and the live weather sky background — fetch conditions " +
 						"from Open-Meteo: free, key-less, no account. Only the coordinates you " +
@@ -1608,7 +1608,7 @@ export const ja: Translations = {
 						"free, key-less, no account. Nothing about you or your vault is sent.",
 				},
 				webSearch: {
-					name: "Web search",
+					name: "ウェブ検索",
 					desc:
 						"The search bar's button can send your query to DuckDuckGo instead of " +
 						"creating a note. Switch it under Search → Search bar.",
@@ -1616,42 +1616,42 @@ export const ja: Translations = {
 			},
 		},
 		tasks: {
-			heading: "Tasks / TaskNotes",
+			heading: "タスク・TaskNotes",
 			headingDesc:
 				"Field names read by Tasks cards in TaskNotes mode. TaskNotes has no " +
 				"stable API for other plugins, so this reads its frontmatter directly " +
 				"— match these to whatever TaskNotes' own settings have them mapped to " +
 				"(the defaults below are TaskNotes' own defaults).",
 			statusField: "ステータスのプロパティ",
-			statusFieldDesc: "Frontmatter field read for a task's status.",
-			dueField: "Due date field",
-			dueFieldDesc: "Frontmatter field read for a task's due date.",
+			statusFieldDesc: "タスクのステータスを読み取るfrontmatterプロパティ。",
+			dueField: "期限のプロパティ",
+			dueFieldDesc: "タスクの期限を読み取るfrontmatterプロパティ。",
 			priorityField: "優先度のプロパティ",
 			priorityFieldDesc:
 				"Frontmatter field read for a task's priority indicator.",
 			doneValue: "“Done” status value",
-			doneValueDesc: "The status value that marks a TaskNotes task complete.",
-			fieldsEnable: "Customize task fields",
+			doneValueDesc: "TaskNotesタスクの完了を表すステータス値。",
+			fieldsEnable: "タスクのプロパティをカスタマイズ",
 			fieldsEnableDesc:
 				"Replace the fixed metadata Tasks cards show with fields you define " +
 				"yourself — any frontmatter property or anything Hearth reads, named, " +
 				"colored and ordered how you like. Off by default, and tasks keep " +
 				"their usual look until you turn it on. Turning it on starts from a " +
 				"blank slate: tasks show only the fields you add.",
-			fields: "Fields shown on a task",
+			fields: "タスクに表示するプロパティ",
 			fieldsDesc:
 				"The fields every Tasks card shows. A single card can define its own " +
 				"instead, from that card's settings.",
 		},
 		fileIcons: {
-			heading: "File icons / Iconic / Iconize",
+			heading: "ファイルアイコン・Iconic・Iconize",
 			headingDesc:
 				"Use the per-file icons you've set with the Iconic or Iconize " +
 				"plugins wherever Hearth shows a file — Recent, Favorites, saved " +
 				"searches and the search bar. Lucide icons and emoji are shown; " +
 				"files using an icon from a downloaded icon pack keep Hearth's own " +
 				"file-type icon.",
-			enable: "Use icons from Iconic / Iconize",
+			enable: "Iconic・Iconizeのアイコンを使用",
 			enableDesc:
 				"Off shows Hearth's file-type icon for every file, ignoring both plugins.",
 			enableDescNoPlugin:
@@ -1659,14 +1659,14 @@ export const ja: Translations = {
 				"shows Hearth's file-type icon unless the frontmatter option " +
 				"below is on. This can stay on — it takes effect as soon as one " +
 				"of them is installed.",
-			property: "Iconize frontmatter property",
+			property: "Iconizeのfrontmatterプロパティ",
 			propertyDesc:
 				"Property Iconize stores a note's icon in, for icons set through " +
 				"frontmatter rather than its menu. A comma separated list is " +
 				"accepted, so a property written by another plugin can be added " +
 				"after it. Match this to Iconize's own setting if you renamed it " +
 				"(its default is “icon”).",
-			frontmatterWithoutPlugin: "Read frontmatter icons without an icon plugin",
+			frontmatterWithoutPlugin: "アイコンプラグインなしでfrontmatterのアイコンを読み取る",
 			frontmatterWithoutPluginDesc:
 				"Show the icon a note's frontmatter names even with neither Iconic " +
 				"nor Iconize installed — useful when another plugin (Notebook " +
@@ -1684,7 +1684,7 @@ export const ja: Translations = {
 				"each note by that title instead of its file name. Follows the " +
 				"plugin's own explorer setting — while its explorer feature is off, " +
 				"file names are shown.",
-			enable: "Use titles from Front Matter Title",
+			enable: "Front Matter Titleのタイトルを使用",
 			enableDesc: "Off lists every note by its file name, ignoring the plugin.",
 			enableDescNoPlugin:
 				"Front Matter Title isn't enabled right now, so notes are listed by " +
@@ -1697,16 +1697,16 @@ export const ja: Translations = {
 				"Read tasks, boards, agendas and the running timer from the Operon " +
 				"plugin through its own developer API — Operon stays the source of " +
 				"truth for what a task is, and Hearth only displays what it returns.",
-			enable: "Connect to Operon",
+			enable: "Operonに接続",
 			enableDesc:
 				"Off is a kill switch: Operon cards stop reading and Hearth never " +
 				"asks Operon for access. Nothing is requested until an Operon card " +
 				"is on a dashboard.",
-			status: "Connection",
-			statusAbsent: "Operon isn't installed or enabled.",
+			status: "接続",
+			statusAbsent: "Operonがインストールされていないか、無効です。",
 			statusUnsupported:
 				"Operon's developer API is desktop-only and needs Obsidian 1.12.2 or newer.",
-			statusBooting: "Operon is running but still starting up.",
+			statusBooting: "Operonは起動処理中です。",
 			statusPending:
 				"Waiting for approval. Open Settings → Operon → Core → General → " +
 				"Developer API Integrations and approve Hearth.",
@@ -1718,10 +1718,10 @@ export const ja: Translations = {
 			statusReady: "Connected — Operon cards can read tasks.",
 			statusIdle: "Not connected yet. Add an Operon card to open a session.",
 			statusOff: "The integration is switched off, so Hearth isn't reading anything from Operon.",
-			statusError: "Operon refused the connection.",
-			detail: "Operon reported",
-			install: "Open Operon in Community plugins",
-			writes: "Allow changes",
+			statusError: "Operonが接続を拒否しました。",
+			detail: "Operonからの報告",
+			install: "コミュニティプラグインでOperonを開く",
+			writes: "変更を許可",
 			writesDesc:
 				"Lets the board card move a task to another status by dragging it, and " +
 				"adds a “+” for creating one. Operon decides where a new task goes and " +
@@ -1732,23 +1732,23 @@ export const ja: Translations = {
 				"Reading works, but the change permissions haven't been granted yet — " +
 				"approve Hearth again in Operon's Developer API Integrations. Until then " +
 				"the cards stay read-only.",
-			capabilities: "Requested access",
+			capabilities: "要求するアクセス権限",
 			capabilitiesDesc:
 				"Hearth asks for all of these at once because Operon does not open a " +
 				"partly approved session. Read-only unless “Allow changes” is on, which " +
 				"adds the task-transition and task-creation permissions.",
 			missing: (names: string) => `Not yet granted: ${names}`,
-			recheck: "Recheck",
+			recheck: "再確認",
 			recheckDesc:
 				"Reopen the connection after approving, revoking or reloading Operon.",
-			recheckAction: "Recheck now",
+			recheckAction: "今すぐ再確認",
 		},
 		filters: {
 			heading: "フィルターボタン",
 			headingDesc:
 				"Chips are auto-detected from the file types in your vault. Hide any you " +
 				"don't want, and choose whether hiding also takes that type out of the results.",
-			strict: "Search only the shown types",
+			strict: "表示している種類のみ検索",
 			strictDesc:
 				"Off: hiding a chip only takes it off the row, and search still finds every " +
 				"type. On: results are limited to the types whose chips are shown — every chip " +
@@ -1766,7 +1766,7 @@ export const ja: Translations = {
 				"How much padding the board leaves around cards and along the page " +
 				"edges.",
 			spacingOptions: {
-				roomy: "Roomy",
+				roomy: "ゆったり",
 				compact: "Compact",
 				flush: "Flush",
 			},
@@ -4867,55 +4867,55 @@ export const ja: Translations = {
 	 * searched alongside it. Say what the card *shows* — the name already says
 	 * what it is called. */
 	templateDescriptions: {
-		music: "Plays the audio files in a vault folder, with the queue on the card",
-		"music-stereo": "A remote control for the Stereo plugin's Navidrome player",
-		note: "Any note, rendered live on the board",
-		image: "A picture from the vault, edge to edge",
-		slideshow: "Pictures from a list or a folder, or the notes in a folder, rotated on a timer",
-		"slideshow-notes": "The notes in a folder, one page at a time",
-		base: "A .base file, rendered by Obsidian's Bases",
-		excalidraw: "An Excalidraw drawing with native pan and zoom",
-		canvas: "A canvas you can pan around in place",
-		daily: "Always today's note, created on first click",
-		periodic: "This week's, month's or year's note, from Periodic Notes",
-		journal: "A journal's current note, from the Journals plugin",
-		web: "A web page in an iframe, refreshed on a timer",
-		bookmarks: "Your Obsidian bookmarks, one click away",
-		favorites: "The notes you starred in Hearth",
-		recent: "The files you opened most recently",
-		folder: "What is in a folder, one level down, with a browser behind it",
-		links: "A launchpad for links, notes, commands and folders",
-		templater: "Buttons that make a note from a Templater template, in a folder you pick",
-		clock: "The time, the date and a greeting",
-		tasks: "Checkboxes from your vault, as a list or a board",
-		calendar: "A month at a glance, with your notes on it",
-		schedule: "Month, week, day and list, with your events on them",
-		stats: "Note, word and file counts for the vault",
-		search: "A saved query, kept live",
-		searchbar: "A search field on the board, framed or bare",
-		heatmap: "A year of vault activity, day by day",
-		text: "A scratchpad that lives on the dashboard",
-		calculator: "Sums, unit conversion and exchange rates",
-		dataview: "A DQL or DataviewJS query, rendered by Dataview",
-		datacore: "A Datacore query or script",
-		rss: "Headlines from the feeds you follow",
-		jira: "Issues from a Jira filter or JQL search",
-		weather: "The forecast for a place you pick",
-		market: "Stocks, funds, forex and crypto, live",
-		tension: "Kagi News' AI reading of how tense the world is",
-		git: "Repository status, with commit, pull and push",
-		"operon-tasks": "Your Operon tasks, filtered the way you like",
-		"operon-board": "Operon's pipeline statuses as board columns",
-		"operon-agenda": "The next few days of Operon work, day by day",
-		"operon-timer": "Operon's running time tracker, ticking live",
-		leaf: "Another plugin's side panel, hosted in a card",
-		graph: "Obsidian's graph view, hosted in a card",
-		pet: "A small companion that lives on your board",
-		"vault-pet": "The Vault Pet plugin's pet, growing as you write",
-		"vault-pet-house": "Vault Pet's house — quests, dex, badges and stats",
-		taskchute: "Today's TaskChute tasks — start, stop and see what's next",
-		"taskchute-overview": "A week of TaskChute work: finished, minutes, day by day",
-		"taskchute-heatmap": "TaskChute activity as a heatmap of minutes per day",
+		music: "保管庫内のフォルダにある音声ファイルを再生し、再生キューを表示します",
+		"music-stereo": "StereoプラグインのNavidromeプレーヤーを操作します",
+		note: "任意のノートをダッシュボードにリアルタイム表示します",
+		image: "保管庫内の画像をカード全面に表示します",
+		slideshow: "一覧やフォルダ内の画像・ノートを一定間隔で切り替えます",
+		"slideshow-notes": "フォルダ内のノートを1ページずつ表示します",
+		base: "ObsidianのBasesで.baseファイルを表示します",
+		excalidraw: "パン・ズーム操作に対応したExcalidraw図面を表示します",
+		canvas: "その場で移動操作できるCanvasを表示します",
+		daily: "今日のノートを表示し、最初のクリック時に作成します",
+		periodic: "Periodic Notesの今週・今月・今年のノートを表示します",
+		journal: "Journalsプラグインの現在のジャーナルノートを表示します",
+		web: "iframeでウェブページを表示し、定期的に更新します",
+		bookmarks: "Obsidianのブックマークにワンクリックでアクセスできます",
+		favorites: "Hearthでお気に入りにしたノートを表示します",
+		recent: "最近開いたファイルを表示します",
+		folder: "フォルダ直下の内容を表示し、さらに階層を移動できます",
+		links: "リンク・ノート・コマンド・フォルダを起動します",
+		templater: "Templaterテンプレートから指定フォルダにノートを作成します",
+		clock: "時刻・日付・挨拶を表示します",
+		tasks: "保管庫内のチェックボックスをリストまたはボードで表示します",
+		calendar: "ノートを月間カレンダーで確認できます",
+		schedule: "予定を月・週・日・一覧形式で表示します",
+		stats: "保管庫のノート数・単語数・ファイル数を表示します",
+		search: "保存したクエリの結果をリアルタイム表示します",
+		searchbar: "ダッシュボード上に検索欄を配置します（枠あり・なし）",
+		heatmap: "1年間の保管庫の利用状況を日ごとに表示します",
+		text: "ダッシュボード上にクイックメモを配置します",
+		calculator: "計算・単位変換・為替換算ができます",
+		dataview: "DataviewでDQLまたはDataviewJSのクエリ結果を表示します",
+		datacore: "Datacoreのクエリまたはスクリプトを実行します",
+		rss: "購読フィードの記事見出しを表示します",
+		jira: "JiraフィルターやJQL検索の課題を表示します",
+		weather: "指定した場所の天気予報を表示します",
+		market: "株式・投資信託・為替・暗号資産の最新情報を表示します",
+		tension: "Kagi NewsのAIが分析した世界情勢を表示します",
+		git: "リポジトリの状態を表示し、コミット・Pull・Pushを操作します",
+		"operon-tasks": "Operonタスクを好みの条件で絞り込んで表示します",
+		"operon-board": "Operonの進行ステータスをボードの列に表示します",
+		"operon-agenda": "今後数日間のOperonの作業を日ごとに表示します",
+		"operon-timer": "Operonの計時中のタイムトラッカーをリアルタイム表示します",
+		leaf: "別のプラグインのサイドパネルをカード内に表示します",
+		graph: "Obsidianのグラフビューをカード内に表示します",
+		pet: "ダッシュボード上で小さなペットを飼えます",
+		"vault-pet": "ノートを書くと成長するVault Petのペットを表示します",
+		"vault-pet-house": "Vault Petの家・クエスト・図鑑・バッジ・統計を表示します",
+		taskchute: "今日のTaskChuteタスクを開始・停止し、次のタスクを確認します",
+		"taskchute-overview": "TaskChuteの1週間の完了件数と作業時間を日ごとに表示します",
+		"taskchute-heatmap": "TaskChuteの作業時間を日ごとのヒートマップで表示します",
 	},
 
 	// ---- Add-card picker -----------------------------------------------
@@ -5258,7 +5258,7 @@ export const ja: Translations = {
 				"Voting needs a handle. Hearth will make you an anonymous one from a key that never leaves this vault — no account, and nothing about who you are. Make one now?",
 		},
 		detail: {
-			install: "Install",
+			install: "インストール",
 			installing: "Downloading…",
 			installAria: (name: string) => `${name} をインストール`,
 			enlarge: "Open the picture full size",
