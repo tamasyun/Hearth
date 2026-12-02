@@ -29,16 +29,11 @@ export const ja: Translations = {
 		operonWriteFailed: (reason: string) => `Hearth: Operon が変更を拒否しました — ${reason}`,
 		/** A refused create, with the Operon setting that decided the target —
 		 * the error alone names a configured target without saying which one. */
-		operonCreateFailed: (reason: string, where: string) =>
-			`Hearth: Operon refused to create the task — ${reason} ${where} ` +
-			"Change it in Operon's settings, or pick a different target under “New tasks” " +
-			"in this card's settings.",
+		operonCreateFailed: (reason: string, where: string) => `Hearth：Operonがタスクの作成を拒否しました — ${reason} ${where} Operonの設定を変更するか、このカードの「新規タスク」で別の保存先を選択してください。`,
 		/** The mutation may have landed. Hearth has already spent its one legal
 		 * recovery attempt, so the honest report is "unknown", not "failed" —
 		 * and never an offer to retry, which could apply the change twice. */
-		operonWriteUnknown: (reason: string) =>
-			`Hearth: Operon couldn't confirm whether the change was applied (${reason}). ` +
-			"The card has been re-read — check the task before trying again.",
+		operonWriteUnknown: (reason: string) => `Hearth：Operonでは変更が適用されたか確認できませんでした（${reason}）。カードを再読み込みしました。再試行する前にタスクを確認してください。`,
 		enableExcalidraw: "Hearth：図面を作成するにはExcalidrawプラグインを有効にしてください。",
 		excalidrawCommandMissing: "Hearth：Excalidrawの「新規図面」コマンドが見つかりませんでした。",
 		enableAudioRecorder: "Hearth：コアプラグインのオーディオレコーダーを有効にしてください。",
@@ -55,8 +50,7 @@ export const ja: Translations = {
 		tasksPluginCreateFailed: "Hearth：Tasksプラグインのタスク作成ダイアログを開けませんでした。",
 		tasksPluginNoTarget: "Hearth：カード設定で新規タスクの保存先を選択してください。",
 		tasksPluginNoDailyNotes: "Hearth：コアプラグインのデイリーノートを有効にするか、カード設定で新規タスクの保存先ノートを選択してください。",
-		tasksPluginNoteMissing: (path: string) =>
-			`Hearth: no note at "${path}" for new tasks — pick another in this card's settings.`,
+		tasksPluginNoteMissing: (path: string) => `Hearth：新規タスクの保存先「${path}」が見つかりません。カード設定で別のノートを選択してください。`,
 		taskChangedOnDisk: "Hearth：タスクが変更されたため、再読み込みしました。",
 		couldNotOpenTaskNote: "Hearth：タスクのノートを開けませんでした。",
 		couldNotUpdateTaskStatus: "Hearth：タスクのステータスを更新できませんでした。",
@@ -66,16 +60,14 @@ export const ja: Translations = {
 		couldNotConvertCard: "Hearth：カードをノートに変換できませんでした。",
 		templaterNoTemplate: (path: string) =>
 			`Hearth：テンプレートが見つかりません：${path}`,
-		templaterFailed: (name: string) =>
-			`Hearth: Templater didn't create a note from ${name}.`,
+		templaterFailed: (name: string) => `Hearth：Templaterで${name}からノートを作成できませんでした。`,
 		templaterCreated: (path: string) => `Hearth：${path} を作成しました。`,
 		newNoteTemplaterMissing: "Hearth：「新規ノート」ボタンにTemplaterテンプレートが設定されていますが、Templaterが無効です。代わりに空のノートを作成します。",
 		exported: "Hearth：エクスポートしました。",
 		layoutExported: "Hearth：レイアウトをエクスポートしました。",
 		layoutImported: "Hearth：レイアウトをインポートしました。",
 		layoutImportError: (error: string) => `Hearth: ${error}`,
-		exportedToVault: (file: string) =>
-			`Hearth: saved ${file} to your vault's root folder.`,
+		exportedToVault: (file: string) => `Hearth：${file}を保管庫のルートフォルダに保存しました。`,
 		exportFailed: "Hearth：エクスポートファイルを保存できませんでした。",
 		cardCopied: "カードをダッシュボードにコピーしました。",
 	},
@@ -393,8 +385,7 @@ export const ja: Translations = {
 			},
 		},
 		purpose: {
-			count: (n: number) =>
-				n === 1 ? "That's 1 card so far." : `That's ${n} cards so far.`,
+			count: (n: number) => `現在${n}枚のカードを選択しています。`,
 			integrationsHeading: "保管庫内で検出",
 			feed: "購読するフィード",
 			feedDesc: "購読サイトのRSSまたはAtomのURL。カードで追加できます。",
@@ -496,10 +487,7 @@ export const ja: Translations = {
 			},
 		},
 		notice: {
-			done: (n: number) =>
-				n === 1
-					? "Hearth: your dashboard is ready — 1 card added."
-					: `Hearth: your dashboard is ready — ${n} cards added.`,
+			done: (n: number) => `Hearth：ダッシュボードを作成しました。${n}枚のカードを追加しました。`,
 		},
 	},
 
@@ -664,10 +652,7 @@ export const ja: Translations = {
 			hiddenFilters: "フィルターボタン",
 			hiddenFiltersDesc:
 				"保管庫全体の設定に従う代わりに、このダッシュボードの検索バー下に表示するファイル種類のフィルターを選択します。",
-			hiddenFiltersFollowing: (count: number) =>
-				count === 0
-					? "Following the vault, which hides none."
-					: `Following the vault, which hides ${count}.`,
+			hiddenFiltersFollowing: (count: number) => count === 0 ? "保管庫の設定に従います。非表示項目はありません。" : `保管庫の設定に従い、${count}件を非表示にします。`,
 			strictFilters: "指定した種類のみ",
 			strictFiltersDesc:
 				"このダッシュボードでフィルターが表示されているファイル種類のみ検索します。保管庫全体の設定に従う場合は、設定 → 検索と連動します。",
@@ -713,10 +698,8 @@ export const ja: Translations = {
 			skyDesign: "背景デザイン",
 			skyDesignDesc: "このダッシュボードに表示する従来の描画された空、またはフラットなMaterial 3 Expressiveの空。",
 			wallpaperDesignDesc: "このダッシュボードで使用するHearthの壁紙。従来の丘の風景、またはアクセントカラーを使ったMaterial 3 Expressiveの図形。",
-			visibilityDefaultPlugin: (state: string) =>
-				`Default on a plugin board (${state})`,
-			visibilityDefaultSingle: (state: string) =>
-				`Default on a single-card board (${state})`,
+			visibilityDefaultPlugin: (state: string) => `プラグインビューの既定値（${state}）`,
+			visibilityDefaultSingle: (state: string) => `単一カードの既定値（${state}）`,
 			visibilityShown: "表示",
 			visibilityHidden: "非表示",
 			visibilityShow: "タイトルを表示",
@@ -770,12 +753,9 @@ export const ja: Translations = {
 			cardBorderWidth: "カードの枠線",
 			done: "完了",
 			overriding: "全体の既定値を上書きしています。",
-			usingGlobal: (value: number | string) =>
-				`Using global default (${value}).`,
-			usingDefault: (value: number | string) =>
-				`Using default (${value}).`,
-			usingDefaultText: (value: string) =>
-				`Using default (${value}).`,
+			usingGlobal: (value: number | string) => `全体の既定値を使用（${value}）。`,
+			usingDefault: (value: number | string) => `既定値を使用（${value}）。`,
+			usingDefaultText: (value: string) => `既定値を使用（${value}）。`,
 			background: "背景",
 			backgroundDesc: "このダッシュボードの背景を個別に設定します。",
 			backgroundValue: "背景の値",
@@ -1629,8 +1609,7 @@ export const ja: Translations = {
 		sectionPlaceholder: "#見出し または #^ブロックID",
 		sectionPick: "見出しまたはブロックを選択",
 		sectionPickerPlaceholder: "このノートの見出しまたはブロックを選択",
-		sectionMissing: (section: string) =>
-			`This note has no “${section}” — pick another heading or block.`,
+		sectionMissing: (section: string) => `このノートに「${section}」はありません。別の見出しまたはブロックを選択してください。`,
 		sectionHeading: "セクションの見出しを表示",
 		sectionHeadingDesc: "セクション自身の見出しをカード内に表示します。カードタイトルと重複する場合はオフにしてください。",
 		sectionReadOnly: "セクションは読み取り専用で表示されますが、チェックボックスは元のノートに反映されます。カード内でノートを編集するにはセクション指定を解除してください。",
@@ -1644,8 +1623,7 @@ export const ja: Translations = {
 			baseViewFileMissing: "選択した.baseファイルが見つかりませんでした。",
 			baseViewLoadError: ".baseファイルのビューを読み取れませんでした。既定のビューを使用します。",
 			baseViewNoViews: "この.baseファイルに名前付きビューがありません。既定のビューを使用します。",
-			baseViewUnsupported: (count: number) =>
-				`${count} view${count === 1 ? "" : "s"} with unsupported wikilink characters were hidden.`,
+			baseViewUnsupported: (count: number) => `Wikiリンクで使用できない文字を含む${count}件のビューを非表示にしました。`,
 			zoom: "拡大",
 			zoomDesc: "埋め込みコンテンツの表示倍率を変更します。このダイアログを閉じると適用されます。",
 			zoomImageDesc: "画像を収めた枠内で表示倍率を変更します。切り抜き画像を拡大するとさらに切り抜かれます。ダイアログを閉じると適用されます。",
@@ -1703,12 +1681,10 @@ export const ja: Translations = {
 			pickFolder: "フォルダを選択",
 			includeSubfolders: "サブフォルダを含める",
 			includeSubfoldersDesc: "このフォルダのサブフォルダ内の画像も表示します。",
-			folderCount: (count: number) =>
-				count === 1 ? "1 image found here right now." : `${count} images found here right now.`,
+			folderCount: (count: number) => `現在、このフォルダに${count}枚の画像があります。`,
 			notesFolder: "ノートのフォルダ",
 			notesFolderDesc: "このフォルダ内のすべてのノートを1ページずつ表示します。空欄なら保管庫のルートです。",
-			notesCount: (count: number) =>
-				count === 1 ? "1 note found here right now." : `${count} notes found here right now.`,
+			notesCount: (count: number) => `現在、このフォルダに${count}件のノートがあります。`,
 			playbackHeading: "再生",
 			order: "順序",
 			orderDesc: "画像を表示する順序。",
@@ -1824,9 +1800,7 @@ export const ja: Translations = {
 			fit: "カードの高さに合わせる",
 			fitDesc: "固定件数ではなく、カードの高さに収まる件数のファイルを表示します。カードのサイズ変更に応じて件数が変わります。",
 			count: "ファイル数",
-			countDesc: (max: number) =>
-				`How many recently-opened files to list — at most ${max}, which is as ` +
-				`far back as Hearth's recent-file history goes.`,
+			countDesc: (max: number) => `最近開いたファイルの表示件数。Hearthの履歴の上限である${max}件まで指定できます。`,
 			types: "ファイルの種類",
 			typesDesc: "選択した種類のファイルのみ表示します。複数選択できます。未選択の場合はすべて表示します。",
 		},
@@ -1957,8 +1931,7 @@ export const ja: Translations = {
 			taskNotesRecurringDesc: "繰り返しタスクを各回の項目に展開します。オフの場合は次回の日付のみ表示します。",
 			taskNotesTimeblocks: "タイムブロック",
 			taskNotesTimeblocksDesc: "デイリーノートに記載されたタイムブロック。",
-			taskNotesFollows: (on: boolean) =>
-				`TaskNotes currently has this ${on ? "on" : "off"}.`,
+			taskNotesFollows: (on: boolean) => `TaskNotesでは現在${on ? "オン" : "オフ"}です。`,
 			taskNotesFollowReset: "TaskNotesの設定に従う",
 			taskNotesCompleted: "完了済みを表示",
 			taskNotesCompletedDesc: "完了したタスクも取り消し線付きでカレンダーに表示します。",
@@ -1967,11 +1940,9 @@ export const ja: Translations = {
 			taskNotesComplete: "カレンダーから完了",
 			taskNotesCompleteDesc: "各タスクに完了チェックボックスを表示し、TaskNotesと同じ形式で書き戻します（繰り返しタスクでは各回ごと）。",
 			taskNotesSubscriptions: "TaskNotesのカレンダー",
-			taskNotesSubscriptionsDesc: (count: number) =>
-				`Also show the ${count} calendar${count === 1 ? "" : "s"} subscribed inside TaskNotes.`,
+			taskNotesSubscriptionsDesc: (count: number) => `TaskNotesで購読している${count}件のカレンダーも表示します。`,
 			taskNotesSubscriptionsNone: "表示できるTaskNotesの購読カレンダーがありません。",
-			taskNotesSubLoaded: (count: number) =>
-				`${count} event${count === 1 ? "" : "s"} loaded.`,
+			taskNotesSubLoaded: (count: number) => `${count}件の予定を読み込みました。`,
 			taskNotesSubPending: "未読み込みです。下から更新してください。",
 			taskNotesSubDisabled: "TaskNotesで無効化されています。",
 			taskNotesSubBlocked: "Hearthの設定で外部通信が無効なため取得していません。",
@@ -2207,13 +2178,7 @@ export const ja: Translations = {
 			removeTile: "タイルを削除",
 			addTile: "テンプレートを追加",
 			tokensHelp: "ファイル名には{{date}}、{{date:YYYY-MM}}、{{time}}、{{time:HH-mm}}、{{prompt}}を使用できます。{{prompt}}は作成前に名前の入力を求めます。テンプレート内の<% tp.* %>、ユーザースクリプト、tp.system.prompt()などはTemplaterが処理し、Templaterのコマンドから実行した場合と同様に動作します。",
-			tokensHelpScoped: (folder: string) =>
-				`The picker lists the templates in “${folder}”, Templater's own template ` +
-				"folder. Filenames may use {{date}}, {{date:YYYY-MM}}, {{time}}, " +
-				"{{time:HH-mm}} and {{prompt}}, which asks you for the rest of the name " +
-				"before the note is made. Everything inside the template itself — " +
-				"<% tp.* %>, your user scripts, tp.system.prompt() — is Templater's own, " +
-				"and runs exactly as it does from Templater's command.",
+			tokensHelpScoped: (folder: string) => `選択欄にはTemplaterのテンプレートフォルダ「${folder}」内のテンプレートが表示されます。ファイル名には{{date}}、{{date:YYYY-MM}}、{{time}}、{{time:HH-mm}}、{{prompt}}を使用できます。{{prompt}}は作成前に名前の残りの部分を入力するよう求めます。テンプレート内の<% tp.* %>、ユーザースクリプト、tp.system.prompt()はTemplaterが処理し、Templater自身のコマンドと同様に動作します。`,
 		},
 		tasks: {
 			tabs: {
@@ -2372,12 +2337,8 @@ export const ja: Translations = {
 			fieldShowNameDesc: "各値の前にプロパティ名を付けます（「優先度：緊急」）。",
 			fieldDisplay: "表示",
 			fieldDisplayDesc: "プロパティ値の表示方法。最後の2つはタスク上に値を表示せず、行またはカード全体を着色します。この方式を使えるプロパティは1つだけです。「色付きの点とラベル」は優先度を読み取るプロパティで利用できます。説明は常に独立したサブ箇条書きになります。",
-			fieldAmbientTaken: (name: string) =>
-				`Tint and glow are already used by “${name}”. A task has one background ` +
-				`and one ring, so only one field can take them.`,
-			fieldAmbientIgnored: (name: string) =>
-				`This field colors nothing: “${name}” already tints or rings the task, ` +
-				`and only one field can. Give one of them another display.`,
+			fieldAmbientTaken: (name: string) => `着色と発光は「${name}」で使用されています。タスクの背景と枠は各1つなので、これらは1つのプロパティにのみ使用できます。`,
+			fieldAmbientIgnored: (name: string) => `「${name}」が既にタスクの着色または発光を使用しているため、このプロパティの色は反映されません。どちらかの表示方式を変更してください。`,
 			fieldStyles: {
 				pill: "ラベル",
 				dot: "色付きの点",
@@ -2505,8 +2466,7 @@ export const ja: Translations = {
 			styleShapes: "図形（Expressive）",
 			styleOrbit: "軌道（Expressive）",
 			styleExpressiveDesc: "Expressiveデザイン（スタイルタブ）では図形と軌道の文字盤が追加されます。",
-			styleFallbackDesc: (face: string) =>
-				`This face comes with the Expressive design (Style tab); a Classic card draws ${face} instead.`,
+			styleFallbackDesc: (face: string) => `この文字盤はExpressiveデザイン（スタイルタブ）で使用できます。クラシックカードでは代わりに${face}を表示します。`,
 			hourFormat: "時刻形式",
 			hourFormatAuto: "自動（ロケール）",
 			hourFormat12: "12時間制",
@@ -3192,8 +3152,7 @@ export const ja: Translations = {
 			favoritesEmpty: "設定でお気に入りを追加してください",
 			recentEmpty: "最近のファイルはありません",
 			folderEmpty: "このフォルダは空です",
-			folderMissing: (path: string) =>
-				path ? `No folder at "${path}"` : "Pick a folder in card settings",
+			folderMissing: (path: string) => path ? `フォルダ「${path}」がありません` : "カード設定でフォルダを選択してください",
 			linksEmpty: "設定でリンクを追加してください",
 			templaterEnable: "テンプレートからノートを作成するにはTemplaterプラグインを有効にしてください",
 			templaterEmpty: "カード設定でテンプレートを追加してください",
@@ -3278,19 +3237,13 @@ export const ja: Translations = {
 			targetFile: (path: string) => `Operon の新規インラインタスクの保存先は ${path} です。`,
 			targetActive: "Operonでは新規インラインタスクを現在のファイルに追加する設定になっています。",
 			targetAsk: "Operonでは新規インラインタスクの保存先を毎回確認する設定になっていますが、ダッシュボードのカードでは選択できません。このカードで「専用ノート」を選択してください。",
-			targetNote: (folder: string) =>
-				folder
-					? `Operon is set to create new tasks as notes in ${folder}.`
-					: "Operon is set to create new tasks as their own notes.",
+			targetNote: (folder: string) => folder ? `Operonでは新規タスクを${folder}内のノートとして作成する設定になっています。` : "Operonでは新規タスクを個別のノートとして作成する設定になっています。",
 			addTaskPlaceholder: "何をする必要がありますか？",
 			addTaskDue: "期限",
 			confirmTitle: "Operonで確認が必要です",
 			/** Operon assessed the change and asked for consent; its own summary
 			 * of what would happen is shown rather than Hearth's guess at it. */
-			confirmMessage: (risk: string, effects: string) =>
-				effects
-					? `Operon rates this change as ${risk}: ${effects}`
-					: `Operon rates this change as ${risk}.`,
+			confirmMessage: (risk: string, effects: string) => effects ? `Operonによる変更のリスク評価：${risk}（${effects}）` : `Operonによる変更のリスク評価：${risk}`,
 			confirmApply: "適用",
 		},
 		templater: {
@@ -3317,10 +3270,7 @@ export const ja: Translations = {
 			moodSleepy: "ぐっすり眠っている",
 			moodNight: "夜の睡眠中",
 			petHint: "クリックしてなでる",
-			todayCount: (count: number, metric: "modified" | "created") =>
-				metric === "created"
-					? `${count} new note${count === 1 ? "" : "s"} today`
-					: `${count} note${count === 1 ? "" : "s"} today`,
+			todayCount: (count: number, metric: "modified" | "created") => metric === "created" ? `今日の新規ノート：${count}件` : `今日のノート：${count}件`,
 			streak: (days: number) => `${days} 日連続`,
 		},
 		vaultPet: {
@@ -3482,8 +3432,7 @@ export const ja: Translations = {
 			noHoldings: "カード設定で保有数量を指定してください",
 			today: "今日",
 			totalGain: "合計",
-			notConverted: (n: number) =>
-				n === 1 ? "1 holding left out: no exchange rate for its currency" : `${n} holdings left out: no exchange rate for their currency`,
+			notConverted: (n: number) => `為替レートがないため${n}件の保有資産を集計から除外しました`,
 			units: (n: number) => `${n.toLocaleString()} 単位`,
 			position: "保有状況",
 			unitsLabel: "単位",
@@ -3563,8 +3512,7 @@ export const ja: Translations = {
 				nextNew: "新月",
 				moonrise: "月の出",
 				moonset: "月の入り",
-				inDays: (days: number) =>
-					days <= 0 ? "Today" : days === 1 ? "Tomorrow" : `In ${days} days`,
+				inDays: (days: number) => days <= 0 ? "今日" : days === 1 ? "明日" : `${days}日後`,
 				cycle: "月の満ち欠けにおける今夜の位置",
 			},
 			/** The daylight style: the sun on its arc. */
@@ -3689,8 +3637,7 @@ export const ja: Translations = {
 			discardFile: "変更を破棄",
 			confirmTitle: "変更を破棄しますか？",
 			confirmDiscard: "保管庫内の未コミットの変更がすべて破棄されます。この操作は取り消せません。",
-			confirmDiscardFile: (name: string) =>
-				`Uncommitted changes to "${name}" will be thrown away. This cannot be undone.`,
+			confirmDiscardFile: (name: string) => `「${name}」の未コミットの変更が破棄されます。この操作は取り消せません。`,
 			confirmDiscardButton: "破棄",
 			unsupported: "このバージョンのGitプラグインはこの操作に対応していません",
 		},
@@ -3711,8 +3658,7 @@ export const ja: Translations = {
 			noNoteYet: (period: string) => `${period} のノートはまだありません`,
 			create: (period: string) => `${period} のノートを作成`,
 			open: (period: string) => `${period} のノートを開く`,
-			notEnabled: (granularity: string) =>
-				`Turn on ${granularity} notes in Periodic Notes`,
+			notEnabled: (granularity: string) => `Periodic Notesで${granularity}のノートを有効にしてください`,
 			loading: "ジャーナルのノートを検索中…",
 			pickJournal: "カード設定でジャーナルを選択してください",
 			noSuchJournal: (journal: string) => `「${journal}」というジャーナルはありません`,
@@ -3733,12 +3679,10 @@ export const ja: Translations = {
 			nextMonth: "翌月",
 			backToToday: "今日に戻る",
 			dayEdited: (date: string, count: number) => `${date}: ${count} 件編集`,
-			dayTasks: (date: string, count: number) =>
-				count === 1 ? `${date}: 1 task` : `${date}: ${count} tasks`,
+			dayTasks: (date: string, count: number) => `${date}：タスク${count}件`,
 			dayMetric: (date: string, count: number, metric: string) =>
 				`${date}: ${count} ${metric}`,
-			dayEvents: (date: string, count: number) =>
-				`${date}: ${count} ${count === 1 ? "event" : "events"}`,
+			dayEvents: (date: string, count: number) => `${date}：予定${count}件`,
 			agendaNoNote: "ノートなし",
 			allDay: "終日",
 			untitledEvent: "（タイトルなし）",
@@ -3754,10 +3698,7 @@ export const ja: Translations = {
 			taskTimeblock: "タイムブロック",
 			taskComplete: "完了",
 			taskReopen: "再開",
-			taskEstimate: (minutes: number) =>
-				minutes >= 60
-					? `${Math.floor(minutes / 60)}h${minutes % 60 ? ` ${minutes % 60}m` : ""}`
-					: `${minutes}m`,
+			taskEstimate: (minutes: number) => minutes >= 60 ? `${Math.floor(minutes / 60)}時間${minutes % 60 ? ` ${minutes % 60}分` : ""}` : `${minutes}分`,
 			openTaskLine: "ノート内で開く",
 			openTaskNote: "タスクを開く",
 		},
@@ -3830,8 +3771,7 @@ export const ja: Translations = {
 			save: "保存",
 			cancel: "キャンセル",
 			setDoneColumn: (label: string) => `「${label}」を完了列に設定`,
-			unsetDoneColumn: (label: string) =>
-				`Stop "${label}" auto-completing cards`,
+			unsetDoneColumn: (label: string) => `「${label}」のカードの自動完了を解除`,
 			dueDate: "期限",
 			startDate: "開始日",
 			scheduledDate: "予定日",
@@ -3890,8 +3830,7 @@ export const ja: Translations = {
 			createNoteSaveFirst: "先に変更を保存してください。ノートを作成するとファイル内のタスクが書き換えられます。",
 			createNoteDefaultFolder: "既定のフォルダ",
 			createNoteTooltip: (folder: string) => `このタスクを ${folder} 内のノートにしてリンクする`,
-			createNoteTooltipTemplate: (folder: string, template: string) =>
-				`Make this task a note in ${folder} from ${template} and link it here`,
+			createNoteTooltipTemplate: (folder: string, template: string) => `このタスクを${template}から${folder}内のノートとして作成し、ここにリンクします`,
 			matrix: {
 				do: "実行",
 				schedule: "計画",
@@ -4264,8 +4203,7 @@ export const ja: Translations = {
 			snapshotRetake: "撮り直す",
 			snapshotWorking: "撮影中…",
 			snapshotEnlarge: "画像を原寸大で開く",
-			snapshotTaken: (kb: number) =>
-				`${kb} KB — this is exactly what gets published, and what everyone browsing the gallery sees.`,
+			snapshotTaken: (kb: number) => `${kb} KB — この画像がそのまま公開され、ギャラリーの閲覧者に表示されます。`,
 			/** The gate in front of publishing. Named as a question about this
 			 * picture, because that is what it is: the redaction is a rule, and
 			 * the author is the only one who can tell whether it read this board
@@ -4284,8 +4222,7 @@ export const ja: Translations = {
 			snapshotUnavailable: "公開にはダッシュボードの画像が必要ですが、この環境では撮影できません。スクリーンショットにはデスクトップアプリが必要です。ファイルとして保存し、デスクトップの保管庫から公開できます。",
 			snapshotNotActive: "公開にはダッシュボードの画像が必要です。Hearthが撮影できるのは現在開いているダッシュボードのみです。先にこのダッシュボードに切り替えてください。",
 			theme: "現在のテーマを推奨する",
-			themeDesc: (name: string) =>
-				`Say the board is meant to be seen under ${name}, the theme you're using. It's a note for whoever installs it — nothing is installed or changed on their side.`,
+			themeDesc: (name: string) => `使用中のテーマ「${name}」での表示を推奨することを明記します。インストールする利用者への案内であり、利用者側でテーマのインストールや変更は行いません。`,
 			themeNone: "Obsidianの既定テーマを使用しているため、推奨するテーマはありません。特定のコミュニティテーマ向けのダッシュボードなら、先にそのテーマに切り替えてください。",
 			tags: "タグ",
 			tagsDesc: "任意。コンマ区切り。ダッシュボードを検索・閲覧可能な場所に公開するときに便利です。",
@@ -4296,8 +4233,7 @@ export const ja: Translations = {
 			identityDesc: "保管庫内に保持する鍵から生成される公開名です。すべての公開物に同じ名前を使用しますが、個人の身元は示しません。各ファイルは鍵で署名されるため、他の人が同じ名前で公開することはできません。鍵をコピーすると別の環境で同じ名前を使えます。",
 			identityNew: "公開名がありません。保管庫の外には出ない鍵から匿名の公開名を生成します。アカウント、メールアドレス、個人情報は不要です。",
 			identityCreate: "公開名を作成",
-			identityCreated: (handle: string) =>
-				`You publish as ${handle}. Copy your recovery key and keep it somewhere safe — it's the only way to get this handle back.`,
+			identityCreated: (handle: string) => `公開名は${handle}です。復旧キーをコピーして安全な場所に保存してください。この公開名を復元する唯一の方法です。`,
 			identityCopy: "復旧キーをコピー",
 			identityUnsaved: "必要になる前に復旧キーを安全な場所に保存してください。この保管庫以外には保存されないため、紛失するとリセットや復旧を依頼できず、公開名と、その名前で公開した作品の管理権限を失います。",
 			identityCopied: "復旧キーをコピーしました。安全な場所に保管してください。この公開名を復元する唯一の方法です。",
@@ -4316,13 +4252,9 @@ export const ja: Translations = {
 			embedAssetsDesc: "ダッシュボードの背景画像、画像アイコン、個別に指定したスライドショーの画像をファイルに含めます。別の保管庫でも同じ外観になりますが、ファイルサイズは大きくなります。画像がすでに存在する自分の保管庫のバックアップではオフにできます。",
 			referenceNote: (paths: number, feeds: number) => {
 				const parts: string[] = [];
-				if (paths > 0) {
-					parts.push(paths === 1 ? "1 path from this vault" : `${paths} paths from this vault`);
-				}
-				if (feeds > 0) {
-					parts.push(feeds === 1 ? "1 calendar feed URL" : `${feeds} calendar feed URLs`);
-				}
-				return `As it stands, this file will mention ${parts.join(" and ")}. That's what makes it work as your own backup — and what the switch above takes out for a board you're publishing.`;
+				if (paths > 0) parts.push(`この保管庫のパス${paths}件`);
+				if (feeds > 0) parts.push(`カレンダーフィードURL${feeds}件`);
+				return `現在の設定では、このファイルに${parts.join("と")}が含まれます。自分用のバックアップとして必要な情報ですが、公開用には上の設定で除外できます。`;
 			},
 			stripPrivate: "個人情報を除外",
 			stripPrivateDesc: "ノートやフォルダのパス、カレンダーの購読URL、位置情報、テキストカードに入力した内容など、デザインではなく個人に関連する情報を削除します。外観はそのままで、カードの参照先だけが空になります。ダウンロードした人は各自設定します。自分のダッシュボードをコピーする場合はパスを保持するためオフにしてください。",
@@ -4359,19 +4291,12 @@ export const ja: Translations = {
 				plugins: "既定ではオフです。これらは個人ではなくプラグインを指定します。削除すると対応するボタンは動作しなくなります。",
 			},
 			groupEmpty: "該当する項目はありません。",
-			stripTotal: (n: number) =>
-				n === 0
-					? "Nothing would be removed from this board."
-					: n === 1
-						? "1 value will be removed."
-						: `${n} values will be removed.`,
-			stripResidual: (n: number) =>
-				`Exported, but ${n} value${n === 1 ? "" : "s"} still look like vault paths. Worth opening the file before you share it.`,
+			stripTotal: (n: number) => n === 0 ? "このダッシュボードから削除される情報はありません。" : `${n}件の値が削除されます。`,
+			stripResidual: (n: number) => `エクスポートしましたが、${n}件の値が保管庫のパスに見えます。共有前にファイルを確認してください。`,
 
 			signFailed: "エクスポートしましたが署名できなかったため、作成者情報なしでインポートされます。復旧キーが破損している可能性があります。再度貼り付けてみてください。",
 			exportButton: "エクスポート",
-			assetsSkipped: (paths: string) =>
-				`Exported, but these pictures were left out (too large, or no longer in the vault): ${paths}`,
+			assetsSkipped: (paths: string) => `エクスポートしましたが、次の画像はサイズ超過または保管庫内に存在しないため除外しました：${paths}`,
 		},
 		importModal: {
 			title: "インポート",
@@ -4384,10 +4309,8 @@ export const ja: Translations = {
 			signatureInvalid: "このファイルには作成者が記載されていますが署名を検証できません。署名後に編集されたか、別の作成者の公開名が記載された可能性があります。作成者情報なしで表示します。その他のインポート内容には影響しません。",
 			madeWith: (version: string) => `Hearth ${version}`,
 			cardCount: (n: number) => (n === 1 ? "1 種類のカード" : `${n} 種類のカード`),
-			assetCount: (n: number) =>
-				n === 1 ? "Brings 1 picture with it" : `Brings ${n} pictures with it`,
-			pathCount: (n: number) =>
-				n === 1 ? "Points at 1 path in a vault" : `Points at ${n} paths in a vault`,
+			assetCount: (n: number) => `${n}枚の画像を含みます`,
+			pathCount: (n: number) => `保管庫内の${n}件のパスを参照します`,
 			needsPlugins: (plugins: string) => `推奨プラグイン: ${plugins}`,
 			mode: "インポート方法",
 			modeDesc: "追加する場合は既存の設定をすべて維持します。",
@@ -4397,26 +4320,18 @@ export const ja: Translations = {
 			modeReplaceAll: "自分の設定をすべて置き換える",
 			replaceAllWarning: "現在のダッシュボードとHearthの全設定をこのファイルの内容に置き換えます。この操作は取り消せません。",
 			heads: "確認事項",
-			missingPlugins: (plugins: string) =>
-				`Not installed or not enabled here: ${plugins}. Those cards will be empty until they are.`,
-			missingPaths: (n: number, sample: string) =>
-				`${n} note${n === 1 ? "" : "s"} or folder${n === 1 ? "" : "s"} this board points at aren't in your vault (${sample}${n > 3 ? ", …" : ""}).`,
-			remoteContent: (n: number) =>
-				n === 1
-					? "It loads 1 thing from the internet when you open it."
-					: `It loads ${n} things from the internet when you open it.`,
+			missingPlugins: (plugins: string) => `ここでは未インストールまたは無効です：${plugins}。有効になるまで対応するカードは空になります。`,
+			missingPaths: (n: number, sample: string) => `このダッシュボードが参照する${n}件のノートまたはフォルダが保管庫にありません（${sample}${n > 3 ? "、…" : ""}）。`,
+			remoteContent: (n: number) => `開くとインターネットから${n}件の項目を読み込みます。`,
 			missingFine: "これらの情報があってもインポートは可能です。カードを追加し、自分のノートを参照するように設定できます。",
 			importButton: "インポート",
 			addedOne: (name: string) => `「${name}」を追加しました。`,
 			addedMany: (n: number) => `ダッシュボードを ${n} 件追加しました。`,
 			replacedOne: (name: string) => `「${name}」を更新しました。`,
 			restored: "設定を復元しました。",
-			assetsWritten: (n: number) =>
-				n === 1 ? "1 picture saved to your vault." : `${n} pictures saved to your vault.`,
-			warnMissingPaths: (n: number) =>
-				`${n} referenced path${n === 1 ? "" : "s"} not found here.`,
-			warnMissingPlugins: (n: number) =>
-				`${n} plugin${n === 1 ? " it wants isn't" : "s it wants aren't"} enabled.`,
+			assetsWritten: (n: number) => `${n}枚の画像を保管庫に保存しました。`,
+			warnMissingPaths: (n: number) => `参照先のパスが${n}件見つかりませんでした。`,
+			warnMissingPlugins: (n: number) => `必要なプラグイン${n}件が有効になっていません。`,
 			warnTaskFields: "このダッシュボードのタスクカードはカスタムプロパティを使用します。表示するには設定 → 連携でタスクのプロパティをカスタマイズする機能を有効にしてください。",
 			warnUnknownCards: "一部のカードは新しいバージョンのHearthが必要なため、インポートから除外しました。",
 			warnAssets: "ファイル内に一部の画像がありませんでした。",
@@ -4459,8 +4374,7 @@ export const ja: Translations = {
 			empty: "まだ何もありません。",
 			emptySearch: (query: string) => `「${query}」に一致する項目はありません。`,
 			emptyMine: "まだ公開作品がありません。ダッシュボードを公開するとここに表示されます。",
-			results: (shown: number, total: number) =>
-				total > shown ? `${shown} of ${total}` : `${shown} dashboard${shown === 1 ? "" : "s"}`,
+			results: (shown: number, total: number) => total > shown ? `${total}件中${shown}件` : `ダッシュボード${shown}件`,
 			more: "もっと表示",
 			byAuthor: (handle: string) => `作者: ${handle}`,
 			anonymous: "作成者不明",
@@ -4492,10 +4406,7 @@ export const ja: Translations = {
 			requiresSettings: "設定",
 			nothingRequired: "Hearth以外に必要なものはありません。",
 			size: (kb: number) => `${kb} KB`,
-			remote: (n: number) =>
-				n === 1
-					? "One thing on this board is loaded from the internet."
-					: `${n} things on this board are loaded from the internet.`,
+			remote: (n: number) => `このダッシュボードにはインターネットから読み込む項目が${n}件あります。`,
 			noRemote: "このダッシュボードはインターネットから何も読み込みません。",
 			unverified: "検証可能な署名がないため、このダッシュボードの作成者を確認できません。",
 			tags: "タグ",
@@ -4529,13 +4440,11 @@ export const ja: Translations = {
 			 * strangers, and neither an unpublish nor an edit reaches the copies. */
 			warning: "このダッシュボードは公開され、ギャラリーを利用する誰もが検索・インストールできます。いつでも公開を取り消せますが、既にインストールした人のコピーは残ります。",
 			needsName: "公開する前にダッシュボードに名前を付けてください。",
-			residual: (n: number) =>
-				`Held back: ${n} value${n === 1 ? "" : "s"} still look like paths from your vault after the strip. Check the details section before publishing.`,
+			residual: (n: number) => `公開を保留しました。情報を除外した後も${n}件の値が保管庫のパスに見えます。公開前に詳細を確認してください。`,
 			done: (name: string) => `「${name}」をギャラリーに公開しました。`,
 			/** The gallery took it but is holding it back — its own check saw
 			 * something that still looks like a path from your vault. */
-			doneHeld: (name: string) =>
-				`The gallery took “${name}” but is holding it for review — something in it still looks like a path from your vault. It won't be listed until somebody there has looked.`,
+			doneHeld: (name: string) => `ギャラリーは「${name}」を受け付けましたが、保管庫のパスとみられる情報があるため審査中です。確認されるまで一覧に表示されません。`,
 			doneUpdate: (name: string) => `ギャラリーの「${name}」を更新しました。`,
 			/** Beside the remove button on your own entry: publish the board
 			 * again, over this listing rather than beside it. */
@@ -4549,8 +4458,7 @@ export const ja: Translations = {
 			 * The button still works: pressing it reads the entry to find out. */
 			updateUnknown: "Hearthはこの掲載に対応するダッシュボードをまだ特定していません。「更新」を押すと掲載内容を読み取り、確認します。",
 			unpublish: "ギャラリーから削除",
-			unpublishConfirm: (name: string) =>
-				`Remove “${name}” from the gallery? People who already installed it keep their copy; nobody new can find it.`,
+			unpublishConfirm: (name: string) => `「${name}」をギャラリーから削除しますか？ 既にインストールした利用者のコピーは残りますが、新たに検索できなくなります。`,
 			unpublished: "ギャラリーから削除しました。",
 		},
 		settings: {
