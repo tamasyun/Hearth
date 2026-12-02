@@ -96,18 +96,18 @@ const CURRENCIES = new Set(CURRENCY_CODES);
  * languages Hearth speaks (English, German, French, Chinese). Keys are
  * folded (see fold below): lower case, no accents. */
 const ZONE_ALIASES: Record<string, string> = {
-	// Japanese names (fold() removes combining marks, including dakuten).
+	// Japanese names. Preserve their voiced kana in fold().
 	日本: "Asia/Tokyo",
 	大阪: "Asia/Tokyo",
 	京都: "Asia/Tokyo",
 	那覇: "Asia/Tokyo",
 	沖縄: "Asia/Tokyo",
 	ニューヨーク: "America/New_York",
-	ロントン: "Europe/London",
-	ハリ: "Europe/Paris",
+	ロンドン: "Europe/London",
+	パリ: "Europe/Paris",
 	ソウル: "Asia/Seoul",
-	シンカホール: "Asia/Singapore",
-	ロサンセルス: "America/Los_Angeles",
+	シンガポール: "Asia/Singapore",
+	ロサンゼルス: "America/Los_Angeles",
 	utc: "UTC",
 	gmt: "UTC",
 	nyc: "America/New_York",
@@ -235,7 +235,8 @@ const ZONE_ALIASES: Record<string, string> = {
 function fold(text: string): string {
 	return text
 		.normalize("NFD")
-		.replace(/\p{M}/gu, "")
+		.replace(/(\p{Script=Latin})\p{M}+/gu, "$1")
+		.normalize("NFC")
 		.toLowerCase()
 		.replace(/[_\s]+/g, " ")
 		.trim();
@@ -519,7 +520,7 @@ const WEATHER_RULES: readonly RegExp[] = [
 /** `wiki Prague`, `Prague wiki`, `wiki:de Prag`, `维基 布拉格`. The optional
  * `:xx` picks the wiki's language; without it, Obsidian's is used. */
 const WIKI_RULES: readonly { re: RegExp; query: number; lang: number }[] = [
-	{ re: /^(?:ウィキペディア|Wikipedia)\s*[:：]\s*(.+)$/i, query: 1, lang: 0 },
+	{ re: /^ウィキペディア\s*[:：]\s*(.+)$/i, query: 1, lang: 0 },
 	{ re: /^(?:wiki|wikip(?:e|é)dia)(?::([a-z]{2,3}))?\s+(.+)$/i, query: 2, lang: 1 },
 	{ re: /^(.+?)\s+(?:wiki|wikip(?:e|é)dia)(?::([a-z]{2,3}))?$/i, query: 1, lang: 2 },
 	{ re: /^(?:[维維]基百科|[维維]基)\s*(.+)$/, query: 1, lang: 0 },
@@ -532,7 +533,7 @@ function detectWiki(q: string): InstantIntent | null {
 		if (!m) continue;
 		const query = m[rule.query].trim();
 		if (!query) return null;
-		const lang = rule.lang ? m[rule.lang]?.toLowerCase() ?? null : /^(?:ウィキペディア|Wikipedia)\s*[:：]/i.test(q) ? "ja" : /\p{Script=Han}/u.test(query) ? "zh" : null;
+		const lang = rule.lang ? m[rule.lang]?.toLowerCase() ?? null : /^ウィキペディア\s*[:：]/i.test(q) ? "ja" : /\p{Script=Han}/u.test(query) ? "zh" : null;
 		return { kind: "wiki", query, lang };
 	}
 	return null;
