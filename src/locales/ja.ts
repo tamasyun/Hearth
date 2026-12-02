@@ -24,9 +24,8 @@ export const ja: Translations = {
 	// ---- Notices (transient toasts) ------------------------------------
 	notices: {
 		couldNotCreateNote: "Hearth：新規ノートを作成できませんでした。",
-		operonTaskMissing:
-			"Hearth: that Operon task's note is no longer in the vault.",
-		operonRechecked: "Hearth: rechecked the Operon connection.",
+		operonTaskMissing: "Hearth：そのOperonタスクのノートは保管庫内に存在しません。",
+		operonRechecked: "Hearth：Operonへの接続を再確認しました。",
 		operonWriteFailed: (reason: string) => `Hearth: Operon refused the change — ${reason}`,
 		/** A refused create, with the Operon setting that decided the target —
 		 * the error alone names a configured target without saying which one. */
@@ -40,34 +39,29 @@ export const ja: Translations = {
 		operonWriteUnknown: (reason: string) =>
 			`Hearth: Operon couldn't confirm whether the change was applied (${reason}). ` +
 			"The card has been re-read — check the task before trying again.",
-		enableExcalidraw:
-			"Hearth: enable the Excalidraw plugin to create drawings.",
-		excalidrawCommandMissing:
-			"Hearth: couldn't find Excalidraw's \"new drawing\" command.",
+		enableExcalidraw: "Hearth：図面を作成するにはExcalidrawプラグインを有効にしてください。",
+		excalidrawCommandMissing: "Hearth：Excalidrawの「新規図面」コマンドが見つかりませんでした。",
 		enableAudioRecorder: "Hearth：コアプラグインのオーディオレコーダーを有効にしてください。",
 		couldNotRecordVoice: "Hearth：音声録音を開始できませんでした。",
 		enableDailyNotes: "Hearth：コアプラグインのデイリーノートを有効にしてください。",
 		couldNotOpenDaily: "Hearth：今日のデイリーノートを開けませんでした。",
-		couldNotOpenPeriodic: "Hearth: Periodic Notes couldn't make that note.",
-		couldNotCreateJournalNote: "Hearth: Journals couldn't make that note.",
+		couldNotOpenPeriodic: "Hearth：Periodic Notesでそのノートを作成できませんでした。",
+		couldNotCreateJournalNote: "Hearth：Journalsでそのノートを作成できませんでした。",
 		commandNotFound: (id: string) => `Hearth：コマンドが見つかりません：${id}`,
 		couldNotCreateNoteForDay: (day: string) =>
 			`Hearth：${day} のノートを作成できませんでした。`,
 		couldNotCreateEventNote: "Hearth：その予定のノートを作成できませんでした。",
-		taskNotesCreateFailed: "Hearth: couldn't run TaskNotes: Create new task.",
-		tasksPluginCreateFailed: "Hearth: couldn't run the Tasks plugin's create-task dialog.",
-		tasksPluginNoTarget: "Hearth: pick where new tasks go in this card's settings.",
-		tasksPluginNoDailyNotes:
-			"Hearth: enable the core Daily notes plugin, or pick a note for new tasks in this card's settings.",
+		taskNotesCreateFailed: "Hearth：TaskNotesの新規タスク作成コマンドを実行できませんでした。",
+		tasksPluginCreateFailed: "Hearth：Tasksプラグインのタスク作成ダイアログを開けませんでした。",
+		tasksPluginNoTarget: "Hearth：カード設定で新規タスクの保存先を選択してください。",
+		tasksPluginNoDailyNotes: "Hearth：コアプラグインのデイリーノートを有効にするか、カード設定で新規タスクの保存先ノートを選択してください。",
 		tasksPluginNoteMissing: (path: string) =>
 			`Hearth: no note at "${path}" for new tasks — pick another in this card's settings.`,
 		taskChangedOnDisk: "Hearth：タスクが変更されたため、再読み込みしました。",
 		couldNotOpenTaskNote: "Hearth：タスクのノートを開けませんでした。",
 		couldNotUpdateTaskStatus: "Hearth：タスクのステータスを更新できませんでした。",
-		couldNotCompleteRecurring:
-			"Hearth: couldn't mark the recurring task instance complete.",
-		couldNotUndoRecurring:
-			"Hearth: couldn't undo the recurring task completion.",
+		couldNotCompleteRecurring: "Hearth：繰り返しタスクの今回分を完了にできませんでした。",
+		couldNotUndoRecurring: "Hearth：繰り返しタスクの完了を取り消せませんでした。",
 		couldNotAddKanbanCard: "Hearth：カンバンボードにカードを追加できませんでした。",
 		couldNotConvertCard: "Hearth：カードをノートに変換できませんでした。",
 		templaterNoTemplate: (path: string) =>
@@ -75,9 +69,7 @@ export const ja: Translations = {
 		templaterFailed: (name: string) =>
 			`Hearth: Templater didn't create a note from ${name}.`,
 		templaterCreated: (path: string) => `Hearth：${path} を作成しました。`,
-		newNoteTemplaterMissing:
-			"Hearth: the “New note” button is set to a Templater template, but " +
-			"Templater isn’t enabled — making a blank note instead.",
+		newNoteTemplaterMissing: "Hearth：「新規ノート」ボタンにTemplaterテンプレートが設定されていますが、Templaterが無効です。代わりに空のノートを作成します。",
 		exported: "Hearth：エクスポートしました。",
 		layoutExported: "Hearth：レイアウトをエクスポートしました。",
 		layoutImported: "Hearth：レイアウトをインポートしました。",
@@ -113,8 +105,7 @@ export const ja: Translations = {
 			findHeading: "ノートを探す",
 			answersHeading: "即時回答",
 			off: "オフ",
-			settingsHint:
-				"Switch answers on or off in Settings → Search, per board in the board's settings, or per search-bar card.",
+			settingsHint: "設定 → 検索で即時回答を切り替えられます。ダッシュボードごと、検索バーカードごとにも設定できます。",
 			tryAria: (example: string) => `「${example}」を試す`,
 			openRow: "検索のヒント",
 			openRowDesc: "検索バーの機能一覧",
@@ -221,9 +212,7 @@ export const ja: Translations = {
 		title: "Hearthの新機能",
 		intro: "更新ありがとうございます。前回の確認以降の変更内容です。",
 		/** Shown instead of {@link intro} when there are headlines to click. */
-		introHint:
-			"Thanks for updating! Here's what's changed since you last checked — " +
-			"click any line to read the details.",
+		introHint: "更新ありがとうございます。前回の確認以降の変更内容です。各項目をクリックすると詳細を表示します。",
 		close: "確認しました",
 		footer: "詳細はプラグインのREADMEをご覧ください。",
 		/** The Added / Changed / Fixed group labels. */
@@ -252,9 +241,9 @@ export const ja: Translations = {
 	setup: {
 		/** Short labels on the progress rail. */
 		stepNames: {
-			purpose: "What for",
-			look: "Look",
-			finish: "Your board",
+			purpose: "利用目的",
+			look: "外観",
+			finish: "ダッシュボード",
 		},
 		/** The heading at the top of each step. */
 		stepTitles: {
@@ -264,11 +253,9 @@ export const ja: Translations = {
 		},
 		/** The line under each heading. */
 		stepDescs: {
-			purpose:
-				"Pick as many as you like and Hearth picks the cards. Three quick steps, " +
-				"and all of it can be changed later.",
-			look: "For the board being built. Every other board keeps its own look.",
-			finish: "Nothing has been changed yet. This is what will be built.",
+			purpose: "目的をいくつでも選択すると、Hearthが適したカードを選びます。3ステップで設定でき、後からすべて変更できます。",
+			look: "作成するダッシュボードの外観を指定します。他のダッシュボードの外観は維持されます。",
+			finish: "まだ変更は適用されていません。これが作成予定の構成です。",
 		},
 		nav: {
 			back: "戻る",
@@ -282,9 +269,7 @@ export const ja: Translations = {
 			showTitle: "タイトルを表示",
 			showTitleDesc: "見出しのない画面にする場合はオフにします。",
 			titleIcon: "タイトルアイコン",
-			titleIconDesc:
-				"An emoji, a couple of characters, a Lucide icon id, a vault image path or " +
-				"an image URL, shown beside the title. Leave empty for the Hearth crystal.",
+			titleIconDesc: "タイトルの横に表示する絵文字、短い文字列、LucideアイコンID、保管庫内の画像パス、画像URL。空欄ならHearthのクリスタルを表示します。",
 			themeColor: "テーマのアクセントカラーを使用",
 			themeColorDesc: "テーマの色を適用する箇所を選択します。",
 			themeColorOptions: {
@@ -298,31 +283,25 @@ export const ja: Translations = {
 		},
 		look: {
 			designHeading: "デザイン",
-			designNote: "This one applies to all of Hearth, not just this board. Change it any time in Settings → Hearth → Appearance.",
-			terminalNote: "Terminal mode applies to all of Hearth and every board. It draws no wallpaper or card surfaces, so there is nothing more to pick here. It is experimental: switch it off any time in Settings → Hearth → Appearance, and the boards come back in the design underneath.",
+			designNote: "この設定は現在のダッシュボードだけでなくHearth全体に適用されます。設定 → Hearth → 外観でいつでも変更できます。",
+			terminalNote: "ターミナルモードはHearth全体とすべてのダッシュボードに適用されます。壁紙やカードの外観を描画しないため、ここでの追加設定は不要です。実験的機能であり、設定 → Hearth → 外観でいつでも解除して元のデザインに戻せます。",
 			surfaceHeading: "カード",
 			backgroundHeading: "背景",
 			color: "色",
 			colorDesc: "ダッシュボードの背景色です。",
-			weatherDesc:
-				"A live sky for a place, or one condition pinned and kept. Pick where it " +
-				"comes from below.",
+			weatherDesc: "指定地点の天気に連動する空、または固定の天気の空を表示します。参照元を下で選択してください。",
 			layout: "背景の配置",
-			layoutDesc:
-				"Behind the whole board, or as a banner strip across the top with your " +
-				"cards on the theme's own surface below it.",
+			layoutDesc: "ダッシュボードの背景全体、または上部に帯状のバナーとして配置します。バナーの下のカードにはテーマ本来の背景を使用します。",
 			layoutFull: "画面全体の背後",
 			layoutBanner: "上部のバナー",
 			spacing: "間隔",
-			spacingDesc:
-				"How much padding the board leaves around its cards and along the " +
-				"page edges.",
+			spacingDesc: "カードの周囲やページ端に設ける余白。",
 		},
 		surfaces: {
 			glass: {
 				icon: "layers",
 				name: "すりガラス",
-				desc: "Translucent cards with a soft blur of the background behind them.",
+				desc: "背景を柔らかくぼかした半透明のカード。",
 			},
 			solid: {
 				icon: "square",
@@ -332,41 +311,41 @@ export const ja: Translations = {
 			minimal: {
 				icon: "minus",
 				name: "ミニマル",
-				desc: "No card surface at all — content floating on the background.",
+				desc: "カードの背景を表示せず、コンテンツを背景上に直接配置します。",
 			},
 		},
 		designs: {
 			classic: {
 				icon: "square",
 				name: "クラシック",
-				desc: "Hearth as it has always looked: quiet surfaces, fine borders.",
+				desc: "落ち着いた背景と細い枠線を使用する、従来のHearthデザイン。",
 			},
 			expressive: {
 				icon: "shapes",
 				name: "表現豊か",
-				desc: "Material 3 Expressive across all of Hearth — cards, buttons, menus, dialogs and settings — in tones of your accent colour.",
+				desc: "カード、ボタン、メニュー、ダイアログ、設定など、Hearth全体にアクセントカラーを使ったMaterial 3 Expressiveを適用します。",
 			},
 			terminal: {
 				icon: "terminal",
 				name: "ターミナル",
-				desc: "Every board as text, in a character grid with box-drawn cards and keys for everything. Experimental: some cards are still drawn as pictures.",
+				desc: "各ダッシュボードを文字グリッドと罫線のカードで表示し、キーで操作します。実験的機能で、一部のカードは画像として表示されます。",
 			},
 		},
 		backgrounds: {
 			default: {
 				icon: "image",
 				name: "Hearthの壁紙",
-				desc: "Hills drawn by Hearth, by day or by night with your theme.",
+				desc: "Hearthが描く丘の風景。テーマに合わせて昼夜が切り替わります。",
 			},
 			harbour: {
 				icon: "anchor",
 				name: "港町",
-				desc: "A lighthouse, boats and houses on the hill, drawn in flat Expressive shapes in your accent colour.",
+				desc: "灯台、船、丘の家々をアクセントカラーのフラットなExpressive図形で描画します。",
 			},
 			weather: {
 				icon: "cloud-sun",
 				name: "リアルタイムの空",
-				desc: "A sky drawn from the weather where you are — or one you pin.",
+				desc: "指定地点の天気に連動する空、または固定の空。",
 			},
 			color: {
 				icon: "paintbrush",
@@ -382,15 +361,15 @@ export const ja: Translations = {
 		purposes: {
 			daily: {
 				name: "デイリーノートと日記",
-				desc: "Today's note front and centre, with a calendar to move between days.",
+				desc: "今日のノートを中心に表示し、カレンダーで日付を切り替えます。",
 			},
 			tasks: {
 				name: "タスクとToDo",
-				desc: "A task list, read from your checkboxes or from a task plugin.",
+				desc: "チェックボックスまたはタスクプラグインから読み込むタスク一覧。",
 			},
 			planning: {
 				name: "計画とカレンダー",
-				desc: "A full month/week/day calendar, including any subscribed feeds.",
+				desc: "月・週・日のカレンダー。購読中のフィードも表示します。",
 			},
 			browsing: {
 				name: "ノートを探す",
@@ -398,7 +377,7 @@ export const ja: Translations = {
 			},
 			capture: {
 				name: "クイック記録と起動",
-				desc: "A row of quick actions: new note, search, the command palette.",
+				desc: "新規ノート、検索、コマンドパレットなどのクイック操作を並べます。",
 			},
 			insights: {
 				name: "保管庫の統計",
@@ -410,7 +389,7 @@ export const ja: Translations = {
 			},
 			ambience: {
 				name: "ちょっとした楽しみ",
-				desc: "Weather where you are, and a small pet that lives on your board.",
+				desc: "指定地点の天気と、ダッシュボード上で暮らす小さなペット。",
 			},
 		},
 		purpose: {
@@ -418,34 +397,24 @@ export const ja: Translations = {
 				n === 1 ? "That's 1 card so far." : `That's ${n} cards so far.`,
 			integrationsHeading: "保管庫内で検出",
 			feed: "購読するフィード",
-			feedDesc: "The RSS or Atom address of a site you read. More can be added on the card.",
-			feedMissing: "Add a feed address and the Reading card joins the board.",
+			feedDesc: "購読サイトのRSSまたはAtomのURL。カードで追加できます。",
+			feedMissing: "フィードのURLを追加すると読書カードがダッシュボードに追加されます。",
 			weatherPlace: "天気を表示する場所",
 			weatherMissing: "場所を選ぶと天気カードが追加されます。",
 		},
 		integrations: {
-			lead:
-				"Each one Hearth turns on here adds a card to this board, configured for " +
-				"you — nothing is installed or changed in the other plugin, and nothing " +
-				"outside this dashboard is touched.",
+			lead: "ここで有効にした連携は、設定済みのカードとしてこのダッシュボードに追加されます。他のプラグインのインストールや設定の変更、このダッシュボード以外への変更は行いません。",
 			recommended: "おすすめ",
 			effects: {
-				tasknotes:
-					"Add a Tasks card reading your TaskNotes tasks, with the field names and " +
-					"completed statuses TaskNotes is set to stored on the card itself.",
-				kanban: "Add a Tasks card showing your Kanban board as columns you can drag between.",
+				tasknotes: "TaskNotesのタスクを読み取るタスクカードを追加します。TaskNotesで指定されたプロパティ名や完了ステータスはカードに保存されます。",
+				kanban: "Kanbanボードをドラッグで移動できる列として表示するタスクカードを追加します。",
 				dataview: "編集可能なクエリを含むDataviewカードを追加します。",
 				datacore: "クエリを実行するDatacoreカードを追加します。",
-				templater:
-					"Add a card of buttons — one per template you already have — that make a " +
-					"note from it in one click.",
-				git: "Add a Git card showing your repository's status, with commit and sync buttons.",
-				operon:
-					"Add an Operon tasks card, reading through Operon's Developer API. " +
-					"You'll be asked to approve Hearth in Operon's own settings the first " +
-					"time the card loads; until then it says what it's waiting for.",
+				templater: "既存のテンプレートごとに、ワンクリックでノートを作成するボタンを配置したカードを追加します。",
+				git: "リポジトリの状態とコミット・同期ボタンを表示するGitカードを追加します。",
+				operon: "Operonの開発者APIを利用するタスクカードを追加します。最初の読み込み時にOperonの設定でHearthを承認する必要があります。それまではカードに待機中の理由を表示します。",
 				bases: "保管庫のBaseを埋め込むカードを追加します。",
-				dailyNotes: "Add a card showing today's daily note, editable in place.",
+				dailyNotes: "今日のデイリーノートを表示し、その場で編集できるカードを追加します。",
 				bookmarks: "ブックマークの一覧カードを追加します。",
 			},
 			taskNotesTitle: "TaskNotesの設定を読み込み、このカードに反映します",
@@ -453,31 +422,23 @@ export const ja: Translations = {
 			taskNotesDue: "期限のプロパティ",
 			taskNotesPriority: "優先度のプロパティ",
 			taskNotesDone: "完了とみなす値",
-			taskNotesDoneNone: "none defined — Hearth will use \"done\"",
+			taskNotesDoneNone: "未定義 — Hearthでは「done」を使用します",
 		},
 		finish: {
-			empty:
-				"No cards were selected. You can still finish — the board will be empty and " +
-				"you can add cards from the dashboard's Arrange button.",
+			empty: "カードが選択されていません。このまま完了することもできます。空のダッシュボードが作成され、配置変更ボタンからカードを追加できます。",
 			target: "ダッシュボードの保存先",
-			targetDesc:
-				"Replace the dashboard you're on, or add this as a new one you can switch to.",
+			targetDesc: "現在のダッシュボードを置き換えるか、切り替え可能な新規ダッシュボードとして追加します。",
 			targetReplace: "現在のダッシュボードを置き換える",
 			targetNew: "新規ダッシュボードとして追加",
-			targetForcedNew:
-				"This will be added as a new dashboard. Every board you already have is " +
-				"left exactly as it is — nothing is replaced or removed.",
+			targetForcedNew: "新規ダッシュボードとして追加されます。既存のダッシュボードはそのまま保持され、置き換えや削除は行われません。",
 			name: "ダッシュボード名",
 			nameDesc: "ダッシュボード切り替え欄に表示されます。",
 			/** Seed for the new dashboard's name; numbered if already taken. */
 			defaultName: "ホーム",
 			calloutTitle: "自由に変更できる初期構成",
-			calloutHint:
-				"Every card can be moved, resized, reconfigured or removed with Arrange " +
-				"(top-right of the board); Settings → Hearth has the rest. You can run this " +
-				"wizard again any time from Settings → About.",
+			calloutHint: "ダッシュボード右上の配置変更ボタンから、各カードの移動、サイズ変更、再設定、削除ができます。その他の設定は設定 → Hearthにあります。設定 → 情報からいつでもウィザードを再実行できます。",
 			clock: "時計",
-			clockDesc: "A small clock and greeting at the top of the side column.",
+			clockDesc: "サイド列の上部に配置する小さな時計と挨拶。",
 			more: "タイトルとヘッダー",
 			why: "カードを選んだ理由",
 		},
@@ -748,13 +709,10 @@ export const ja: Translations = {
 			skyAnimateOptionOn: "アニメーション",
 			skyAnimateOptionOff: "静止させる",
 			cardDesign: "デザイン",
-			cardDesignDesc:
-				"How this board is drawn — its cards, its buttons and the dialogs and menus opened from it — unless a card chooses for itself: Classic, or Material 3 Expressive.",
+			cardDesignDesc: "このダッシュボードのカード、ボタン、ダイアログ、メニューの描画方法です。カードごとの指定がない場合、クラシックまたはMaterial 3 Expressiveを使用します。",
 			skyDesign: "背景デザイン",
-			skyDesignDesc:
-				"The classic painted sky, or the flat Material 3 Expressive one, on this board.",
-			wallpaperDesignDesc:
-				"Hearth's wallpaper on this board: classic hills, or flat Material 3 Expressive shapes in your accent colour.",
+			skyDesignDesc: "このダッシュボードに表示する従来の描画された空、またはフラットなMaterial 3 Expressiveの空。",
+			wallpaperDesignDesc: "このダッシュボードで使用するHearthの壁紙。従来の丘の風景、またはアクセントカラーを使ったMaterial 3 Expressiveの図形。",
 			visibilityDefaultPlugin: (state: string) =>
 				`Default on a plugin board (${state})`,
 			visibilityDefaultSingle: (state: string) =>
@@ -766,11 +724,9 @@ export const ja: Translations = {
 			titleText: "タイトルのテキスト",
 			titleTextDesc: "このダッシュボードのタイトルを個別に設定します。",
 			titleIcon: "タイトルアイコン",
-			titleIconDesc:
-				"The mark beside this dashboard's title: a Lucide icon id, an emoji or short text, a vault image path, or an image URL. Clear it to wear the Hearth crystal on this board alone.",
+			titleIconDesc: "ダッシュボードのタイトル横に表示するマークです。LucideアイコンID、絵文字、短い文字列、保管庫内の画像パス、画像URLを指定できます。消去すると、このダッシュボードではHearthのクリスタルを表示します。",
 			titleAlign: "タイトルの配置",
-			titleAlignDesc:
-				"Align only the title block. The search bar keeps its own layout.",
+			titleAlignDesc: "タイトル部分のみの配置を変更します。検索バーのレイアウトは維持されます。",
 			alignDefault: "既定（中央）",
 			alignLeft: "左",
 			alignCenter: "中央",
@@ -794,13 +750,10 @@ export const ja: Translations = {
 			fitStateScroll: "スクロール",
 			fitOptionFit: "1画面に収める",
 			fitOptionScroll: "スクロールを許可",
-			fitToPagePluginNote:
-				"A plugin board always fits the pane — the hosted view fills it and scrolls itself.",
-			fitToPageSingleNote:
-				"A single-card board always fits the pane — the card fills it and scrolls itself.",
+			fitToPagePluginNote: "プラグインビューのダッシュボードは常にペイン全体に収まり、埋め込みビュー内でスクロールします。",
+			fitToPageSingleNote: "単一カードのダッシュボードは常にペイン全体に収まり、カード内でスクロールします。",
 			themeColorTarget: "タイトルにアクセントカラーを使用",
-			themeColorTargetDesc:
-				"Which parts of this board's brand mark follow the theme's icon colour. Overrides the global setting for this board; Hearth's tab and ribbon icons keep following the global one.",
+			themeColorTargetDesc: "このダッシュボードのマークのどの部分にテーマのアイコン色を適用するか指定します。このダッシュボードの全体設定を上書きしますが、Hearthのタブ・リボンのアイコンは引き続き全体設定に従います。",
 			themeColorTargetDefault: (state: string) => `全体の既定値を使用（${state}）`,
 			themeColorTargetOptions: {
 				none: "どちらでもない",
@@ -1091,14 +1044,11 @@ export const ja: Translations = {
 			vibrancyFrost:
 				"Obsidianの半透明ウィンドウがオンの間はすりガラス効果を無効にします。ぼかしとmacOSの半透明効果がウィンドウ全体で重なり、タブバーがちらつくためです。ぼかしの設定値は保持され、半透明ウィンドウをオフにすると復元されます。",
 			/** Shown in the sections whose settings the tier currently overrides. */
-			overridden:
-				"The performance tier overrides these right now. They are kept as " +
-				"they are and take effect again when you move back up.",
+			overridden: "現在はパフォーマンス設定によって以下の設定が上書きされています。設定値は保持され、パフォーマンス設定を戻すと再び適用されます。",
 		},
 		background: {
 			heading: "背景",
-			headingDesc:
-				"The backdrop behind the home view, and how much it shows through.",
+			headingDesc: "ホームビューの背景とその表示の強さ。",
 			type: "背景の種類",
 			typeDesc: "ホームビューの背後に表示する内容。",
 			value: "背景の値",
@@ -1301,393 +1251,236 @@ export const ja: Translations = {
 			items: {
 				tasksPlugin: {
 					name: "Tasks",
-					desc:
-						"A Tasks card can read the Tasks plugin's own tasks — its " +
-						"statuses (including custom ones) and task format — drawn by " +
-						"Hearth with its filter, sort and fields, and tick, edit and " +
-						"create through the plugin into the daily note or a note of " +
-						"your choice.",
+					desc: "タスクカードはTasksプラグインのタスク形式とカスタムを含むステータスを読み取り、Hearthで絞り込み、並べ替え、プロパティを表示します。プラグインを通じてタスクの完了・編集・作成を行い、デイリーノートまたは指定したノートに保存できます。",
 				},
 				taskchute: {
 					name: "TaskChute Plus",
-					desc:
-						"The TaskChute cards read the plugin's own tasks and records — " +
-						"today's list with start and stop, a week's overview and its " +
-						"activity heatmap. Tasks, routines and the log stay TaskChute's.",
+					desc: "TaskChuteカードはプラグインのタスクと記録を読み取り、今日のタスク一覧と開始・停止、週間の概要、ヒートマップを表示します。タスク、ルーチン、ログはTaskChute側で管理されます。",
 				},
 				stereo: {
 					name: "Stereo",
-					desc:
-						"Lets a Music card control the Stereo plugin's Navidrome/Subsonic " +
-						"player — the track it is playing, the queue and the transport.",
+					desc: "音楽カードでStereoプラグインのNavidrome/Subsonicプレーヤーを操作し、再生中の曲、キュー、再生操作を表示できます。",
 				},
 				omnisearch: {
 					name: "Omnisearch",
-					desc:
-						"Swaps the search bar over to Omnisearch's fuzzy, full-text index " +
-						"instead of Hearth's built-in engine. Pick the engine under " +
-						"Search → Search bar; the choice only sticks while Omnisearch is enabled.",
+					desc: "Hearthの内蔵検索エンジンの代わりにOmnisearchのあいまい検索・全文検索インデックスを使用します。検索 → 検索バーでエンジンを選択してください。Omnisearchが有効な間のみ適用されます。",
 				},
 				tasknotes: {
 					name: "TaskNotes",
-					desc:
-						"Lets Tasks cards read TaskNotes' one-note-per-task vaults — status, " +
-						"due date and priority straight from frontmatter.",
+					desc: "タスクカードで、1タスク1ノートのTaskNotesを読み取り、frontmatterからステータス、期限、優先度を取得します。",
 				},
 				dataview: {
 					name: "Dataview",
-					desc:
-						"The Dataview card runs DQL queries and DataviewJS blocks and renders " +
-						"them with Dataview's own renderers, refreshing as its index changes.",
+					desc: "DataviewカードはDQLクエリやDataviewJSブロックを実行し、Dataview自身のレンダラーで表示します。インデックスの変更に合わせて更新します。",
 				},
 				datacore: {
 					name: "Datacore",
-					desc:
-						"Dataview's successor. The Datacore card runs a Datacore query — or a " +
-						"JS/JSX/TS/TSX script — and renders it with Datacore's own live views.",
+					desc: "Dataviewの後継です。DatacoreカードでDatacoreクエリやJS・JSX・TS・TSXスクリプトを実行し、Datacoreのライブビューで表示します。",
 				},
 				templater: {
 					name: "Templater",
-					desc:
-						"The “New note from template” card turns your Templater templates into " +
-						"buttons: each tile carries its own template, destination folder and " +
-						"filename pattern, and one click makes the note. Templater does the " +
-						"templating — your user scripts, tp.system.prompt() dialogs and cursor " +
-						"placement all behave as they do from its own command.",
+					desc: "「テンプレートから新規ノート」カードでTemplaterのテンプレートをボタンにできます。各タイルにテンプレート、保存先フォルダ、ファイル名パターンを指定し、ワンクリックでノートを作成します。テンプレート処理はTemplaterが行い、ユーザースクリプト、tp.system.prompt()ダイアログ、カーソル配置はTemplater自身のコマンドと同様に動作します。",
 				},
 				periodicNotes: {
 					name: "Periodic Notes",
-					desc:
-						"The Periodic note card shows this week's, month's, quarter's or " +
-						"year's note, resolved — and created, from your own template — by " +
-						"Periodic Notes itself.",
+					desc: "定期ノートカードはPeriodic Notesを通じて今週、今月、今四半期、今年のノートを特定し、必要に応じて指定テンプレートから作成して表示します。",
 				},
 				journals: {
 					name: "Journals",
-					desc:
-						"The same card reads from Journals too: pick one of your journals " +
-						"and it shows that journal's current note, resolved — and created, " +
-						"with its own template and prompts — through the Journals plugin's " +
-						"own API.",
+					desc: "同じカードはJournalsにも対応します。ジャーナルを選択すると、Journals自身のAPIを通じて現在のノートを特定し、そのテンプレートと入力案内を使用して必要に応じて作成します。",
 				},
 				git: {
 					name: "Git",
-					desc:
-						"The Git card shows your repository's branch, changes and recent " +
-						"commits, and commits, syncs, pushes and pulls through the Git " +
-						"plugin itself — its remote, credentials and commit-message " +
-						"template all apply unchanged.",
+					desc: "Gitカードはリポジトリのブランチ、変更、最近のコミットを表示し、Gitプラグインを通じてコミット、同期、Push、Pullを行います。リモート、認証情報、コミットメッセージのテンプレートは既存設定を使用します。",
 				},
 				operon: {
 					name: "Operon",
-					desc:
-						"The Operon cards — tasks, board, agenda and timer — read through " +
-						"Operon's own Developer API, so its statuses, priorities and " +
-						"recurrence stay its to define. Desktop only, needs Obsidian 1.12.2 " +
-						"or newer, and Operon must approve Hearth's read request.",
+					desc: "Operonのタスク、ボード、予定、タイマーの各カードはOperon自身の開発者APIからデータを読み取ります。ステータス、優先度、繰り返しの定義はOperon側で管理されます。デスクトップ専用でObsidian 1.12.2以降と、OperonによるHearthの読み取り権限の承認が必要です。",
 				},
 				iconic: {
 					name: "Iconic",
-					desc:
-						"Per-file icons set with Iconic show up wherever Hearth lists a file — " +
-						"Recent, Favorites, saved searches and search results.",
+					desc: "Iconicで指定したファイルごとのアイコンを、最近のファイル、お気に入り、保存済み検索、検索結果など、Hearthのファイル一覧に表示します。",
 				},
 				iconize: {
 					name: "Iconize",
-					desc:
-						"The same for Iconize (formerly Obsidian Icon Folder), including icons " +
-						"set through a frontmatter property.",
+					desc: "Iconize（旧Obsidian Icon Folder）でも同様に表示します。frontmatterのプロパティで指定したアイコンも含みます。",
 				},
 				frontMatterTitle: {
 					name: "Front Matter Title",
-					desc:
-						"Folder cards and the folder browser list notes by the titles Front " +
-						"Matter Title shows for them in the file explorer, instead of their " +
-						"file names.",
+					desc: "フォルダカードとフォルダブラウザーで、ファイル名の代わりにFront Matter Titleがファイルエクスプローラーに表示するタイトルを使用します。",
 				},
 				vaultPet: {
 					name: "Vault Pet",
-					desc:
-						"The Vault Pet card houses the plugin on your board — either its " +
-						"own pet card, live and clickable, or its whole pet house with " +
-						"quests, dex, badges and stats. The pet, its XP and everything " +
-						"it unlocks stay Vault Pet's; Hearth only gives it the space.",
+					desc: "Vault Petカードでプラグインをダッシュボード内に表示できます。操作可能なペットカード、またはクエスト、図鑑、バッジ、統計を含むペットの家を表示します。ペットや経験値、解除された機能はVault Pet側で管理し、Hearthは表示場所のみ提供します。",
 				},
 				excalidraw: {
 					name: "Excalidraw",
-					desc:
-						"Embed cards render Excalidraw drawings live, and the “New drawing” " +
-						"action creates one through Excalidraw's own command.",
+					desc: "埋め込みカードでExcalidrawの図面をリアルタイム表示し、「新規図面」操作ではExcalidraw自身のコマンドで図面を作成します。",
 				},
 				bases: {
 					name: "Bases",
-					desc: "Embed cards can show a Bases (.base) view on the dashboard.",
+					desc: "埋め込みカードでBases（.base）のビューをダッシュボードに表示できます。",
 				},
 				canvas: {
 					name: "Canvas",
-					desc: "Embed cards can show a canvas, interactive and edge to edge.",
+					desc: "埋め込みカードで操作可能なCanvasをカード全体に表示できます。",
 				},
 				dailyNotes: {
 					name: "デイリーノート",
-					desc:
-						"The Daily note, Mini calendar and Vault statistics cards resolve today's " +
-						"note from Daily notes' own folder, date format and template.",
+					desc: "デイリーノート、ミニカレンダー、保管庫の統計の各カードは、デイリーノートのフォルダ、日付形式、テンプレートの設定から今日のノートを特定します。",
 				},
 				bookmarks: {
 					name: "ブックマーク",
-					desc: "The Bookmarks card lists your Obsidian bookmarks, groups and all.",
+					desc: "ブックマークカードにObsidianのブックマークをグループ構成ごと表示します。",
 				},
 				globalSearch: {
 					name: "検索",
-					desc:
-						"Hands a query over to Obsidian's own search pane when you ask for the " +
-						"full results.",
+					desc: "検索結果のすべてを表示する場合に、Obsidian自身の検索ペインへクエリを渡します。",
 				},
 				fileExplorer: {
 					name: "ファイルエクスプローラー",
-					desc: "Powers “Reveal in file explorer” on Hearth's search results.",
+					desc: "Hearthの検索結果から「ファイルエクスプローラーで表示」を実行できます。",
 				},
 				workspaces: {
 					name: "Workspaces",
-					desc: "A dashboard can switch to a saved workspace when you open it.",
+					desc: "ダッシュボードを開く際に保存済みのワークスペースに切り替えられます。",
 				},
 				audioRecorder: {
 					name: "オーディオレコーダー",
-					desc:
-						"The “Record voice” mobile action button starts and stops Obsidian's " +
-						"own recorder.",
+					desc: "モバイルの「音声録音」アクションボタンでObsidian自身のレコーダーを開始・停止します。",
 				},
 				leafViews: {
 					name: "サイドパネルを備えた任意のプラグイン",
-					desc:
-						"The Plugin view card hosts another plugin's registered view — " +
-						"calendars, kanban boards, outlines, tag panes — right inside a card. " +
-						"Whatever is installed shows up in the card's view picker.",
+					desc: "プラグインビューカードで、他のプラグインが登録したカレンダー、Kanbanボード、アウトライン、タグペインなどのビューをカード内に表示します。インストール済みのビューはカードのビュー選択欄に表示されます。",
 				},
 				jira: {
 					name: "Jira",
-					desc:
-						"Jira cards fetch issues from your Jira Cloud or Server instance over " +
-						"its REST API, using credentials you enter on the card.",
+					desc: "Jiraカードはカードで入力した認証情報を使い、Jira CloudまたはServerのREST APIから課題を取得します。",
 				},
 				rss: {
 					name: "RSS・Atomフィード",
-					desc: "RSS cards fetch and parse any RSS 2.0 or Atom feed you point them at.",
+					desc: "RSSカードは指定したRSS 2.0またはAtomフィードを取得して解析します。",
 				},
 				ics: {
 					name: "iCalendarフィード",
-					desc:
-						"Mini calendar cards can subscribe to external ICS/webcal calendars — " +
-						"Google, iCloud, Fastmail, Nextcloud and friends.",
+					desc: "ミニカレンダーカードはGoogle、iCloud、Fastmail、Nextcloudなどの外部ICS・webcalカレンダーを購読できます。",
 				},
 				currency: {
 					name: "為替レート",
-					desc:
-						"The Calculator card and the search bar convert currencies using the " +
-						"ECB's own daily reference rates, fetched straight from the European " +
-						"Central Bank; the Frankfurter mirror is asked only if that fails.",
+					desc: "計算機カードと検索バーはECBが公表する日次参考為替レートで通貨を換算します。欧州中央銀行から直接取得し、失敗した場合のみFrankfurterのミラーを使用します。",
 				},
 				markets: {
 					name: "市場価格",
-					desc: "Markets cards read quotes from free, key-less sources: Yahoo Finance for most of the world's exchanges, forex and crypto; Tencent for Shanghai, Shenzhen, Beijing and Hong Kong listings; Eastmoney for Chinese off-exchange funds; CoinGecko for coins; and the ECB via Frankfurter for currency pairs. None is an official API, so a card falls back to another source when one fails. Only the symbols on your cards are sent.",
+					desc: "マーケットカードは無料でAPIキー不要の情報源から価格を取得します。世界各地の取引所・為替・暗号資産にはYahoo Finance、上海・深圳・北京・香港の上場銘柄にはTencent、中国の取引所外投資信託にはEastmoney、暗号資産にはCoinGecko、通貨ペアにはFrankfurter経由でECBを使用します。公式APIではないため、取得に失敗すると別の情報源に切り替えます。送信されるのはカードに登録した銘柄のみです。",
 				},
 				weather: {
 					name: "天気予報",
-					desc:
-						"Weather cards — and the live weather sky background — fetch conditions " +
-						"from Open-Meteo: free, key-less, no account. Only the coordinates you " +
-						"pick are ever sent, and a sky pinned to one condition needs no " +
-						"location at all.",
+					desc: "天気カードとリアルタイム天気の背景はOpen-Meteoから天気を取得します。無料でAPIキーやアカウントは不要です。送信されるのは指定した座標のみで、固定の空には位置情報も不要です。",
 				},
 				tension: {
 					name: "世界情勢",
-					desc:
-						"World tension cards read Kagi News' World Tension index — a language " +
-						"model's 0–100 reading of the day's world news — from kite.kagi.com: " +
-						"free, key-less, no account. Nothing about you or your vault is sent.",
+					desc: "世界情勢カードは、言語モデルが当日の世界のニュースを0～100で評価するKagi NewsのWorld Tension指数をkite.kagi.comから取得します。無料でAPIキーやアカウントは不要です。ユーザーや保管庫の情報は送信されません。",
 				},
 				webSearch: {
 					name: "ウェブ検索",
-					desc:
-						"The search bar's button can send your query to DuckDuckGo instead of " +
-						"creating a note. Switch it under Search → Search bar.",
+					desc: "検索バーのボタンでノートを作成する代わりにDuckDuckGoへ検索語を送信できます。検索 → 検索バーで切り替えてください。",
 				},
 			},
 		},
 		tasks: {
 			heading: "タスク・TaskNotes",
-			headingDesc:
-				"Field names read by Tasks cards in TaskNotes mode. TaskNotes has no " +
-				"stable API for other plugins, so this reads its frontmatter directly " +
-				"— match these to whatever TaskNotes' own settings have them mapped to " +
-				"(the defaults below are TaskNotes' own defaults).",
+			headingDesc: "TaskNotesモードのタスクカードで読み取るプロパティ名です。TaskNotesには他のプラグイン向けの安定したAPIがないため、frontmatterを直接読み取ります。TaskNotes側で指定したプロパティ名に合わせてください（下の既定値はTaskNotesの既定値です）。",
 			statusField: "ステータスのプロパティ",
 			statusFieldDesc: "タスクのステータスを読み取るfrontmatterプロパティ。",
 			dueField: "期限のプロパティ",
 			dueFieldDesc: "タスクの期限を読み取るfrontmatterプロパティ。",
 			priorityField: "優先度のプロパティ",
-			priorityFieldDesc:
-				"Frontmatter field read for a task's priority indicator.",
-			doneValue: "“Done” status value",
+			priorityFieldDesc: "タスクの優先度を読み取るfrontmatterプロパティ。",
+			doneValue: "「完了」のステータス値",
 			doneValueDesc: "TaskNotesタスクの完了を表すステータス値。",
 			fieldsEnable: "タスクのプロパティをカスタマイズ",
-			fieldsEnableDesc:
-				"Replace the fixed metadata Tasks cards show with fields you define " +
-				"yourself — any frontmatter property or anything Hearth reads, named, " +
-				"colored and ordered how you like. Off by default, and tasks keep " +
-				"their usual look until you turn it on. Turning it on starts from a " +
-				"blank slate: tasks show only the fields you add.",
+			fieldsEnableDesc: "タスクカードの固定メタデータを任意のプロパティに置き換えます。frontmatterのプロパティやHearthが読み取る項目の名称、色、順序を設定できます。既定ではオフで、オンにすると空の状態から開始し、追加した項目のみ表示します。",
 			fields: "タスクに表示するプロパティ",
-			fieldsDesc:
-				"The fields every Tasks card shows. A single card can define its own " +
-				"instead, from that card's settings.",
+			fieldsDesc: "すべてのタスクカードに表示するプロパティです。各カードの設定で個別に指定することもできます。",
 		},
 		fileIcons: {
 			heading: "ファイルアイコン・Iconic・Iconize",
-			headingDesc:
-				"Use the per-file icons you've set with the Iconic or Iconize " +
-				"plugins wherever Hearth shows a file — Recent, Favorites, saved " +
-				"searches and the search bar. Lucide icons and emoji are shown; " +
-				"files using an icon from a downloaded icon pack keep Hearth's own " +
-				"file-type icon.",
+			headingDesc: "IconicまたはIconizeで指定したファイルごとのアイコンを、最近のファイル、お気に入り、保存済み検索、検索バーなどHearthのファイル表示に使用します。Lucideアイコンと絵文字に対応し、ダウンロードしたアイコンパックを使用するファイルにはHearthのファイル種類アイコンを表示します。",
 			enable: "Iconic・Iconizeのアイコンを使用",
-			enableDesc:
-				"Off shows Hearth's file-type icon for every file, ignoring both plugins.",
-			enableDescNoPlugin:
-				"Neither Iconic nor Iconize is enabled right now, so every file " +
-				"shows Hearth's file-type icon unless the frontmatter option " +
-				"below is on. This can stay on — it takes effect as soon as one " +
-				"of them is installed.",
+			enableDesc: "オフにすると両プラグインを無視し、Hearthのファイル種類アイコンを表示します。",
+			enableDescNoPlugin: "現在IconicとIconizeのどちらも有効ではないため、下のfrontmatter設定がオンでない限り、Hearthのファイル種類アイコンを表示します。この設定をオンにしたままにすると、どちらかをインストールしたときに適用されます。",
 			property: "Iconizeのfrontmatterプロパティ",
-			propertyDesc:
-				"Property Iconize stores a note's icon in, for icons set through " +
-				"frontmatter rather than its menu. A comma separated list is " +
-				"accepted, so a property written by another plugin can be added " +
-				"after it. Match this to Iconize's own setting if you renamed it " +
-				"(its default is “icon”).",
+			propertyDesc: "Iconizeがメニューではなくfrontmatterに保存するノートのアイコンのプロパティ名です。コンマ区切りで複数指定できるため、他のプラグインのプロパティも追加できます。Iconize側で変更している場合はその設定に合わせてください（既定は「icon」）。",
 			frontmatterWithoutPlugin: "アイコンプラグインなしでfrontmatterのアイコンを読み取る",
-			frontmatterWithoutPluginDesc:
-				"Show the icon a note's frontmatter names even with neither Iconic " +
-				"nor Iconize installed — useful when another plugin (Notebook " +
-				"Navigator, Pretty Properties, AutoIcon) or you yourself write it. " +
-				"Off by default: “icon” is a common property name, and a vault " +
-				"using it for something else would see those values drawn as " +
-				"icons. Only emoji and icon ids Obsidian knows are shown; anything " +
-				"else keeps Hearth's file-type icon.",
+			frontmatterWithoutPluginDesc: "IconicもIconizeも未インストールの場合でも、ノートのfrontmatterで指定したアイコンを表示します。Notebook Navigator、Pretty Properties、AutoIconなどのプラグインや手動設定に便利です。既定ではオフです。「icon」は一般的なプロパティ名なので別の用途に使っている保管庫ではその値がアイコンとして解釈されます。Obsidianが認識する絵文字とアイコンIDのみ表示し、それ以外はHearthのファイル種類アイコンを維持します。",
 		},
 		frontMatterTitle: {
 			heading: "Front Matter Title",
-			headingDesc:
-				"Show notes the way the file explorer does when the Front Matter Title " +
-				"plugin gives them a title: folder cards and the folder browser list " +
-				"each note by that title instead of its file name. Follows the " +
-				"plugin's own explorer setting — while its explorer feature is off, " +
-				"file names are shown.",
+			headingDesc: "Front Matter Titleでタイトルを指定したノートを、ファイルエクスプローラーと同様に表示します。フォルダカードとフォルダブラウザーではファイル名の代わりにタイトルを使用します。プラグインのエクスプローラー設定に従い、無効な場合はファイル名を表示します。",
 			enable: "Front Matter Titleのタイトルを使用",
-			enableDesc: "Off lists every note by its file name, ignoring the plugin.",
-			enableDescNoPlugin:
-				"Front Matter Title isn't enabled right now, so notes are listed by " +
-				"their file names. This can stay on — it takes effect as soon as the " +
-				"plugin is installed.",
+			enableDesc: "オフにするとプラグインを無視し、すべてのノートをファイル名で表示します。",
+			enableDescNoPlugin: "Front Matter Titleが現在無効なため、ノートをファイル名で表示しています。この設定をオンにしたままにすると、プラグインのインストール時に適用されます。",
 		},
 		operon: {
 			heading: "Operon",
-			headingDesc:
-				"Read tasks, boards, agendas and the running timer from the Operon " +
-				"plugin through its own developer API — Operon stays the source of " +
-				"truth for what a task is, and Hearth only displays what it returns.",
+			headingDesc: "Operon自身の開発者APIを通じてタスク、ボード、予定、動作中のタイマーを読み取ります。タスクの定義はOperonが管理し、Hearthは返された情報を表示します。",
 			enable: "Operonに接続",
-			enableDesc:
-				"Off is a kill switch: Operon cards stop reading and Hearth never " +
-				"asks Operon for access. Nothing is requested until an Operon card " +
-				"is on a dashboard.",
+			enableDesc: "オフにするとOperon連携を完全に停止し、HearthがOperonへのアクセスを要求しなくなります。ダッシュボードにOperonカードがない間はアクセスを要求しません。",
 			status: "接続",
 			statusAbsent: "Operonがインストールされていないか、無効です。",
-			statusUnsupported:
-				"Operon's developer API is desktop-only and needs Obsidian 1.12.2 or newer.",
+			statusUnsupported: "Operonの開発者APIはデスクトップ専用で、Obsidian 1.12.2以降が必要です。",
 			statusBooting: "Operonは起動処理中です。",
-			statusPending:
-				"Waiting for approval. Open Settings → Operon → Core → General → " +
-				"Developer API Integrations and approve Hearth.",
-			statusSuspended:
-				"Access is suspended. Review Hearth's pending scope in Operon's " +
-				"Developer API Integrations.",
-			statusRevoked:
-				"Access was revoked. Grant it again in Operon's Developer API Integrations.",
-			statusReady: "Connected — Operon cards can read tasks.",
-			statusIdle: "Not connected yet. Add an Operon card to open a session.",
-			statusOff: "The integration is switched off, so Hearth isn't reading anything from Operon.",
+			statusPending: "承認待ちです。設定 → Operon → Core → General → Developer API Integrationsを開き、Hearthを承認してください。",
+			statusSuspended: "アクセスが停止されています。OperonのDeveloper API IntegrationsでHearthの承認待ち権限を確認してください。",
+			statusRevoked: "アクセスが取り消されました。OperonのDeveloper API Integrationsで再度許可してください。",
+			statusReady: "接続済み。Operonカードでタスクを読み取れます。",
+			statusIdle: "未接続です。Operonカードを追加してセッションを開始してください。",
+			statusOff: "連携が無効なため、HearthはOperonからデータを取得していません。",
 			statusError: "Operonが接続を拒否しました。",
 			detail: "Operonからの報告",
 			install: "コミュニティプラグインでOperonを開く",
 			writes: "変更を許可",
-			writesDesc:
-				"Lets the board card move a task to another status by dragging it, and " +
-				"adds a “+” for creating one. Operon decides where a new task goes and " +
-				"whether a move is legal; Hearth only asks. Turning this on widens what " +
-				"Hearth requests, so you'll need to approve it again in Operon's " +
-				"Developer API Integrations. Off means Hearth can only read.",
-			writesPending:
-				"Reading works, but the change permissions haven't been granted yet — " +
-				"approve Hearth again in Operon's Developer API Integrations. Until then " +
-				"the cards stay read-only.",
+			writesDesc: "ボードカード上でドラッグしてタスクのステータスを変更したり、「+」でタスクを作成したりできます。作成先や移動の可否はOperonが判断し、Hearthは操作を要求するだけです。有効にすると要求する権限が増えるため、OperonのDeveloper API Integrationsで再承認が必要です。オフの場合は読み取り専用です。",
+			writesPending: "読み取りは可能ですが変更権限がありません。OperonのDeveloper API IntegrationsでHearthを再承認してください。それまではカードは読み取り専用です。",
 			capabilities: "要求するアクセス権限",
-			capabilitiesDesc:
-				"Hearth asks for all of these at once because Operon does not open a " +
-				"partly approved session. Read-only unless “Allow changes” is on, which " +
-				"adds the task-transition and task-creation permissions.",
+			capabilitiesDesc: "Operonは一部のみ承認されたセッションを開かないため、Hearthはこれらの権限を一度に要求します。「変更を許可」がオフなら読み取り専用で、オンにするとタスクのステータス変更と作成の権限が追加されます。",
 			missing: (names: string) => `Not yet granted: ${names}`,
 			recheck: "再確認",
-			recheckDesc:
-				"Reopen the connection after approving, revoking or reloading Operon.",
+			recheckDesc: "Operonでの承認、取り消し、再読み込み後に接続し直します。",
 			recheckAction: "今すぐ再確認",
 		},
 		filters: {
 			heading: "フィルターボタン",
-			headingDesc:
-				"Chips are auto-detected from the file types in your vault. Hide any you " +
-				"don't want, and choose whether hiding also takes that type out of the results.",
+			headingDesc: "保管庫内のファイル種類からフィルターボタンを自動検出します。不要なものを非表示にし、その種類を検索結果からも除外するか選択できます。",
 			strict: "表示している種類のみ検索",
-			strictDesc:
-				"Off: hiding a chip only takes it off the row, and search still finds every " +
-				"type. On: results are limited to the types whose chips are shown — every chip " +
-				"counts as picked, so switching one off narrows the search further.",
+			strictDesc: "オフ：フィルターボタンを非表示にしても検索対象は変わりません。オン：表示されているフィルターボタンの種類に検索対象を限定します。表示中の種類はすべて選択済みとみなされ、1つ非表示にするとさらに絞り込まれます。",
 		},
 		dashboard: {
 			heading: "ダッシュボード",
-			headingDesc:
-				"Sizing and transparency of the card grid. Cards themselves are added and configured on the board.",
+			headingDesc: "カードグリッドのサイズと透明度の設定。カード自体の追加・設定はダッシュボード上で行います。",
 			fitToPage: "ページに合わせる",
-			fitToPageDesc:
-				"Keep the dashboard to one screen instead of allowing scroll.",
+			fitToPageDesc: "スクロールを許可せず、ダッシュボードを1画面に収めます。",
 			spacing: "間隔",
-			spacingDesc:
-				"How much padding the board leaves around cards and along the page " +
-				"edges.",
+			spacingDesc: "カードの周囲やページ端に設ける余白。",
 			spacingOptions: {
 				roomy: "ゆったり",
-				compact: "Compact",
-				flush: "Flush",
+				compact: "コンパクト",
+				flush: "余白なし",
 			},
-			arrangeButtonVisibility: "Arrange button visibility",
-			arrangeButtonVisibilityDesc:
-				"Choose whether the arrange/edit button is always visible or revealed when hovering its area.",
-			dashboardSwitcherVisibility: "Dashboard switcher visibility",
-			dashboardSwitcherVisibilityDesc:
-				"Choose whether the top-left dashboard buttons are always visible or revealed when hovering their area.",
+			arrangeButtonVisibility: "配置変更ボタンの表示",
+			arrangeButtonVisibilityDesc: "配置変更・編集ボタンを常に表示するか、該当箇所のホバー時に表示するかを指定します。",
+			dashboardSwitcherVisibility: "ダッシュボード切り替えボタンの表示",
+			dashboardSwitcherVisibilityDesc: "左上のダッシュボード切り替えボタンを常に表示するか、該当箇所のホバー時に表示するかを指定します。",
 			visibilityOptions: {
 				always: "常に表示",
 				hover: "ホバー時に表示",
 			},
 			cardOpacity: "カードの不透明度",
-			cardOpacityDesc:
-				"Transparent card backgrounds so the dashboard background shows through.",
+			cardOpacityDesc: "カード背景を半透明にしてダッシュボードの背景を透過させます。",
 			cardBlur: "カードのぼかし",
-			cardBlurDesc:
-				"Frosted-glass blur behind translucent cards. Needs card opacity below 100% to show. 0 = off.",
+			cardBlurDesc: "半透明カードの背後をすりガラスのようにぼかします。効果の表示にはカードの不透明度を100%未満に設定してください。0で無効になります。",
 			cardRadius: "カードの角丸",
-			cardRadiusDesc:
-				"How rounded card corners are, in pixels. 14 is the default; lower makes corners sharper.",
+			cardRadiusDesc: "カードの角の丸み（ピクセル）。既定値は14で、値を下げると角が鋭くなります。",
 			cardBorderWidth: "カードの枠線",
 			cardBorderWidthDesc:
 				"Thickness of the card border and header divider, in pixels. 0 hides the border.",
