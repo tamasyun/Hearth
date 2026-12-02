@@ -1482,44 +1482,31 @@ export const ja: Translations = {
 			cardRadius: "カードの角丸",
 			cardRadiusDesc: "カードの角の丸み（ピクセル）。既定値は14で、値を下げると角が鋭くなります。",
 			cardBorderWidth: "カードの枠線",
-			cardBorderWidthDesc:
-				"Thickness of the card border and header divider, in pixels. 0 hides the border.",
-			cardSurfaceExpressive:
-				"Expressive cards sit on an opaque tonal surface with large, rounded corners, so opacity, blur, corner radius and border apply only to Classic cards.",
+			cardBorderWidthDesc: "カードの枠線とヘッダーの区切り線の太さ（ピクセル）。0で非表示になります。",
+			cardSurfaceExpressive: "Expressiveカードは角丸の大きい不透明な背景を使用するため、不透明度、ぼかし、角丸、枠線の設定はクラシックカードのみに適用されます。",
 			cardDesign: "デザイン",
-			cardDesignDesc:
-				"How Hearth is drawn: Classic, or Material 3 Expressive — tonal containers in your accent colour, pills and soft shapes, heavier type. Expressive reaches all of Hearth's interface: the cards, the board's buttons, every dialog and menu, and this settings pane. A dashboard or a card can still choose for itself; cards whose content is your own (notes, embeds, web pages) keep that content as it is and take only the Expressive frame.",
-			designClassicDesc: "Quiet surfaces and fine borders — Hearth as it has always looked.",
-			designExpressiveDesc: "Material 3 Expressive everywhere: tonal colour from your accent, pills and soft shapes, bold type.",
-			designInUse: "In use",
+			cardDesignDesc: "Hearthのデザインを選択します。クラシック、またはアクセントカラーの背景、丸みのある形状、太めの文字を使うMaterial 3 Expressiveです。Expressiveはカード、ダッシュボードのボタン、ダイアログ、メニュー、設定画面などHearth全体に適用されます。ダッシュボードやカードごとに変更でき、ノート・埋め込み・ウェブページなどのコンテンツ自体は維持され、枠のみ変更されます。",
+			designClassicDesc: "落ち着いた背景と細い枠線を使用する従来のHearth。",
+			designExpressiveDesc: "Hearth全体にMaterial 3 Expressiveを適用します。アクセントカラーに基づく配色、丸みのある形状、太めの文字を使用します。",
+			designInUse: "使用中",
 			cards: "カード",
-			cardsDesc:
-				"Add and configure cards on the dashboard itself: open the home view, " +
-				"hit Arrange, then use Add card, Dashboard settings and each card's " +
-				"settings button.",
+			cardsDesc: "カードはダッシュボード上で追加・設定します。ホームビューを開き、配置変更を選択してから「カードを追加」「ダッシュボード設定」や各カードの設定ボタンを使用してください。",
 		},
 		layout: {
-			heading: "Import / export",
-			headingDesc:
-				"Share one dashboard, or back up your whole setup, as a JSON file.",
-			exportDashboard: "Export this dashboard",
-			exportDashboardDesc:
-				"Save the dashboard you're on as a file others can import. Everything about how it looks travels with it, and you can choose whether to include its wallpaper.",
+			heading: "インポート・エクスポート",
+			headingDesc: "1つのダッシュボードの共有、またはすべての設定をJSONファイルとしてバックアップできます。",
+			exportDashboard: "このダッシュボードをエクスポート",
+			exportDashboardDesc: "現在のダッシュボードを他の人がインポートできるファイルとして保存します。外観設定も含まれ、壁紙を含めるか選択できます。",
 			exportDashboardButton: "ダッシュボードをエクスポート…",
 			importAny: "インポート",
-			importAnyDesc:
-				"Open a Hearth file — one dashboard, a layout, or a full backup. It tells you what's in it before anything changes, and a single dashboard is added alongside your own rather than replacing anything.",
-			export: "Export layout",
-			exportDesc:
-				"Download every dashboard plus the grid and layout settings as a JSON file.",
-			exportButton: "Export file",
-			exportMobileTooltip:
-				"On mobile the file is saved to your vault's root folder.",
-			importButton: "Import file",
-			exportSettings: "Export settings",
-			exportSettingsDesc:
-				"Download every Hearth setting — the full layout plus header, background, " +
-				"behaviour, appearance and TaskNotes options — as a JSON backup file.",
+			importAnyDesc: "Hearthのファイル（単一ダッシュボード、レイアウト、完全バックアップ）を開きます。変更前に内容を表示し、単一ダッシュボードは既存のものを置き換えず追加します。",
+			export: "レイアウトをエクスポート",
+			exportDesc: "すべてのダッシュボードとグリッド・レイアウトの設定をJSONファイルとしてダウンロードします。",
+			exportButton: "ファイルをエクスポート",
+			exportMobileTooltip: "モバイルでは保管庫のルートフォルダにファイルを保存します。",
+			importButton: "ファイルをインポート",
+			exportSettings: "設定をエクスポート",
+			exportSettingsDesc: "すべてのHearth設定（レイアウト、ヘッダー、背景、動作、外観、TaskNotes設定）をJSONバックアップとしてダウンロードします。",
 		},
 	},
 
@@ -1527,22 +1514,20 @@ export const ja: Translations = {
 	editors: {
 		music: {
 			source: "参照元",
-			sourceDesc: "Where the card takes its music from.",
+			sourceDesc: "カードの音楽の取得元。",
 			sources: {
-				folder: "Vault folder",
-				list: "Vault files (list)",
+				folder: "保管庫内のフォルダ",
+				list: "保管庫内のファイル（一覧）",
 				stereo: "Stereo (Navidrome/Subsonic)",
 			},
 			folder: "フォルダ",
-			folderDesc: "Every audio file in this folder becomes a track.",
+			folderDesc: "このフォルダ内のすべての音声ファイルを曲として読み込みます。",
 			folderPlaceholder: "Music/Albums",
 			pickFolder: "フォルダを選択",
 			includeSubfolders: "サブフォルダを含める",
-			includeSubfoldersDesc: "Take tracks from folders inside this one too.",
-			albums: "Show albums",
-			albumsDesc:
-				"List the subfolders as albums you can open, instead of one queue of " +
-				"every track. Opening an album shows its tracks; picking one plays the album.",
+			includeSubfoldersDesc: "サブフォルダ内の曲も読み込みます。",
+			albums: "アルバムを表示",
+			albumsDesc: "すべての曲を1つの再生キューにまとめず、サブフォルダを開けるアルバムとして表示します。アルバムを開くと曲が表示され、曲を選ぶとアルバムを再生します。",
 			found: (count: number) => `${count} track(s) found`,
 			noTracks: "曲がありません。下から追加してください。",
 			addTrack: "曲を追加",
@@ -1556,24 +1541,15 @@ export const ja: Translations = {
 			showQueue: "再生キューを表示",
 			showQueueDesc: "再生操作の下に曲の一覧を表示します。",
 			stereoHeading: "Stereoプラグイン",
-			stereoMissing:
-				"Stereo is not installed. Add it from the community plugin browser, " +
-				"then pick this source again.",
-			stereoUnconfigured:
-				"Stereo is installed but has no server yet — add your Navidrome or " +
-				"Subsonic address in its settings.",
-			stereoReady:
-				"Connected to Stereo. Queue music in Stereo and this card controls " +
-				"what it plays.",
+			stereoMissing: "Stereoがインストールされていません。コミュニティプラグインから追加して、再度この取得元を選択してください。",
+			stereoUnconfigured: "Stereoはインストールされていますが、サーバーが設定されていません。Stereoの設定でNavidromeまたはSubsonicのアドレスを追加してください。",
+			stereoReady: "Stereoに接続済みです。Stereoで音楽を再生キューに追加すると、このカードから再生を操作できます。",
 			openStereo: "Stereoを開く",
 			browsePlugins: "設定を開く",
 		},
 		title: "カード設定",
 		/** Shown as the tooltip on tile icon fields (launchpad, templater). */
-		iconHelp:
-			"Enter a Lucide icon id (e.g. “home”, “star”, “calendar”) — browse them at " +
-			"lucide.dev/icons. You can also enter a vault image path (e.g. " +
-			"Attachments/icon.png) to use your own picture as the icon.",
+		iconHelp: "LucideアイコンID（例：「home」「star」「calendar」）を入力します。lucide.dev/iconsで確認できます。保管庫内の画像パス（例：Attachments/icon.png）を指定して自分の画像を使用することもできます。",
 		/** Tabs across the top of the card settings modal. */
 		tabs: {
 			content: "コンテンツ",
@@ -1583,23 +1559,18 @@ export const ja: Translations = {
 		type: "種類",
 		typeDesc: "このカードに表示する内容。",
 		cardTitle: "タイトル",
-		cardTitleDesc:
-			"Shown in the card's header. Leave empty for a headerless card.",
+		cardTitleDesc: "カードのヘッダーに表示されます。空欄ならヘッダーを表示しません。",
 		cardTitlePlaceholder: "タイトル",
 		mobile: {
 			heading: "狭い画面での表示",
 			hidden: "非表示",
-			hiddenDesc:
-				"Leave this card out when the board stacks into one column. For cards that need width to make sense — a wide table, a board view — hiding beats squeezing.",
+			hiddenDesc: "ダッシュボードが1列表示になった場合にこのカードを非表示にします。横幅が必要な表やボードなどは、無理に縮小するより非表示にすると見やすくなります。",
 			collapsed: "折りたたんだ状態で開始",
-			collapsedDesc:
-				"Show only the card's title row, and build the card when it is tapped open. A card nobody opens costs one row and runs nothing.",
+			collapsedDesc: "カードのタイトル行だけを表示し、タップして開いたときにカードを構築します。開かないカードは1行のみを占め、処理も実行しません。",
 			height: "高さ",
-			heightDesc:
-				"Height in pixels when stacked. Left empty, the card keeps its own height, capped so a tall card can't fill the screen on its own.",
+			heightDesc: "1列表示時の高さ（ピクセル）。空欄なら元の高さを維持しますが、高いカードが画面全体を占めないよう上限が適用されます。",
 			order: "位置",
-			orderDesc:
-				"Where this card comes in the stack, counting from 0. Left empty, it follows the order the board reads in — top to bottom, left to right.",
+			orderDesc: "1列表示でのカードの位置を0から数えて指定します。空欄なら元の読み取り順（上から下、左から右）に従います。",
 			autoPlaceholder: "自動",
 		},
 		resetSize: "既定のサイズに戻す",
@@ -1654,18 +1625,15 @@ export const ja: Translations = {
 		},
 		embed: {
 		section: "セクション",
-		sectionDesc:
-			"Show only part of the note: a heading (with everything under it) or a single block. Leave empty for the whole note.",
+		sectionDesc: "ノートの一部だけを表示します。見出しとその配下の内容、または単一のブロックを指定できます。空欄ならノート全体を表示します。",
 		sectionPlaceholder: "#見出し または #^ブロックID",
 		sectionPick: "見出しまたはブロックを選択",
 		sectionPickerPlaceholder: "このノートの見出しまたはブロックを選択",
 		sectionMissing: (section: string) =>
 			`This note has no “${section}” — pick another heading or block.`,
 		sectionHeading: "セクションの見出しを表示",
-		sectionHeadingDesc:
-			"Draw the section's own heading inside the card. Turn off when the card's title already says what it shows.",
-		sectionReadOnly:
-			"A section is drawn read-only — its checkboxes still tick in the note. Clear the section to edit the note in the card.",
+		sectionHeadingDesc: "セクション自身の見出しをカード内に表示します。カードタイトルと重複する場合はオフにしてください。",
+		sectionReadOnly: "セクションは読み取り専用で表示されますが、チェックボックスは元のノートに反映されます。カード内でノートを編集するにはセクション指定を解除してください。",
 			file: "埋め込むファイル",
 			fileDesc: "保管庫内のノート、画像、Canvas、または.baseファイル。",
 			filePlaceholder: "埋め込むファイルのパス",
@@ -1679,15 +1647,10 @@ export const ja: Translations = {
 			baseViewUnsupported: (count: number) =>
 				`${count} view${count === 1 ? "" : "s"} with unsupported wikilink characters were hidden.`,
 			zoom: "拡大",
-			zoomDesc:
-				"Scale the embedded content. Applies when you close this dialog.",
-			zoomImageDesc:
-				"Scale the picture inside the frame it was fitted to — zooming a " +
-				"cropped picture crops in further. Applies when you close this dialog.",
+			zoomDesc: "埋め込みコンテンツの表示倍率を変更します。このダイアログを閉じると適用されます。",
+			zoomImageDesc: "画像を収めた枠内で表示倍率を変更します。切り抜き画像を拡大するとさらに切り抜かれます。ダイアログを閉じると適用されます。",
 			imageFit: "画像のサイズ調整",
-			imageFitDesc:
-				"How the picture fills the card. Every mode but the first hands it " +
-				"the whole card, edge to edge.",
+			imageFitDesc: "画像をカード内に表示する方法です。最初のモード以外はカード全体に画像を配置します。",
 			imageFits: {
 				natural: "元のサイズ",
 				contain: "画像全体を表示",
@@ -1699,35 +1662,28 @@ export const ja: Translations = {
 			imagePositionDesc: "カード内での画像の配置。",
 			imagePositionCropDesc: "切り抜きで残す画像の部分。",
 			imagePositions: {
-				"top-left": "Top left",
+				"top-left": "左上",
 				top: "上",
-				"top-right": "Top right",
+				"top-right": "右上",
 				left: "左",
 				center: "中央",
 				right: "右",
-				"bottom-left": "Bottom left",
+				"bottom-left": "左下",
 				bottom: "下",
-				"bottom-right": "Bottom right",
+				"bottom-right": "右下",
 			},
 			editable: "編集可能",
-			editableDesc:
-				"Edit the embedded note's text in place (Markdown notes only).",
+			editableDesc: "埋め込んだノートをその場で編集できます（Markdownノートのみ）。",
 			livePreview: "ライブプレビュー",
-			livePreviewDesc:
-				"Edit in Obsidian's own Live Preview editor instead of the plain " +
-				"raw-Markdown box, so formatting renders as you type. Off shows the " +
-				"raw Markdown source, edited on double-click.",
+			livePreviewDesc: "プレーンなMarkdown入力欄の代わりにObsidianのライブプレビューエディターで編集します。入力中に書式が表示されます。オフの場合は生のMarkdownを表示し、ダブルクリックで編集します。",
 			hideBaseHeader: "Baseのヘッダーを非表示",
-			hideBaseHeaderDesc:
-				"For embedded .base files, hide the Bases view's own toolbar (view switcher and filter/property controls) so only the results show.",
+			hideBaseHeaderDesc: "埋め込んだ.baseファイルで、Basesのツールバー（ビュー切り替え、フィルター、プロパティ操作）を非表示にし、結果のみ表示します。",
 			openButton: "開くボタン",
-			openButtonDesc:
-				"Show a button that opens the embedded file in its own tab. Off by default.",
+			openButtonDesc: "埋め込んだファイルを専用タブで開くボタンを表示します。既定ではオフです。",
 		},
 		slideshow: {
 			source: "スライドの参照元",
-			sourceDesc:
-				"A list you pick picture by picture, every image in a folder, or every note in a folder.",
+			sourceDesc: "個別に選択した画像、フォルダ内のすべての画像、またはフォルダ内のすべてのノート。",
 			sourceList: "画像の一覧",
 			sourceFolder: "画像フォルダ",
 			sourceNotes: "フォルダ内のノート",
@@ -1750,8 +1706,7 @@ export const ja: Translations = {
 			folderCount: (count: number) =>
 				count === 1 ? "1 image found here right now." : `${count} images found here right now.`,
 			notesFolder: "ノートのフォルダ",
-			notesFolderDesc:
-				"Every note in this folder is shown, one page at a time. Leave empty for the vault root.",
+			notesFolderDesc: "このフォルダ内のすべてのノートを1ページずつ表示します。空欄なら保管庫のルートです。",
 			notesCount: (count: number) =>
 				count === 1 ? "1 note found here right now." : `${count} notes found here right now.`,
 			playbackHeading: "再生",
@@ -1768,25 +1723,17 @@ export const ja: Translations = {
 				random: "ランダム",
 			},
 			advance: "画像の切り替え",
-			advanceDesc:
-				"What moves the card on: a timer, the calendar, or nothing but the " +
-				"controls. A daily card works its picture out from today's date, so it " +
-				"stays put all day however often the board is redrawn — and both it and " +
-				"a manual card remember where they were left.",
+			advanceDesc: "タイマー、カレンダー、手動操作のどれでカードを切り替えるか設定します。日替わりカードは今日の日付から画像を決定するため、ダッシュボードを再描画してもその日は同じ画像を表示します。日替わりと手動のカードは最後の位置を記憶します。",
 			advances: {
 				timer: "タイマーで切り替え",
 				daily: "1日1回",
 				manual: "手動のみ",
 			},
 			interval: "画像1枚あたりの秒数",
-			intervalDesc:
-				"How long each picture is shown. 0 holds the first picture and turns the " +
-				"rotation off; low power mode pauses it too.",
+			intervalDesc: "各画像の表示時間。0にすると最初の画像を表示し続け、切り替えを停止します。省電力モードでも停止します。",
 			intervalAria: "各画像の表示秒数",
 			days: "画像1枚あたりの日数",
-			daysDesc:
-				"How many days each picture is kept before the next one takes over. " +
-				"1 changes at midnight; 7 gives you a picture of the week.",
+			daysDesc: "次の画像に切り替えるまでの日数。1なら深夜0時に切り替わり、7なら週替わりになります。",
 			daysAria: "各画像の表示日数",
 			transition: "切り替え効果",
 			transitionDesc: "画像を切り替えるときの効果。",
@@ -1799,8 +1746,7 @@ export const ja: Translations = {
 			transitionSpeed: "切り替え時間",
 			transitionSpeedDesc: "切り替えにかかる時間（ミリ秒）。",
 			kenBurns: "緩やかなズーム",
-			kenBurnsDesc:
-				"Drift slowly into each picture while it is shown (the “Ken Burns” effect).",
+			kenBurnsDesc: "各画像の表示中にゆっくり拡大します（Ken Burns効果）。",
 			displayHeading: "表示",
 			fit: "サイズ調整",
 			fitDesc: "各画像をカード内に収める方法。",
@@ -1809,26 +1755,21 @@ export const ja: Translations = {
 				contain: "画像全体を表示",
 			},
 			controls: "操作ボタン",
-			controlsDesc:
-				"Show previous / pause / next buttons and the position, on hover. On by default.",
+			controlsDesc: "ホバー時に前へ・一時停止・次へボタンと現在位置を表示します。既定ではオンです。",
 			caption: "キャプション",
-			captionDesc:
-				"Show each picture's caption over it, falling back to its file name.",
+			captionDesc: "各画像のキャプションを重ねて表示します。未指定の場合はファイル名を使用します。",
 			pauseOnHover: "ホバー中に一時停止",
 			pauseOnHoverDesc: "ポインターがカード上にある間は現在の画像を表示し続けます。",
 			openButton: "開くボタン",
-			openButtonDesc:
-				"Show a button that opens the picture on screen in its own tab. Off by default.",
+			openButtonDesc: "表示中の画像を専用タブで開くボタンを表示します。既定ではオフです。",
 		},
 		daily: {
 			editable: "編集可能",
-			editableDesc:
-				"Edit today's note in place instead of read-only. Saves to the vault.",
+			editableDesc: "今日のノートを読み取り専用ではなくその場で編集できます。変更は保管庫に保存されます。",
 			openButton: "開くボタン",
 			openButtonDesc: "今日のノートをエディターで開くボタンを表示します。",
 			info: "デイリーノート",
-			infoDesc:
-				"Today's note is resolved from the core Daily notes plugin's date format and folder. The card updates live as you edit.",
+			infoDesc: "コアプラグインのデイリーノートの日付形式とフォルダから今日のノートを特定します。編集内容はカードにリアルタイムで反映されます。",
 		},
 		periodic: {
 			source: "参照元",
@@ -1838,15 +1779,11 @@ export const ja: Translations = {
 				journals: "Journals",
 			},
 			journal: "ジャーナル",
-			journalDesc:
-				"Which journal this card follows. It always shows that journal's " +
-				"current note, so the card moves on by itself when the period ends.",
+			journalDesc: "このカードが参照するジャーナル。常に現在の期間のノートを表示するため、期間が終わると自動的に切り替わります。",
 			chooseJournal: "ジャーナルを選択",
 			noJournals: "ジャーナルがありません",
 			granularity: "期間",
-			granularityDesc:
-				"Which periodic note this card shows. It is always the current one, so " +
-				"the card moves on by itself when the period ends.",
+			granularityDesc: "このカードが表示する定期ノートの種類。常に現在の期間のノートを表示するため、期間が終わると自動的に切り替わります。",
 			granularities: {
 				day: "毎日",
 				week: "毎週",
@@ -1855,37 +1792,23 @@ export const ja: Translations = {
 				year: "毎年",
 			},
 			editable: "編集可能",
-			editableDesc:
-				"Edit the note in place instead of read-only. Saves to the vault.",
+			editableDesc: "ノートを読み取り専用ではなくその場で編集できます。変更は保管庫に保存されます。",
 			openButton: "開くボタン",
 			openButtonDesc: "ノートをエディターで開くボタンを表示します。",
 			info: "Periodic Notes",
-			infoDesc:
-				"The note is resolved from the Periodic Notes plugin's own folder, date " +
-				"format and template, and a missing one is created by Periodic Notes " +
-				"itself. The card updates live as you edit.",
-			missingDesc:
-				"This card needs the Periodic Notes community plugin. Install and enable " +
-				"it, then turn on the note type you want here.",
+			infoDesc: "Periodic Notes自身のフォルダ、日付形式、テンプレートからノートを特定し、不足していればPeriodic Notesが作成します。編集内容はカードにリアルタイムで反映されます。",
+			missingDesc: "このカードにはPeriodic Notesコミュニティプラグインが必要です。インストールして有効にし、ここで表示するノートの種類を選んでください。",
 			journalsInfo: "Journals",
-			journalsInfoDesc:
-				"The note is resolved from the journal's own folder, name template and " +
-				"note template, and a missing one is created by Journals itself — " +
-				"prompts and all. The card updates live as you edit.",
-			journalsMissingDesc:
-				"This card needs the Journals community plugin. Install and enable it, " +
-				"then create a journal to follow here.",
+			journalsInfoDesc: "ジャーナルのフォルダ、名前のテンプレート、ノートのテンプレートからノートを特定します。不足していればJournalsが入力案内も含めて作成します。編集内容はカードにリアルタイムで反映されます。",
+			journalsMissingDesc: "このカードにはJournalsコミュニティプラグインが必要です。インストールして有効にし、参照するジャーナルを作成してください。",
 		},
 		web: {
 			url: "URL",
 			urlPlaceholder: "https://example.com",
 			trusted: "信頼済みサイト",
-			trustedDesc:
-				"Allow the page same-origin access (cookies, storage). Only enable " +
-				"for sites you trust — it relaxes the iframe sandbox.",
+			trustedDesc: "ページに同一オリジンへのアクセス（Cookie、ストレージ）を許可します。iframeのサンドボックス制限を緩和するため、信頼できるサイトにのみ有効にしてください。",
 			autoRefresh: "自動更新",
-			autoRefreshDesc:
-				"Re-render this card every N seconds to pick up changes. 0 = off.",
+			autoRefreshDesc: "変更を取得するためN秒ごとにカードを再描画します。0で無効になります。",
 			refreshIntervalAria: "更新間隔（秒）",
 		},
 		recent: {
@@ -1894,32 +1817,23 @@ export const ja: Translations = {
 			displayList: "リスト",
 			displayTiles: "タイル",
 			titleAdvanced: "詳細設定",
-			titleAdvancedDesc:
-				"Name notes by a frontmatter property instead of the file name — aliases, " +
-				"or a title your vault keeps for the purpose. Notes without it keep their " +
-				"file name. Off shows file names.",
+			titleAdvancedDesc: "ファイル名の代わりにfrontmatterのプロパティ（aliasesやタイトル用のプロパティ）を使ってノート名を表示します。該当プロパティがないノートはファイル名を表示します。オフの場合はファイル名を使用します。",
 			titleProperty: "プロパティからタイトルを取得",
-			titlePropertyDesc:
-				"A property whose first non-blank entry names the note. Names are matched " +
-				"regardless of case; a note without it is listed under its file name.",
+			titlePropertyDesc: "最初の空でない値をノート名として使用するプロパティ。大文字・小文字を区別せずに照合し、該当プロパティがないノートはファイル名を表示します。",
 			titlePropertyPlaceholder: "aliases",
 			fit: "カードの高さに合わせる",
-			fitDesc:
-				"List as many files as the card is tall enough to show, instead of a " +
-				"fixed number. Resizing the card changes how many appear.",
+			fitDesc: "固定件数ではなく、カードの高さに収まる件数のファイルを表示します。カードのサイズ変更に応じて件数が変わります。",
 			count: "ファイル数",
 			countDesc: (max: number) =>
 				`How many recently-opened files to list — at most ${max}, which is as ` +
 				`far back as Hearth's recent-file history goes.`,
 			types: "ファイルの種類",
-			typesDesc: "Only list files of the selected types. Pick any combination; none selected shows every type.",
+			typesDesc: "選択した種類のファイルのみ表示します。複数選択できます。未選択の場合はすべて表示します。",
 		},
 		bookmarks: {
 			heading: "フォルダのブックマーク",
 			folderTarget: "フォルダのブックマークを開く方法",
-			folderTargetDesc:
-				"In Hearth's folder browser, or in Obsidian's own file explorer in " +
-				"the sidebar.",
+			folderTargetDesc: "Hearthのフォルダブラウザー、またはObsidianのサイドバーのファイルエクスプローラーで開きます。",
 		},
 		folder: {
 			folder: "フォルダ",
@@ -1927,9 +1841,7 @@ export const ja: Translations = {
 			folderPlaceholder: "Projects/2026",
 			pickFolder: "フォルダを選択",
 			sort: "順序",
-			sortDesc:
-				"How the contents are ordered. Under Hearth's own orders folders lead " +
-				"and sort by name, the way the file explorer does.",
+			sortDesc: "内容の並べ替え順です。Hearth独自の並べ替えでは、ファイルエクスプローラーと同様にフォルダを先に名前順で表示します。",
 			sorts: {
 				explorer: "ファイルエクスプローラーと同じ",
 				name: "名前（昇順）",
@@ -1949,158 +1861,130 @@ export const ja: Translations = {
 			displayList: "リスト",
 			displayTiles: "タイル",
 			count: "項目数",
-			countDesc:
-				"How many the card lists before it says how many are left. The browser " +
-				"it opens is never capped.",
+			countDesc: "残り件数を表示するまでの一覧の件数。開いたブラウザー内では件数を制限しません。",
 			counts: "項目数の表示",
 			countsDesc: "各サブフォルダ内の項目数を表示します。",
 			navigate: "サブフォルダを開く方法",
-			navigateDesc:
-				"In a dialog, in the card itself — which then grows a path row " +
-				"with a way back up, and stays where you left it — or in " +
-				"Obsidian's own file explorer in the sidebar.",
+			navigateDesc: "ダイアログ、カード内（パスと上の階層に戻る操作が表示され、最後に開いた場所を保持）、またはObsidianのサイドバーのファイルエクスプローラーで開きます。",
 			navigateModal: "フォルダブラウザー内",
 			navigateCard: "カード内",
 			navigateExplorer: "ファイルエクスプローラー内",
 			browse: "カードからブラウザーを開く",
-			browseDesc:
-				"Clicking the card's empty space — or its folder button — opens the " +
-				"folder in a browser with a breadcrumb, where every folder can be " +
-				"stepped into.",
+			browseDesc: "カードの空白部分またはフォルダボタンをクリックすると、パンくずリスト付きのフォルダブラウザーが開き、各フォルダの中へ移動できます。",
 			browseIn: "ブラウザーを開く",
-			browseInDesc:
-				"In a dialog over the board — with a button that moves it to a tab — " +
-				"or straight in a tab of its own, where the folder has the whole page.",
+			browseInDesc: "ダッシュボード上のダイアログ（タブに移動するボタン付き）、または専用タブでフォルダ全体を開きます。",
 			browseInModal: "ダイアログ内",
 			browseInTab: "新規タブ内",
 			browserView: "ブラウザーのレイアウト",
-			browserViewDesc:
-				"How the browser shows the folder, separately from the card: a list " +
-				"of rows, or larger tiles with a preview of each note.",
+			browserViewDesc: "カードとは別に、ブラウザーでフォルダを表示する方法を設定します。リスト、または各ノートのプレビュー付きの大きなタイルを選択できます。",
 			preview: "ノートのプレビュー",
 			previewDesc: "プロパティを除いた各ノート本文の冒頭をタイルに表示します。",
 			previewSize: "プレビューテキストのサイズ",
 			previewSizeDesc: "ピクセル単位。既定ではノートを識別できる程度の小さな文字です。",
 			images: "画像プレビュー",
-			imagesDesc:
-				"Pictures show themselves on their tiles, and a note shows its first " +
-				"embedded image as a cover. Only on the Full performance tier: a " +
-				"picture is the whole file decoded, which a lighter tier is there to avoid.",
+			imagesDesc: "画像のタイルには画像自体を、ノートのタイルには最初の埋め込み画像をカバーとして表示します。画像ファイル全体をデコードするため、最大品質設定でのみ有効です。",
 		},
 		calendar: {
 			view: "レイアウト",
 			viewDesc: "月表示はグリッド、予定一覧は今後の日付をリストで表示します。",
-			viewMonth: "Month grid",
-			viewAgenda: "Agenda",
+			viewMonth: "月間グリッド",
+			viewAgenda: "予定一覧",
 			agendaDays: "今後の日数",
-			agendaDaysDesc: "How many days the agenda lists, starting from today.",
-			weekNumbers: "Week numbers",
-			weekNumbersDesc: "Show an ISO week-number column down the left edge.",
-			heatmap: "Heatmap",
-			heatmapDesc: "Tint each day by note activity that day.",
-			heatmapCounts: "Heatmap counts",
-			externalCalendars: "External calendars",
-			externalCalendarsDesc:
-				"Subscribe to ICS/iCal feeds (Google, iCloud, Fastmail, Nextcloud…). Events appear as coloured dots on the grid and are listed in the agenda view.",
-			operonTasks: "Show Operon tasks",
-			operonTasksDesc:
-				"Mark days that have an Operon task due, and list those tasks in the " +
-				"agenda. Reads through Operon's developer API, so it needs Operon " +
-				"approved in Settings → Hearth → Integrations. Tasks that are only " +
-				"scheduled (no due date) aren't included.",
-			operonTaskColor: "Operon task colour",
-			operonTaskColorDesc: "Colour of the task markers. Defaults to the accent colour.",
+			agendaDaysDesc: "今日から何日分の予定を表示するか。",
+			weekNumbers: "週番号",
+			weekNumbersDesc: "左端にISO週番号の列を表示します。",
+			heatmap: "ヒートマップ",
+			heatmapDesc: "各日のノートの利用状況に応じて色を付けます。",
+			heatmapCounts: "ヒートマップの件数",
+			externalCalendars: "外部カレンダー",
+			externalCalendarsDesc: "ICS・iCalフィード（Google、iCloud、Fastmail、Nextcloudなど）を購読します。予定はグリッド上に色付きの点で表示され、予定一覧にも表示されます。",
+			operonTasks: "Operonタスクを表示",
+			operonTasksDesc: "Operonタスクの期限日にマーカーを付け、予定一覧に表示します。Operonの開発者APIを使用するため、設定 → Hearth → 連携でOperonの承認が必要です。期限なしの予定タスクは対象外です。",
+			operonTaskColor: "Operonタスクの色",
+			operonTaskColorDesc: "タスクのマーカーの色。既定ではアクセントカラーを使用します。",
 			sourceNamePlaceholder: "名前",
-			sourceUrlPlaceholder: "ICS/iCal URL (https:// or webcal://)",
-			sourceShow: "Show this calendar",
-			sourceHide: "Hide this calendar",
-			sourceRemove: "Remove calendar",
-			addCalendar: "Add calendar",
-			refresh: "Refresh every",
-			refreshDesc: "How often to re-fetch calendars, in minutes. 0 fetches only on open.",
-			eventNoteHeading: "Event notes",
-			eventNoteDesc:
-				"The note “Create note” in the event popup makes. It works like an Obsidian Web Clipper template: a name, a folder, typed properties and a body, each taking {{variables}} and filters.",
-			eventNoteEnabled: "Show “Create note”",
-			eventNoteEnabledDesc: "Offer a create-note button in the event details popup.",
-			chipsHeading: "Entry details",
-			chipsDesc:
-				"Choose what each agenda entry shows beside its title. Turn off what you don't need — on a narrow card the markers compete with the title itself.",
-			chipTime: "Time",
-			chipTimeDesc: "The start time, or “All day”.",
-			chipSource: "Calendar name",
-			chipSourceDesc: "Which calendar an entry came from. Only ever shown with more than one source.",
+			sourceUrlPlaceholder: "ICS・iCal URL（https:// または webcal://）",
+			sourceShow: "このカレンダーを表示",
+			sourceHide: "このカレンダーを非表示",
+			sourceRemove: "カレンダーを削除",
+			addCalendar: "カレンダーを追加",
+			refresh: "更新間隔",
+			refreshDesc: "カレンダーを再取得する間隔（分）。0なら開いたときのみ取得します。",
+			eventNoteHeading: "予定ノート",
+			eventNoteDesc: "予定のポップアップで「ノートを作成」を押すと作成されるノートです。Obsidian Web Clipperのテンプレートと同様に、名前、フォルダ、型付きプロパティ、本文を指定でき、それぞれで{{variables}}とフィルターを使用できます。",
+			eventNoteEnabled: "「ノートを作成」を表示",
+			eventNoteEnabledDesc: "予定詳細ポップアップにノート作成ボタンを表示します。",
+			chipsHeading: "予定の詳細",
+			chipsDesc: "予定一覧の各項目のタイトル横に表示する内容を選択します。狭いカードではマーカーとタイトルの表示領域が競合するため、不要なものはオフにしてください。",
+			chipTime: "時刻",
+			chipTimeDesc: "開始時刻または「終日」。",
+			chipSource: "カレンダー名",
+			chipSourceDesc: "項目の参照元カレンダー。参照元が複数ある場合のみ表示します。",
 			chipStatus: "ステータス",
-			chipStatusDesc: "A task's TaskNotes status, e.g. “In progress”. Off by default.",
+			chipStatusDesc: "TaskNotesのタスクのステータス（例：「進行中」）。既定ではオフです。",
 			chipPriority: "優先度",
-			chipPriorityDesc: "A task's TaskNotes priority, e.g. “High”.",
-			chipDue: "Due marker",
-			chipDueDesc: "The “Due” badge on a due-date entry.",
-			chipRecurring: "Recurring marker",
-			chipRecurringDesc: "The “Recurring” badge on a repeating task.",
-			chipTimeblock: "Timeblock marker",
-			chipTimeblockDesc: "The “Timeblock” badge on a timeblock.",
-			checkboxHeading: "Checkbox tasks",
-			checkboxDesc:
-				"Draw Markdown checkbox tasks (- [ ] …) on the calendar by the dates written on them in the Tasks format: 📅 due and ⏳ scheduled. Tasks without a date aren't shown.",
-			checkboxEnabled: "Use checkbox tasks",
-			checkboxEnabledDesc: "Read dated checkbox tasks from your notes.",
+			chipPriorityDesc: "TaskNotesのタスクの優先度（例：「高」）。",
+			chipDue: "期限マーカー",
+			chipDueDesc: "期限の項目に「期限」バッジを表示します。",
+			chipRecurring: "繰り返しマーカー",
+			chipRecurringDesc: "繰り返しタスクに「繰り返し」バッジを表示します。",
+			chipTimeblock: "タイムブロックマーカー",
+			chipTimeblockDesc: "タイムブロックに「タイムブロック」バッジを表示します。",
+			checkboxHeading: "チェックボックスタスク",
+			checkboxDesc: "Markdownのチェックボックスタスク（- [ ] …）を、Tasks形式で記載した日付（📅期限、⏳予定日）に基づいてカレンダーに表示します。日付がないタスクは表示しません。",
+			checkboxEnabled: "チェックボックスタスクを使用",
+			checkboxEnabledDesc: "ノートから日付付きのチェックボックスタスクを読み取ります。",
 			checkboxScheduled: "予定日",
-			checkboxScheduledDesc: "Draw a task on its ⏳ scheduled date.",
+			checkboxScheduledDesc: "タスクを⏳予定日に表示します。",
 			checkboxDue: "期限",
-			checkboxDueDesc: "Draw a task on its 📅 due date.",
-			checkboxCompletedDesc: "Keep ticked-off tasks on the calendar, struck through.",
-			checkboxCompleteDesc: "Show a checkbox on each task that ticks it off in its note.",
+			checkboxDueDesc: "タスクを📅期限日に表示します。",
+			checkboxCompletedDesc: "完了したタスクも取り消し線付きでカレンダーに表示します。",
+			checkboxCompleteDesc: "各タスクにチェックボックスを表示し、元のノートのタスクを完了にできます。",
 			checkboxFolders: "フォルダ",
-			checkboxFoldersDesc: "Only read notes in these folders (comma-separated). Empty reads the whole vault.",
+			checkboxFoldersDesc: "指定したフォルダのノートのみ読み取ります（コンマ区切り）。空欄なら保管庫全体を対象にします。",
 			checkboxColor: "色",
-			checkboxColorDesc: "Colour of checkbox-task entries.",
+			checkboxColorDesc: "チェックボックスタスクの項目の色。",
 			taskNotesHeading: "TaskNotes",
-			taskNotesDesc:
-				"Use TaskNotes as an event source. The card mirrors what TaskNotes' own calendar shows — scheduled tasks, due dates, recurring occurrences, timeblocks and the calendars subscribed inside TaskNotes — using TaskNotes' own field names, statuses and colours.",
-			taskNotesMissing:
-				"TaskNotes isn't enabled in this vault. Install and enable it to use it as a calendar source.",
-			taskNotesEnabled: "Use TaskNotes",
-			taskNotesEnabledDesc: "Draw TaskNotes items on this calendar.",
-			taskNotesScheduled: "Scheduled tasks",
-			taskNotesScheduledDesc:
-				"Tasks on their scheduled date, sized by their time estimate.",
-			taskNotesDue: "Due dates",
-			taskNotesDueDesc: "Tasks on their due date.",
-			taskNotesRecurring: "Recurring tasks",
-			taskNotesRecurringDesc:
-				"Unroll a recurring task into one entry per occurrence. Off shows only its next date.",
-			taskNotesTimeblocks: "Timeblocks",
-			taskNotesTimeblocksDesc: "Timeblocks written into your daily notes.",
+			taskNotesDesc: "TaskNotesを予定の参照元として使用します。TaskNotesのカレンダーに表示される予定タスク、期限、繰り返しの各回、タイムブロック、購読カレンダーを、TaskNotes自身のプロパティ名、ステータス、色に従って表示します。",
+			taskNotesMissing: "この保管庫ではTaskNotesが無効です。カレンダーの参照元として使用するにはインストールして有効にしてください。",
+			taskNotesEnabled: "TaskNotesを使用",
+			taskNotesEnabledDesc: "このカレンダーにTaskNotesの項目を表示します。",
+			taskNotesScheduled: "予定タスク",
+			taskNotesScheduledDesc: "タスクを予定日に表示します。所要時間の見積もりに応じて表示サイズが変わります。",
+			taskNotesDue: "期限",
+			taskNotesDueDesc: "タスクを期限日に表示します。",
+			taskNotesRecurring: "繰り返しタスク",
+			taskNotesRecurringDesc: "繰り返しタスクを各回の項目に展開します。オフの場合は次回の日付のみ表示します。",
+			taskNotesTimeblocks: "タイムブロック",
+			taskNotesTimeblocksDesc: "デイリーノートに記載されたタイムブロック。",
 			taskNotesFollows: (on: boolean) =>
 				`TaskNotes currently has this ${on ? "on" : "off"}.`,
-			taskNotesFollowReset: "Follow TaskNotes",
-			taskNotesCompleted: "Show completed",
-			taskNotesCompletedDesc: "Keep finished tasks on the calendar, struck through.",
-			taskNotesArchived: "Show archived",
-			taskNotesArchivedDesc: "Include tasks carrying TaskNotes' archive tag.",
-			taskNotesComplete: "Complete from the calendar",
-			taskNotesCompleteDesc:
-				"Offer a completion box on each task, writing back exactly what TaskNotes writes (per-occurrence for recurring tasks).",
-			taskNotesSubscriptions: "TaskNotes calendars",
+			taskNotesFollowReset: "TaskNotesの設定に従う",
+			taskNotesCompleted: "完了済みを表示",
+			taskNotesCompletedDesc: "完了したタスクも取り消し線付きでカレンダーに表示します。",
+			taskNotesArchived: "アーカイブ済みを表示",
+			taskNotesArchivedDesc: "TaskNotesのアーカイブタグが付いたタスクを含めます。",
+			taskNotesComplete: "カレンダーから完了",
+			taskNotesCompleteDesc: "各タスクに完了チェックボックスを表示し、TaskNotesと同じ形式で書き戻します（繰り返しタスクでは各回ごと）。",
+			taskNotesSubscriptions: "TaskNotesのカレンダー",
 			taskNotesSubscriptionsDesc: (count: number) =>
 				`Also show the ${count} calendar${count === 1 ? "" : "s"} subscribed inside TaskNotes.`,
-			taskNotesSubscriptionsNone: "TaskNotes has no calendar subscriptions to show.",
+			taskNotesSubscriptionsNone: "表示できるTaskNotesの購読カレンダーがありません。",
 			taskNotesSubLoaded: (count: number) =>
 				`${count} event${count === 1 ? "" : "s"} loaded.`,
-			taskNotesSubPending: "Not loaded yet — refresh below.",
-			taskNotesSubDisabled: "Disabled in TaskNotes.",
-			taskNotesSubBlocked: "Not fetched: external calls are disabled in Hearth's settings.",
+			taskNotesSubPending: "未読み込みです。下から更新してください。",
+			taskNotesSubDisabled: "TaskNotesで無効化されています。",
+			taskNotesSubBlocked: "Hearthの設定で外部通信が無効なため取得していません。",
 			taskNotesSubFailed: (reason: string) => `Couldn't load: ${reason}`,
-			taskNotesSubNotCalendar: "the response wasn't an iCalendar feed.",
-			taskNotesSubMissingFile: "that file isn't in the vault.",
-			taskNotesSubRefresh: "Refresh calendars",
-			taskNotesColorBy: "Colour by",
-			taskNotesColorByDesc: "Where each task's colour comes from.",
-			taskNotesColorStatus: "TaskNotes status",
-			taskNotesColorPriority: "TaskNotes priority",
-			taskNotesColorFixed: "One fixed colour",
-			taskNotesColor: "Task colour",
+			taskNotesSubNotCalendar: "レスポンスがiCalendarフィードではありませんでした。",
+			taskNotesSubMissingFile: "そのファイルは保管庫内に存在しません。",
+			taskNotesSubRefresh: "カレンダーを更新",
+			taskNotesColorBy: "色分けの基準",
+			taskNotesColorByDesc: "各タスクの色の参照元。",
+			taskNotesColorStatus: "TaskNotesのステータス",
+			taskNotesColorPriority: "TaskNotesの優先度",
+			taskNotesColorFixed: "固定色",
+			taskNotesColor: "タスクの色",
 			taskNotesColorDesc: "Used for the fixed colour, and when TaskNotes defines none.",
 			taskNotesDueColor: "Due colour",
 			taskNotesDueColorDesc: "Optional separate colour for due-date entries.",
