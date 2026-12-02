@@ -1160,24 +1160,19 @@ export const ja: Translations = {
 			valueColorDesc: "CSSの色指定（例：#1e1e2e または rgb(30,30,46)）。",
 			valueImageDesc: "保管庫内の画像パス（例：Attachments/bg.png）。",
 			valueUrlDesc: "画像への直接URL。",
-			valueVideoDesc: "A video path in your vault, e.g. Attachments/loop.mp4. It plays muted on a loop.",
+			valueVideoDesc: "保管庫内の動画パス（例：Attachments/loop.mp4）。消音で繰り返し再生します。",
 			videoNote:
-				"A video backdrop is the heaviest thing Hearth can paint — it decodes a frame for as long as the board is open. It plays on the Full performance tier only; from Balanced down it stays frozen on its first frame.",
+				"動画背景は最も処理負荷が高く、ダッシュボードを開いている間はフレームをデコードします。最大品質設定でのみ再生し、バランス以下では最初のフレームを静止表示します。",
 			externalCallsDisabled:
-				"Not shown while \u201cDisable external calls\u201d is on in Behaviour: " +
-				"this background is fetched from the web. Pick a vault image instead, " +
-				"or turn the setting off.",
+				"「動作」で「外部通信を無効化」がオンになっている間は、この背景を表示できません。ウェブから取得するためです。保管庫内の画像を選ぶか、設定をオフにしてください。",
 			opacity: "不透明度",
 			opacityDesc:
-				"How much the background shows through. Lower is more subtle.",
+				"背景の見え方を調整します。値が低いほど控えめになります。",
 			blur: "ぼかし",
 			blurDesc: "背景のぼかし（ピクセル）。",
 			layout: "背景のレイアウト",
 			layoutDesc:
-				"Fill the whole view with the background, or wear it as a banner — " +
-				"a strip across the top of the board, the way a cover image sits " +
-				"above a note — with the cards below it on the theme's own surface. " +
-				"Each board can override this in its own settings.",
+				"背景をビュー全体に表示するか、ノートのカバー画像のように上部のバナーとして表示します。バナーの場合、その下のカードはテーマ本来の背景に配置されます。ダッシュボードごとの設定で上書きできます。",
 			layoutLabels: {
 				full: "背景全体",
 				banner: "バナー",
@@ -1186,10 +1181,10 @@ export const ja: Translations = {
 			bannerHeightDesc: "バナーの高さ（ピクセル）。",
 			bannerFade: "下端をフェード",
 			bannerFadeDesc:
-				"Let the banner dissolve into the page instead of ending on a hard line.",
+				"バナーの下端をページに自然になじませます。",
 			bannerFullWidth: "全幅",
 			bannerFullWidthDesc:
-				"Run the banner edge to edge instead of lining it up with the content below.",
+				"下のコンテンツ幅に合わせず、バナーを画面の端から端まで表示します。",
 			labels: {
 				default: "Hearthの既定値",
 				harbour: "港町",
@@ -1202,101 +1197,71 @@ export const ja: Translations = {
 			},
 			weatherHeading: "天気に連動する空",
 			weatherDesc:
-				"The board's backdrop becomes a painted sky — the same one the weather " +
-				"card's artistic style uses, spread across the whole window. Follow the " +
-				"real conditions over a place (from Open-Meteo; only the coordinates are " +
-				"sent, and nothing is fetched while external calls are off), or pin one " +
-				"sky and keep it, which needs no location and never goes online.",
+				"ダッシュボードの背景全体に、天気カードのアーティスティックスタイルと同じ空を描画します。指定地点の実際の天気に連動するか（Open-Meteoに座標のみ送信し、外部通信が無効な場合は取得しません）、位置情報や通信が不要な固定の空を使用できます。",
 			weatherNoPlace: "空を描画する地点を以下で選択してください。",
 			skySource: "空",
 			skySourceDesc:
-				"Follow the real weather somewhere, or keep one sky whatever it's doing outside.",
+				"指定地点の実際の天気に連動するか、固定の空を表示します。",
 			skySourceLive: "リアルタイムの天気",
 			skySourceFixed: "固定の空",
 			skyCondition: "条件",
 			skyConditionDesc: "常に表示する天気の状態。",
 			skyDaylight: "時間帯",
-			skyDaylightDesc: "Whether the sky follows your clock or stays day or night.",
+			skyDaylightDesc: "空を現在時刻に連動させるか、昼・夜に固定するかを設定します。",
 			skyDaylightAuto: "現在時刻に従う",
 			skyDaylightDay: "常に昼",
 			skyDaylightNight: "常に夜",
 			skyAnimate: "空のアニメーション",
 			skyAnimateDesc:
-				"Drifting clouds, falling rain and twinkling stars behind the board. Always " +
-				"off in low power mode, and for readers whose system asks for reduced motion.",
+				"ダッシュボードの背後に流れる雲、降る雨、瞬く星を表示します。省電力モードやOSの視覚効果を減らす設定では常に無効になります。",
 			skyDesign: "デザイン",
 			skyDesignDesc:
-				"The classic painted sky, or a flat Material 3 Expressive one with hills, bubbly clouds and a turning sun.",
+				"従来の描画された空、または丘・丸い雲・回転する太陽を使ったフラットなMaterial 3 Expressiveの空を選択します。",
 			wallpaperDesignDesc:
-				"Classic hills with a cabin — a morning in a light theme, a moonlit night in a dark one — " +
-				"or flat Material 3 Expressive shapes in tones of your accent colour. Drawn by Hearth, " +
-				"so nothing is downloaded.",
+				"小屋のある丘（ライトテーマでは朝、ダークテーマでは月夜）を描画する従来の背景、またはアクセントカラーを使ったMaterial 3 Expressiveのフラットな背景を選択します。Hearthが描画するため、ダウンロードは不要です。",
 			skyDesignClassic: "クラシック（描画）",
 			skyDesignExpressive: "表現豊か（フラット）",
 		},
 		behaviour: {
 			heading: "動作",
 			headingDesc:
-				"When and where Hearth opens, and the phone/tablet search-only mode.",
+				"Hearthを開くタイミングと場所、スマートフォン・タブレットの検索専用モード。",
 			openOnStartup: "起動時に開く",
 			openOnStartupDesc: "保管庫を読み込むときにホームビューを開きます。",
 			replaceNewTabs: "新規タブを置き換える",
 			replaceNewTabsDesc: "空の新規タブの代わりにホームビューを表示します。",
 			focusSearchOnOpen: "開いたときに検索欄へフォーカス",
 			focusSearchOnOpenDesc:
-				"Place the cursor in the search field whenever a home view opens, so " +
-				"you can start typing right away. Desktop only.",
+				"ホームビューを開くと検索欄にカーソルを置き、すぐに入力できるようにします。デスクトップのみ対応します。",
 			liveRefresh: "保管庫の変更時にリアルタイム更新",
 			liveRefreshDesc:
-				"Keep an open home view current as the vault changes — Recent, Bookmarks " +
-				"and saved-query cards update without reopening the tab. Switching back to " +
-				"the Hearth tab always refreshes it regardless of this setting.",
+				"保管庫の変更に合わせて開いているホームビューを更新します。最近のファイル、ブックマーク、保存済みクエリのカードをタブを開き直さずに更新します。この設定にかかわらずHearthタブに戻ると更新されます。",
 			liveSettingsSync: "同期された変更を反映",
 			liveSettingsSyncDesc:
-				"Apply dashboard changes made on another device as soon as sync brings " +
-				"them in, instead of at the next Obsidian restart. Leave this on unless " +
-				"a board reloading mid-session gets in your way.",
+				"別の端末でのダッシュボードの変更が同期された時点で反映します。次のObsidian再起動を待ちません。使用中の再読み込みが支障になる場合を除き、オンにしてください。",
 			deviceLocalState: "ビューの状態をこの端末に保持",
 			deviceLocalStateDesc:
-				"Remember the active dashboard and scroll position on this device only, " +
-				"so switching boards doesn't change data.json and scrolling doesn't " +
-				"rewrite workspace.json. Useful when the vault is synced with Git. " +
-				"Scroll positions are then forgotten when Obsidian restarts.",
+				"使用中のダッシュボードとスクロール位置をこの端末内にのみ保持します。ダッシュボードの切り替えでdata.json、スクロールでworkspace.jsonを変更しません。Gitで保管庫を同期する場合に便利です。Obsidianの再起動時にスクロール位置は失われます。",
 			legacyTag: "旧方式",
 			mobileSearchOnly: "モバイルモード（検索のみ）",
 			mobileSearchOnlyDesc:
-				"On phones and tablets, hide the dashboard and show only the search " +
-				"field. No effect on desktop.",
+				"スマートフォンとタブレットでダッシュボードを非表示にし、検索欄のみ表示します。デスクトップには影響しません。",
 			stackOnNarrow: "狭い画面ではカードを縦に並べる",
 			stackOnNarrowDesc:
-				"When the board is too narrow for its layout — a phone, or a narrow " +
-				"pane on the desktop — show the cards as one full-width column " +
-				"instead. Your layout is untouched and comes back at full width. " +
-				"Each card can be hidden, reordered, resized or collapsed for this " +
-				"column from its own settings.",
+				"スマートフォンやデスクトップの狭いペインではカードを全幅の1列に並べます。元のレイアウトは変更されず、画面幅が戻れば復元されます。各カードの設定で、この1列表示での非表示・並べ替え・サイズ変更・折りたたみを指定できます。",
 			narrowWidth: "狭い画面と判定する幅",
 			narrowWidthDesc:
-				"The width, in pixels, at which the board counts as narrow. Raise it " +
-				"to have a half-screen window switch to the narrow layout; lower it " +
-				"to keep the free-form layout in tighter panes. Individual " +
-				"dashboards can override this.",
+				"狭い画面と判定する幅（ピクセル）。値を上げると画面半分のウィンドウでも縦並びに切り替わり、下げると狭いペインでも自由配置を維持します。ダッシュボードごとに上書きできます。",
 			mobilePerformanceTier: "モバイルのパフォーマンス設定",
 			mobilePerformanceTierDesc:
-				"The tier to use on phones and tablets, where the animated sky and " +
-				"frosted glass are drawn on the smallest screen and paid for out of a " +
-				"battery. Your desktop tier is kept separately and is not changed.",
+				"スマートフォン・タブレットで使用するパフォーマンス設定です。空のアニメーションやすりガラスの描画はバッテリーを消費します。デスクトップの設定は別に保持され、変更されません。",
 			mobileTierMatch: "デスクトップと同じ",
 			disableExternalCalls: "外部通信を無効化",
 			disableExternalCallsDesc:
-				"Block all outbound network requests Hearth makes, including Jira, " +
-				"external calendars, RSS feeds, the calculator's currency-rate lookup, " +
-				"and background images and title icons given as a web address — those " +
-				"fall back to no picture and the Hearth crystal.",
+				"Jira、外部カレンダー、RSSフィード、計算機の為替レート取得、URL指定の背景画像やタイトルアイコンなど、Hearthからのすべての外部ネットワーク通信をブロックします。背景画像は表示されず、アイコンはHearthのクリスタルに戻ります。",
 			openIn: "ノートを開く場所",
 			openInDesc:
-				"Where a note goes when you open one from Hearth. \"Current tab\" replaces " +
-				"the home view, so Hearth behaves like any other tab. Ctrl/Cmd-click always " +
-				"opens a new tab regardless.",
+				"Hearthからノートを開く場所です。「現在のタブ」ではホームビューを置き換え、通常のタブと同様に動作します。Ctrl/Cmdを押しながらクリックした場合は設定に関係なく新規タブで開きます。",
 			openInModes: {
 				tab: "新規タブ",
 				same: "現在のタブ（Hearthを置き換え）",
@@ -1313,17 +1278,13 @@ export const ja: Translations = {
 				searchDesc: "検索バーと検索カードの検索結果。",
 				card: "カード内のノート",
 				cardDesc:
-					"Notes listed by Recent, Bookmarks, Favourites, Calendar, Heatmap and " +
-					"Tasks cards, and by mobile action buttons.",
+					"最近のファイル、ブックマーク、お気に入り、カレンダー、ヒートマップ、タスクの各カード、およびモバイルアクションボタンから開くノート。",
 				newNote: "Hearthが作成するノート",
-				newNoteDesc: "New notes, daily notes and event notes, opened as they're made.",
+				newNoteDesc: "作成した新規ノート、デイリーノート、予定ノートを開きます。",
 			},
 			openFromOutside: "Hearth以外から開くノート",
 			openFromOutsideDesc:
-				"The file explorer, the quick switcher, the graph — and anything a card " +
-				"embeds that opens links itself. Obsidian hands those to whichever tab " +
-				"is focused, so a Hearth tab gets taken over. Choose \"a new tab\" to keep " +
-				"the Hearth tab; the file explorer then stops following what you open.",
+				"ファイルエクスプローラー、クイックスイッチャー、グラフ、およびカードに埋め込まれたビューが開くリンクです。Obsidianは現在フォーカスされているタブで開くため、Hearthタブが置き換わります。「新規タブ」を選ぶとHearthタブを維持できますが、ファイルエクスプローラーは開いたノートに追従しなくなります。",
 			openFromOutsideModes: {
 				same: "現在のタブ（Hearthを置き換え）",
 				tab: "新規タブ（Hearthを開いたままにする）",
@@ -1332,13 +1293,10 @@ export const ja: Translations = {
 		mobileActions: {
 			heading: "モバイルアクションバー",
 			headingDesc:
-				"In Mobile mode (search only), this row of buttons replaces the " +
-				"“New note” button beside the search bar, appearing under the " +
-				"search field and filters instead. Each button can run a command, " +
-				"open a note or file, or open a URL — just like a launchpad tile.",
+				"モバイルモード（検索のみ）では検索バー横の「新規ノート」ボタンの代わりに、検索欄とフィルターの下にボタンを並べます。ランチャーのタイルと同様、各ボタンはコマンドの実行、ノートやファイル、URLを開く操作に対応します。",
 			showActionBar: "アクションバーを表示",
 			showActionBarDesc:
-				"Show the row of action buttons beneath the search field in Mobile mode.",
+				"モバイルモードで検索欄の下にアクションボタンを表示します。",
 			labelPlaceholder: "ラベル",
 			iconPlaceholder: "アイコン",
 			commandTooltip: (id: string) => `Command: ${id}`,
@@ -1355,20 +1313,16 @@ export const ja: Translations = {
 		integrations: {
 			heading: "すべての連携",
 			headingDesc:
-				"Everything Hearth can work with, listed whether or not it's installed. " +
-				"Most integrations need no setup — the ones that do say where their " +
-				"settings live.",
+				"インストール状況にかかわらず、Hearthが連携可能な項目を一覧表示します。多くの連携は設定不要です。設定が必要な場合は設定先を表示します。",
 			groups: {
 				plugin: "コミュニティプラグイン",
-				pluginDesc: "Hearth picks these up automatically once they're enabled.",
+				pluginDesc: "有効にするとHearthが自動的に検出します。",
 				core: "Obsidianコアプラグイン",
 				coreDesc:
-					"Built into Obsidian. Enable them in Settings → Core plugins if a " +
-					"card says one is missing.",
+					"Obsidianに内蔵されています。カードで不足が表示された場合は、設定 → コアプラグインで有効にしてください。",
 				service: "外部サービス",
 				serviceDesc:
-					"Cards that fetch over the network. All of them are silenced at once " +
-					"by “Disable external calls” under Behaviour → Privacy & network.",
+					"ネットワーク経由でデータを取得するカードです。動作 → プライバシーとネットワークの「外部通信を無効化」ですべて停止できます。",
 			},
 			status: {
 				enabled: "有効",
@@ -1379,9 +1333,9 @@ export const ja: Translations = {
 			},
 			/** Tooltip on the status pill, spelling out what it means for Hearth. */
 			statusTooltip: {
-				enabled: "Installed and enabled — Hearth is using it.",
-				disabled: "Installed but turned off, so Hearth can't use it right now.",
-				missing: "Not installed. Everything else in Hearth works without it.",
+				enabled: "インストール済み・有効。Hearthが使用しています。",
+				disabled: "インストール済みですが無効になっているため、Hearthでは利用できません。",
+				missing: "未インストール。他のHearthの機能は利用できます。",
 				external: "外部通信を使用します。プラグインではありません。",
 				always: "インストールは不要です。",
 			},
@@ -1390,18 +1344,18 @@ export const ja: Translations = {
 				section: "このタブの下部で設定できます。",
 				tab: (tab: string) => `Settings under ${tab}.`,
 				card: "ダッシュボード上のカードで設定します。",
-				pluginSettings: "Uses that plugin's own settings — nothing to set in Hearth.",
+				pluginSettings: "連携先プラグインの設定を使用します。Hearthでの設定は不要です。",
 				none: "設定は不要です。",
 			},
 			/** Row buttons. */
 			install: "インストール",
-			installTooltip: "Open this plugin in Obsidian's community plugin browser.",
+			installTooltip: "Obsidianのコミュニティプラグイン一覧でこのプラグインを開きます。",
 			goToSection: "表示",
 			goToTab: "開く",
 			/** One entry per id in `INTEGRATIONS`. */
 			items: {
 				tasksPlugin: {
-					name: "タスク",
+					name: "Tasks",
 					desc:
 						"A Tasks card can read the Tasks plugin's own tasks — its " +
 						"statuses (including custom ones) and task format — drawn by " +
@@ -1845,25 +1799,25 @@ export const ja: Translations = {
 			folderDesc: "Every audio file in this folder becomes a track.",
 			folderPlaceholder: "Music/Albums",
 			pickFolder: "フォルダを選択",
-			includeSubfolders: "Include subfolders",
+			includeSubfolders: "サブフォルダを含める",
 			includeSubfoldersDesc: "Take tracks from folders inside this one too.",
 			albums: "Show albums",
 			albumsDesc:
 				"List the subfolders as albums you can open, instead of one queue of " +
 				"every track. Opening an album shows its tracks; picking one plays the album.",
 			found: (count: number) => `${count} track(s) found`,
-			noTracks: "No tracks yet — add one below.",
-			addTrack: "Add a track",
-			pickTrack: "Pick an audio file",
-			missingTrack: "This file is no longer in the vault",
+			noTracks: "曲がありません。下から追加してください。",
+			addTrack: "曲を追加",
+			pickTrack: "音声ファイルを選択",
+			missingTrack: "このファイルは保管庫内に存在しません",
 			remove: "削除",
-			playbackHeading: "Playback",
-			look: "Now-playing style",
-			lookDesc: "How the card draws whatever is currently playing.",
+			playbackHeading: "再生",
+			look: "再生中の表示スタイル",
+			lookDesc: "再生中の曲をカードに表示する方法です。",
 			looks: { plain: "Classic", medium: "Medium", cover: "Full artwork", panel: "Large artwork" },
-			showQueue: "Show the queue",
-			showQueueDesc: "List the tracks under the transport.",
-			stereoHeading: "Stereo plugin",
+			showQueue: "再生キューを表示",
+			showQueueDesc: "再生操作の下に曲の一覧を表示します。",
+			stereoHeading: "Stereoプラグイン",
 			stereoMissing:
 				"Stereo is not installed. Add it from the community plugin browser, " +
 				"then pick this source again.",
@@ -1873,8 +1827,8 @@ export const ja: Translations = {
 			stereoReady:
 				"Connected to Stereo. Queue music in Stereo and this card controls " +
 				"what it plays.",
-			openStereo: "Open Stereo",
-			browsePlugins: "Open settings",
+			openStereo: "Stereoを開く",
+			browsePlugins: "設定を開く",
 		},
 		title: "カード設定",
 		/** Shown as the tooltip on tile icon fields (launchpad, templater). */
@@ -1884,33 +1838,33 @@ export const ja: Translations = {
 			"Attachments/icon.png) to use your own picture as the icon.",
 		/** Tabs across the top of the card settings modal. */
 		tabs: {
-			content: "Content",
+			content: "コンテンツ",
 			style: "スタイル",
 			layout: "レイアウト",
 		},
-		type: "Type",
-		typeDesc: "What this card shows.",
+		type: "種類",
+		typeDesc: "このカードに表示する内容。",
 		cardTitle: "タイトル",
 		cardTitleDesc:
 			"Shown in the card's header. Leave empty for a headerless card.",
 		cardTitlePlaceholder: "タイトル",
 		mobile: {
-			heading: "On a narrow board",
-			hidden: "Hide",
+			heading: "狭い画面での表示",
+			hidden: "非表示",
 			hiddenDesc:
 				"Leave this card out when the board stacks into one column. For cards that need width to make sense — a wide table, a board view — hiding beats squeezing.",
-			collapsed: "Start collapsed",
+			collapsed: "折りたたんだ状態で開始",
 			collapsedDesc:
 				"Show only the card's title row, and build the card when it is tapped open. A card nobody opens costs one row and runs nothing.",
-			height: "Height",
+			height: "高さ",
 			heightDesc:
 				"Height in pixels when stacked. Left empty, the card keeps its own height, capped so a tall card can't fill the screen on its own.",
-			order: "Position",
+			order: "位置",
 			orderDesc:
 				"Where this card comes in the stack, counting from 0. Left empty, it follows the order the board reads in — top to bottom, left to right.",
-			autoPlaceholder: "Auto",
+			autoPlaceholder: "自動",
 		},
-		resetSize: "Reset to default size",
+		resetSize: "既定のサイズに戻す",
 		removeCard: "カードを削除",
 		removeCardTitle: "カードを削除しますか？",
 		removeCardMessage: (name: string) => `「${name}」をダッシュボードから削除しますか？`,
@@ -1919,16 +1873,16 @@ export const ja: Translations = {
 		done: "完了",
 		kinds: {
 			music: "音楽",
-			embed: "Embed (note / image / base)",
+			embed: "埋め込み（ノート・画像・Base）",
 			slideshow: "スライドショー",
 			daily: "デイリーノート（今日）",
-			periodic: "Periodic note / journal",
+			periodic: "定期ノート・ジャーナル",
 			web: "ウェブページ（iframe）",
 			bookmarks: "ブックマーク",
 			favorites: "お気に入り",
 			text: "テキスト・クイックメモ",
 			recent: "最近のファイル",
-			folder: "Folder contents",
+			folder: "フォルダの内容",
 			links: "リンク・ランチャー",
 			templater: "テンプレートから新規ノート",
 			clock: "時計と挨拶",
@@ -1955,35 +1909,35 @@ export const ja: Translations = {
 			vaultpet: "Vault Pet",
 		},
 		linkTypes: {
-			note: "Note",
+			note: "ノート",
 			url: "URL",
-			command: "Command",
+			command: "コマンド",
 			folder: "フォルダ",
 		},
 		embed: {
-		section: "Section",
+		section: "セクション",
 		sectionDesc:
 			"Show only part of the note: a heading (with everything under it) or a single block. Leave empty for the whole note.",
-		sectionPlaceholder: "#Heading or #^block-id",
-		sectionPick: "Pick a heading or block",
-		sectionPickerPlaceholder: "Pick a heading or block of this note",
+		sectionPlaceholder: "#見出し または #^ブロックID",
+		sectionPick: "見出しまたはブロックを選択",
+		sectionPickerPlaceholder: "このノートの見出しまたはブロックを選択",
 		sectionMissing: (section: string) =>
 			`This note has no “${section}” — pick another heading or block.`,
-		sectionHeading: "Show section heading",
+		sectionHeading: "セクションの見出しを表示",
 		sectionHeadingDesc:
 			"Draw the section's own heading inside the card. Turn off when the card's title already says what it shows.",
 		sectionReadOnly:
 			"A section is drawn read-only — its checkboxes still tick in the note. Clear the section to edit the note in the card.",
-			file: "File to embed",
-			fileDesc: "A note, image, canvas or .base file in your vault.",
-			filePlaceholder: "File path to embed",
-			pickFile: "Pick a file",
-			baseView: "Base view",
-			baseViewDesc: "Choose a view from this .base file, or use the default view.",
-			baseViewDefault: "Default view",
-			baseViewFileMissing: "The selected .base file could not be found.",
-			baseViewLoadError: "Could not read the .base file views. The default view will be used.",
-			baseViewNoViews: "No named views were found in this .base file. The default view will be used.",
+			file: "埋め込むファイル",
+			fileDesc: "保管庫内のノート、画像、Canvas、または.baseファイル。",
+			filePlaceholder: "埋め込むファイルのパス",
+			pickFile: "ファイルを選択",
+			baseView: "Baseのビュー",
+			baseViewDesc: "この.baseファイルのビューを選択するか、既定のビューを使用します。",
+			baseViewDefault: "既定のビュー",
+			baseViewFileMissing: "選択した.baseファイルが見つかりませんでした。",
+			baseViewLoadError: ".baseファイルのビューを読み取れませんでした。既定のビューを使用します。",
+			baseViewNoViews: "この.baseファイルに名前付きビューがありません。既定のビューを使用します。",
 			baseViewUnsupported: (count: number) =>
 				`${count} view${count === 1 ? "" : "s"} with unsupported wikilink characters were hidden.`,
 			zoom: "拡大",
@@ -1992,40 +1946,40 @@ export const ja: Translations = {
 			zoomImageDesc:
 				"Scale the picture inside the frame it was fitted to — zooming a " +
 				"cropped picture crops in further. Applies when you close this dialog.",
-			imageFit: "Picture fit",
+			imageFit: "画像のサイズ調整",
 			imageFitDesc:
 				"How the picture fills the card. Every mode but the first hands it " +
 				"the whole card, edge to edge.",
 			imageFits: {
-				natural: "Original size",
-				contain: "Fit the whole picture",
-				cover: "Fill the card (crop)",
-				stretch: "Stretch to the card",
-				width: "Fit the width (scroll)",
+				natural: "元のサイズ",
+				contain: "画像全体を表示",
+				cover: "カード全体を埋める（切り抜き）",
+				stretch: "カードの大きさに合わせて伸縮",
+				width: "幅に合わせる（スクロール）",
 			},
-			imagePosition: "Picture position",
-			imagePositionDesc: "Where the picture sits in the card.",
-			imagePositionCropDesc: "Which part of the picture the crop keeps.",
+			imagePosition: "画像の位置",
+			imagePositionDesc: "カード内での画像の配置。",
+			imagePositionCropDesc: "切り抜きで残す画像の部分。",
 			imagePositions: {
 				"top-left": "Top left",
-				top: "Top",
+				top: "上",
 				"top-right": "Top right",
 				left: "左",
 				center: "中央",
 				right: "右",
 				"bottom-left": "Bottom left",
-				bottom: "Bottom",
+				bottom: "下",
 				"bottom-right": "Bottom right",
 			},
 			editable: "編集可能",
 			editableDesc:
 				"Edit the embedded note's text in place (Markdown notes only).",
-			livePreview: "Live preview",
+			livePreview: "ライブプレビュー",
 			livePreviewDesc:
 				"Edit in Obsidian's own Live Preview editor instead of the plain " +
 				"raw-Markdown box, so formatting renders as you type. Off shows the " +
 				"raw Markdown source, edited on double-click.",
-			hideBaseHeader: "Hide base header",
+			hideBaseHeader: "Baseのヘッダーを非表示",
 			hideBaseHeaderDesc:
 				"For embedded .base files, hide the Bases view's own toolbar (view switcher and filter/property controls) so only the results show.",
 			openButton: "開くボタン",
@@ -2033,97 +1987,97 @@ export const ja: Translations = {
 				"Show a button that opens the embedded file in its own tab. Off by default.",
 		},
 		slideshow: {
-			source: "Slides from",
+			source: "スライドの参照元",
 			sourceDesc:
 				"A list you pick picture by picture, every image in a folder, or every note in a folder.",
-			sourceList: "A list of pictures",
-			sourceFolder: "A folder of pictures",
-			sourceNotes: "The notes in a folder",
-			picturesHeading: "Pictures",
-			picturesEmpty: "No pictures yet — add one below.",
-			picturePlaceholder: "Image path",
-			captionPlaceholder: "Caption (optional)",
-			pickPicture: "Pick an image",
-			addPicture: "Add picture",
-			addFolderPictures: "Add a folder's pictures",
-			removePicture: "Remove picture",
+			sourceList: "画像の一覧",
+			sourceFolder: "画像フォルダ",
+			sourceNotes: "フォルダ内のノート",
+			picturesHeading: "画像",
+			picturesEmpty: "画像がありません。下から追加してください。",
+			picturePlaceholder: "画像パス",
+			captionPlaceholder: "キャプション（任意）",
+			pickPicture: "画像を選択",
+			addPicture: "画像を追加",
+			addFolderPictures: "フォルダ内の画像を追加",
+			removePicture: "画像を削除",
 			moveUp: "上へ移動",
 			moveDown: "下へ移動",
 			folder: "フォルダ",
-			folderDesc: "Every image in this folder is shown. Leave empty for the vault root.",
+			folderDesc: "このフォルダ内のすべての画像を表示します。空欄なら保管庫のルートです。",
 			folderPlaceholder: "Attachments/Photos",
 			pickFolder: "フォルダを選択",
-			includeSubfolders: "Include subfolders",
-			includeSubfoldersDesc: "Also show images inside this folder's subfolders.",
+			includeSubfolders: "サブフォルダを含める",
+			includeSubfoldersDesc: "このフォルダのサブフォルダ内の画像も表示します。",
 			folderCount: (count: number) =>
 				count === 1 ? "1 image found here right now." : `${count} images found here right now.`,
-			notesFolder: "Notes folder",
+			notesFolder: "ノートのフォルダ",
 			notesFolderDesc:
 				"Every note in this folder is shown, one page at a time. Leave empty for the vault root.",
 			notesCount: (count: number) =>
 				count === 1 ? "1 note found here right now." : `${count} notes found here right now.`,
-			playbackHeading: "Playback",
-			order: "Order",
-			orderDesc: "The order the pictures are shown in.",
+			playbackHeading: "再生",
+			order: "順序",
+			orderDesc: "画像を表示する順序。",
 			orders: {
-				manual: "List order",
-				name: "Name (A → Z)",
-				nameDesc: "Name (Z → A)",
-				created: "Date created (oldest first)",
-				createdDesc: "Date created (newest first)",
-				modified: "Date modified (oldest first)",
-				modifiedDesc: "Date modified (newest first)",
-				random: "Random",
+				manual: "リストの順序",
+				name: "名前（昇順）",
+				nameDesc: "名前（降順）",
+				created: "作成日（古い順）",
+				createdDesc: "作成日（新しい順）",
+				modified: "更新日（古い順）",
+				modifiedDesc: "更新日（新しい順）",
+				random: "ランダム",
 			},
-			advance: "Change picture",
+			advance: "画像の切り替え",
 			advanceDesc:
 				"What moves the card on: a timer, the calendar, or nothing but the " +
 				"controls. A daily card works its picture out from today's date, so it " +
 				"stays put all day however often the board is redrawn — and both it and " +
 				"a manual card remember where they were left.",
 			advances: {
-				timer: "On a timer",
-				daily: "Once a day",
-				manual: "Only by hand",
+				timer: "タイマーで切り替え",
+				daily: "1日1回",
+				manual: "手動のみ",
 			},
-			interval: "Seconds per picture",
+			interval: "画像1枚あたりの秒数",
 			intervalDesc:
 				"How long each picture is shown. 0 holds the first picture and turns the " +
 				"rotation off; low power mode pauses it too.",
-			intervalAria: "Seconds each picture is shown",
-			days: "Days per picture",
+			intervalAria: "各画像の表示秒数",
+			days: "画像1枚あたりの日数",
 			daysDesc:
 				"How many days each picture is kept before the next one takes over. " +
 				"1 changes at midnight; 7 gives you a picture of the week.",
-			daysAria: "Days each picture is shown",
-			transition: "Transition",
-			transitionDesc: "How one picture gives way to the next.",
+			daysAria: "各画像の表示日数",
+			transition: "切り替え効果",
+			transitionDesc: "画像を切り替えるときの効果。",
 			transitions: {
-				none: "Cut (no animation)",
-				fade: "Crossfade",
-				slide: "Slide",
+				none: "即時切り替え（アニメーションなし）",
+				fade: "クロスフェード",
+				slide: "スライド",
 				zoom: "拡大",
 			},
-			transitionSpeed: "Transition length",
-			transitionSpeedDesc: "How long the transition takes, in milliseconds.",
-			kenBurns: "Slow zoom",
+			transitionSpeed: "切り替え時間",
+			transitionSpeedDesc: "切り替えにかかる時間（ミリ秒）。",
+			kenBurns: "緩やかなズーム",
 			kenBurnsDesc:
 				"Drift slowly into each picture while it is shown (the “Ken Burns” effect).",
 			displayHeading: "表示",
-			fit: "Fit",
-			fitDesc: "How each picture fills the card.",
+			fit: "サイズ調整",
+			fitDesc: "各画像をカード内に収める方法。",
 			fits: {
-				cover: "Fill the card (crop)",
-				contain: "Fit the whole picture",
+				cover: "カード全体を埋める（切り抜き）",
+				contain: "画像全体を表示",
 			},
-			controls: "Controls",
+			controls: "操作ボタン",
 			controlsDesc:
 				"Show previous / pause / next buttons and the position, on hover. On by default.",
-			caption: "Caption",
+			caption: "キャプション",
 			captionDesc:
 				"Show each picture's caption over it, falling back to its file name.",
-			pauseOnHover: "Pause on hover",
-			pauseOnHoverDesc: "Hold the current picture while the pointer is over the card.",
+			pauseOnHover: "ホバー中に一時停止",
+			pauseOnHoverDesc: "ポインターがカード上にある間は現在の画像を表示し続けます。",
 			openButton: "開くボタン",
 			openButtonDesc:
 				"Show a button that opens the picture on screen in its own tab. Off by default.",
@@ -2133,40 +2087,40 @@ export const ja: Translations = {
 			editableDesc:
 				"Edit today's note in place instead of read-only. Saves to the vault.",
 			openButton: "開くボタン",
-			openButtonDesc: "Show a button to open today's note in the editor.",
+			openButtonDesc: "今日のノートをエディターで開くボタンを表示します。",
 			info: "デイリーノート",
 			infoDesc:
 				"Today's note is resolved from the core Daily notes plugin's date format and folder. The card updates live as you edit.",
 		},
 		periodic: {
 			source: "参照元",
-			sourceDesc: "Which plugin this card gets its note from.",
+			sourceDesc: "このカードがノートを取得するプラグイン。",
 			sources: {
 				periodicNotes: "Periodic Notes",
 				journals: "Journals",
 			},
-			journal: "Journal",
+			journal: "ジャーナル",
 			journalDesc:
 				"Which journal this card follows. It always shows that journal's " +
 				"current note, so the card moves on by itself when the period ends.",
-			chooseJournal: "Choose a journal",
-			noJournals: "No journals yet",
-			granularity: "Period",
+			chooseJournal: "ジャーナルを選択",
+			noJournals: "ジャーナルがありません",
+			granularity: "期間",
 			granularityDesc:
 				"Which periodic note this card shows. It is always the current one, so " +
 				"the card moves on by itself when the period ends.",
 			granularities: {
-				day: "Daily",
-				week: "Weekly",
-				month: "Monthly",
-				quarter: "Quarterly",
-				year: "Yearly",
+				day: "毎日",
+				week: "毎週",
+				month: "毎月",
+				quarter: "四半期ごと",
+				year: "毎年",
 			},
 			editable: "編集可能",
 			editableDesc:
 				"Edit the note in place instead of read-only. Saves to the vault.",
 			openButton: "開くボタン",
-			openButtonDesc: "Show a button to open the note in the editor.",
+			openButtonDesc: "ノートをエディターで開くボタンを表示します。",
 			info: "Periodic Notes",
 			infoDesc:
 				"The note is resolved from the Periodic Notes plugin's own folder, date " +
@@ -2187,18 +2141,18 @@ export const ja: Translations = {
 		web: {
 			url: "URL",
 			urlPlaceholder: "https://example.com",
-			trusted: "Trusted site",
+			trusted: "信頼済みサイト",
 			trustedDesc:
 				"Allow the page same-origin access (cookies, storage). Only enable " +
 				"for sites you trust — it relaxes the iframe sandbox.",
-			autoRefresh: "Auto-refresh",
+			autoRefresh: "自動更新",
 			autoRefreshDesc:
 				"Re-render this card every N seconds to pick up changes. 0 = off.",
-			refreshIntervalAria: "Refresh interval in seconds",
+			refreshIntervalAria: "更新間隔（秒）",
 		},
 		recent: {
 			display: "表示",
-			displayDesc: "A compact list of rows, or a grid of tiles with the icon above the name.",
+			displayDesc: "コンパクトなリスト、または名前の上にアイコンを配置したタイルグリッド。",
 			displayList: "リスト",
 			displayTiles: "タイル",
 			titleAdvanced: "詳細設定",
@@ -2206,90 +2160,90 @@ export const ja: Translations = {
 				"Name notes by a frontmatter property instead of the file name — aliases, " +
 				"or a title your vault keeps for the purpose. Notes without it keep their " +
 				"file name. Off shows file names.",
-			titleProperty: "Title from a property",
+			titleProperty: "プロパティからタイトルを取得",
 			titlePropertyDesc:
 				"A property whose first non-blank entry names the note. Names are matched " +
 				"regardless of case; a note without it is listed under its file name.",
 			titlePropertyPlaceholder: "aliases",
-			fit: "Fit to card height",
+			fit: "カードの高さに合わせる",
 			fitDesc:
 				"List as many files as the card is tall enough to show, instead of a " +
 				"fixed number. Resizing the card changes how many appear.",
-			count: "Number of files",
+			count: "ファイル数",
 			countDesc: (max: number) =>
 				`How many recently-opened files to list — at most ${max}, which is as ` +
 				`far back as Hearth's recent-file history goes.`,
-			types: "File types",
+			types: "ファイルの種類",
 			typesDesc: "Only list files of the selected types. Pick any combination; none selected shows every type.",
 		},
 		bookmarks: {
-			heading: "Folder bookmarks",
-			folderTarget: "Opening a folder bookmark",
+			heading: "フォルダのブックマーク",
+			folderTarget: "フォルダのブックマークを開く方法",
 			folderTargetDesc:
 				"In Hearth's folder browser, or in Obsidian's own file explorer in " +
 				"the sidebar.",
 		},
 		folder: {
 			folder: "フォルダ",
-			folderDesc: "The folder this card lists. Leave it empty for the vault root.",
+			folderDesc: "このカードに表示するフォルダ。空欄なら保管庫のルートです。",
 			folderPlaceholder: "Projects/2026",
 			pickFolder: "フォルダを選択",
-			sort: "Order",
+			sort: "順序",
 			sortDesc:
 				"How the contents are ordered. Under Hearth's own orders folders lead " +
 				"and sort by name, the way the file explorer does.",
 			sorts: {
-				explorer: "Same as the file explorer",
-				name: "Name (A–Z)",
-				nameDesc: "Name (Z–A)",
-				modified: "Modified (newest first)",
-				modifiedAsc: "Modified (oldest first)",
-				created: "Created (newest first)",
-				createdAsc: "Created (oldest first)",
+				explorer: "ファイルエクスプローラーと同じ",
+				name: "名前（昇順）",
+				nameDesc: "名前（降順）",
+				modified: "更新日（新しい順）",
+				modifiedAsc: "更新日（古い順）",
+				created: "作成日（新しい順）",
+				createdAsc: "作成日（古い順）",
 			},
 			show: "表示",
-			showDesc: "Which of the folder's contents the card lists.",
-			showAll: "Folders and files",
-			showFolders: "Folders only",
-			showFiles: "Files only",
+			showDesc: "カードに表示するフォルダ内の項目。",
+			showAll: "フォルダとファイル",
+			showFolders: "フォルダのみ",
+			showFiles: "ファイルのみ",
 			display: "表示",
-			displayDesc: "A list of rows, or a grid of icon tiles.",
+			displayDesc: "リスト、またはアイコンタイルのグリッド。",
 			displayList: "リスト",
 			displayTiles: "タイル",
-			count: "Number of items",
+			count: "項目数",
 			countDesc:
 				"How many the card lists before it says how many are left. The browser " +
 				"it opens is never capped.",
-			counts: "Item counts",
-			countsDesc: "Show how many things each subfolder holds.",
-			navigate: "Opening a subfolder",
+			counts: "項目数の表示",
+			countsDesc: "各サブフォルダ内の項目数を表示します。",
+			navigate: "サブフォルダを開く方法",
 			navigateDesc:
 				"In a dialog, in the card itself — which then grows a path row " +
 				"with a way back up, and stays where you left it — or in " +
 				"Obsidian's own file explorer in the sidebar.",
-			navigateModal: "In the folder browser",
-			navigateCard: "In the card",
-			navigateExplorer: "In the file explorer",
-			browse: "Open the browser from the card",
+			navigateModal: "フォルダブラウザー内",
+			navigateCard: "カード内",
+			navigateExplorer: "ファイルエクスプローラー内",
+			browse: "カードからブラウザーを開く",
 			browseDesc:
 				"Clicking the card's empty space — or its folder button — opens the " +
 				"folder in a browser with a breadcrumb, where every folder can be " +
 				"stepped into.",
-			browseIn: "Open the browser",
+			browseIn: "ブラウザーを開く",
 			browseInDesc:
 				"In a dialog over the board — with a button that moves it to a tab — " +
 				"or straight in a tab of its own, where the folder has the whole page.",
-			browseInModal: "In a dialog",
-			browseInTab: "In a new tab",
-			browserView: "Browser layout",
+			browseInModal: "ダイアログ内",
+			browseInTab: "新規タブ内",
+			browserView: "ブラウザーのレイアウト",
 			browserViewDesc:
 				"How the browser shows the folder, separately from the card: a list " +
 				"of rows, or larger tiles with a preview of each note.",
-			preview: "Note previews",
-			previewDesc: "Show the first lines of each note's text on its tile, without its properties.",
-			previewSize: "Preview text size",
-			previewSizeDesc: "In pixels. Small by default — enough to recognise a note by.",
-			images: "Image previews",
+			preview: "ノートのプレビュー",
+			previewDesc: "プロパティを除いた各ノート本文の冒頭をタイルに表示します。",
+			previewSize: "プレビューテキストのサイズ",
+			previewSizeDesc: "ピクセル単位。既定ではノートを識別できる程度の小さな文字です。",
+			images: "画像プレビュー",
 			imagesDesc:
 				"Pictures show themselves on their tiles, and a note shows its first " +
 				"embedded image as a cover. Only on the Full performance tier: a " +
@@ -2297,7 +2251,7 @@ export const ja: Translations = {
 		},
 		calendar: {
 			view: "レイアウト",
-			viewDesc: "Month shows a grid; agenda lists upcoming days.",
+			viewDesc: "月表示はグリッド、予定一覧は今後の日付をリストで表示します。",
 			viewMonth: "Month grid",
 			viewAgenda: "Agenda",
 			agendaDays: "今後の日数",
@@ -2861,8 +2815,8 @@ export const ja: Translations = {
 			matrixImportantSide: "Important side",
 			matrixSideLeft: "左",
 			matrixSideRight: "右",
-			matrixSideTop: "Top",
-			matrixSideBottom: "Bottom",
+			matrixSideTop: "上",
+			matrixSideBottom: "下",
 			matrixNames: "Axis names",
 			matrixNamesDesc: "What the ends of the axes and the unsorted strip are called on the card. Empty uses the built-in name.",
 			matrixAxisName: {
@@ -3063,7 +3017,7 @@ export const ja: Translations = {
 				due: "期限",
 				doneDate: "Done date",
 				description: "説明",
-				note: "Note",
+				note: "ノート",
 				tags: "タグ",
 				id: "Task ID",
 				dependsOn: "Depends on",
@@ -3086,7 +3040,7 @@ export const ja: Translations = {
 		},
 		favorites: {
 			display: "表示",
-			displayDesc: "A compact list of rows, or a grid of tiles with the icon above the name.",
+			displayDesc: "コンパクトなリスト、または名前の上にアイコンを配置したタイルグリッド。",
 			displayList: "リスト",
 			displayTiles: "タイル",
 			titleAdvanced: "詳細設定",
@@ -3094,7 +3048,7 @@ export const ja: Translations = {
 				"Name notes by a frontmatter property instead of the file name — aliases, " +
 				"or a title your vault keeps for the purpose. Notes without it keep their " +
 				"file name. Off shows file names.",
-			titleProperty: "Title from a property",
+			titleProperty: "プロパティからタイトルを取得",
 			titlePropertyDesc:
 				"A property whose first non-blank entry names the note. Names are matched " +
 				"regardless of case; a note without it is listed under its file name.",
@@ -4051,7 +4005,7 @@ export const ja: Translations = {
 			},
 			moodExcited: "Bouncing with joy",
 			moodHappy: "Happy",
-			moodContent: "Content",
+			moodContent: "コンテンツ",
 			moodBored: "A little bored",
 			moodSleepy: "Fast asleep",
 			moodNight: "Asleep for the night",
@@ -4581,10 +4535,10 @@ export const ja: Translations = {
 			recurrenceEvery: "every",
 			recurrenceInterval: "Repeat interval",
 			recurrenceUnits: {
-				day: "Daily",
-				week: "Weekly",
-				month: "Monthly",
-				year: "Yearly",
+				day: "毎日",
+				week: "毎週",
+				month: "毎月",
+				year: "毎年",
 			},
 			taskCount: (n: number) => (n === 1 ? "1 task" : `${n} tasks`),
 			description: "説明",
@@ -5434,7 +5388,7 @@ export const ja: Translations = {
 			icon: "Icon in the switcher",
 			iconDesc: "A Lucide icon name. Left empty, the view's type decides.",
 			switcher: "Switcher",
-			placement: "Position",
+			placement: "位置",
 			placementDesc:
 				"Where the switcher sits. Automatic puts it in the header of a titled card and in the top-right corner of an untitled one.",
 			placements: {
@@ -5477,7 +5431,7 @@ export const ja: Translations = {
 			remember: "Remember the view on show",
 			rememberDesc:
 				"Start on the last view shown, after a restart too. Every switch is then saved, which a synced vault receives as a change.",
-			narrow: "On a narrow board",
+			narrow: "狭い画面での表示",
 			narrowDesc: "Keep the switcher, or show every view as a card of its own, one under another.",
 			narrows: {
 				switcher: "Keep the switcher",
