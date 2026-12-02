@@ -2238,218 +2238,140 @@ export const ja: Translations = {
 				other: "「その他」タブを追加",
 				otherDesc: "この行のどのタブにも一致しないタスクを表示する最後のタブです。",
 				all: "「すべて」タブを追加",
-				allDesc: "A first tab undoing this row's choice. Recommended.",
-				remove: "Remove this row",
+				allDesc: "この行の絞り込みを解除する先頭のタブです。推奨設定です。",
+				remove: "この行を削除",
 				moveUp: "上へ移動",
 				moveDown: "下へ移動",
 				unsupported: (facet: string) => `This source has no ${facet} to tab by.`,
-				layoutNote:
-					"Tab rows show in the list and board layouts. The matrix keeps its own " +
-					"priorities and ignores them.",
-				tuiHelp: "t  tab rows",
+				layoutNote: "タブの行はリストとボードのレイアウトで表示されます。マトリックスは独自の優先度設定を使用し、タブの行を無視します。",
+				tuiHelp: "t  タブの行",
 			},
 			source: "参照元",
-			sourceDesc:
-				"Markdown checkboxes work anywhere. TaskNotes reads that plugin's " +
-				"task notes via frontmatter (field names configurable in Settings → " +
-				"Hearth, since TaskNotes has no API for other plugins to query it). " +
-				"Kanban reads a single Kanban-plugin board note, one column per heading. " +
-				"The Tasks plugin reads that plugin's own tasks — its statuses and " +
-				"task format — drawn by Hearth, with the plugin's toggle, edit and " +
-				"create experience.",
-			sourceCheckbox: "Markdown checkboxes",
-			sourceTaskNotes: "TaskNotes plugin",
-			sourceKanban: "Kanban plugin",
-			sourceObsidianTasks: "Tasks plugin",
-			tasksQuery: "Tasks query",
-			tasksQueryDesc:
-				"Extra Tasks instructions, added after the scope, completion and " +
-				"task-count lines above — in the Tasks plugin's own query language " +
-				"(e.g. “sort by due”). Leave empty for the card's defaults.",
-			tasksQueryPlaceholder: "e.g. sort by due",
-			tasksDestination: "New tasks go to",
-			tasksDestinationDesc:
-				"Where the Tasks plugin's create dialog puts a new task: today's " +
-				"daily note (created when missing), or one specific note.",
-			tasksDestinationDaily: "Today's daily note",
-			tasksDestinationNote: "A specific note",
-			tasksDestinationNoteDesc: "The note new tasks are appended to.",
-			tasksDestinationNotePlaceholder: "e.g. Notes/Tasks.md",
-			pickNote: "Pick a note",
-			kanbanBoard: "Board note",
-			kanbanBoardDesc:
-				"The Kanban-plugin board to read. Leave empty to auto-detect the first " +
-				"note in scope with a “kanban-plugin” frontmatter key.",
-			kanbanBoardPlaceholder: "Auto-detect",
-			pickBoard: "Pick a Kanban board",
-			kanbanExtended: "Dates & priorities",
-			kanbanExtendedDesc:
-				"Read the dates, priority and repeat marks written on each card " +
-				"(compatible with the obsidian-tasks plugin) so they show as " +
-				"indicators, sort the list, and can be edited from the card. Off " +
-				"reads cards as plain text.",
-			checkboxExtended: "Dates & priorities",
-			checkboxExtendedDesc:
-				"Read the dates, priority and repeat marks written inline on each " +
-				"checkbox (compatible with the obsidian-tasks plugin) so they show as " +
-				"indicators, sort the list, and can be edited from the item's " +
-				"right-click menu. Off reads checkboxes as plain text.",
-			checkboxStatuses: "Task states (board columns)",
-			checkboxStatusesDesc:
-				"The checkbox states shown as columns on a Kanban board, one per line " +
-				"as “[symbol] Label” — the symbol is the character inside “- [ ]”. Add " +
-				"“(done)” to mark a state complete. Dragging a card to a column writes " +
-				"its symbol. Leave empty for the default set (To do, In progress, Done).",
-			quickView: "Quick view on click",
-			quickViewDesc:
-				"Clicking a task opens a compact popover — its metadata and " +
-				"description, editable in place, with buttons to open the full note " +
-				"or delete the task — instead of opening the note straight away. Off " +
-				"opens the note on click.",
-			convertTemplate: "Note template",
-			convertTemplateDesc:
-				"The note starts from this template. A Templater template runs through " +
-				"Templater when it is installed; otherwise {{title}}, {{date}} and " +
-				"{{time}} are filled in. Leave empty for a blank note.",
-			convertTemplatePlaceholder: "e.g. Templates/Task.md",
-			pickTemplate: "Pick a template note",
-			convertScrape: "Scrape metadata to frontmatter",
-			convertScrapeDesc:
-				"When converting a card to a note, move its dates, priority and " +
-				"repeat marks into the new note's YAML frontmatter instead of leaving " +
-				"the emoji markers on the board link.",
-			newTaskAsNote: "New tasks as notes",
-			newTaskAsNoteDesc:
-				"Create each new card as its own note (a link on the board) straight " +
-				"away, instead of an inline checkbox — applying the folder, template and " +
-				"frontmatter options under “Notes from tasks”, just like Convert to note.",
+			sourceDesc: "Markdownのチェックボックスはどこでも使用できます。TaskNotesはプラグインのタスクノートのfrontmatterを読み取ります（他のプラグイン向けのAPIがないため、プロパティ名は設定 → Hearthで指定します）。Kanbanは単一のKanbanボードノートを読み取り、見出しごとに列を表示します。Tasksプラグインは独自のタスク形式とステータスを使用し、Hearthで描画しながらプラグインの完了切り替え・編集・作成操作を利用します。",
+			sourceCheckbox: "Markdownチェックボックス",
+			sourceTaskNotes: "TaskNotesプラグイン",
+			sourceKanban: "Kanbanプラグイン",
+			sourceObsidianTasks: "Tasksプラグイン",
+			tasksQuery: "Tasksクエリ",
+			tasksQueryDesc: "上の対象範囲、完了状態、タスク件数の行の後に追加するTasksクエリです。Tasks独自のクエリ言語を使用します（例：「sort by due」）。空欄ならカードの既定値を使用します。",
+			tasksQueryPlaceholder: "例：sort by due",
+			tasksDestination: "新規タスクの保存先",
+			tasksDestinationDesc: "Tasksプラグインの作成ダイアログで新規タスクを追加する場所です。今日のデイリーノート（なければ作成）、または指定したノートを使用します。",
+			tasksDestinationDaily: "今日のデイリーノート",
+			tasksDestinationNote: "指定したノート",
+			tasksDestinationNoteDesc: "新規タスクを追記するノート。",
+			tasksDestinationNotePlaceholder: "例：Notes/Tasks.md",
+			pickNote: "ノートを選択",
+			kanbanBoard: "ボードのノート",
+			kanbanBoardDesc: "読み取るKanbanプラグインのボード。空欄なら対象範囲内で「kanban-plugin」のfrontmatterキーを持つ最初のノートを自動検出します。",
+			kanbanBoardPlaceholder: "自動検出",
+			pickBoard: "Kanbanボードを選択",
+			kanbanExtended: "日付と優先度",
+			kanbanExtendedDesc: "各カードに記載された日付、優先度、繰り返しマーカー（obsidian-tasksプラグインと互換）を読み取ります。マーカー表示、並べ替え、カードからの編集が可能になります。オフの場合はプレーンテキストとして読み取ります。",
+			checkboxExtended: "日付と優先度",
+			checkboxExtendedDesc: "各チェックボックスの行内に記載された日付、優先度、繰り返しマーカー（obsidian-tasksプラグインと互換）を読み取ります。マーカー表示、並べ替え、右クリックメニューからの編集が可能になります。オフの場合はプレーンテキストとして読み取ります。",
+			checkboxStatuses: "タスクの状態（ボードの列）",
+			checkboxStatusesDesc: "Kanbanボードの列として表示するチェックボックスの状態を、1行につき「[記号] ラベル」の形式で指定します。記号は「- [ ]」内の文字です。「(done)」を追加すると完了状態になります。カードを列へドラッグするとその記号が書き込まれます。空欄なら既定の状態（未完了、進行中、完了）を使用します。",
+			quickView: "クリックでクイックビュー",
+			quickViewDesc: "タスクをクリックすると、ノートを直接開く代わりにコンパクトなポップアップを開きます。メタデータと説明をその場で編集でき、ノート全体を開くボタンやタスク削除ボタンも表示されます。オフの場合はノートを開きます。",
+			convertTemplate: "ノートのテンプレート",
+			convertTemplateDesc: "このテンプレートからノートを作成します。Templaterがインストールされている場合はTemplaterで処理し、それ以外は{{title}}、{{date}}、{{time}}を置換します。空欄なら空のノートを作成します。",
+			convertTemplatePlaceholder: "例：Templates/Task.md",
+			pickTemplate: "テンプレートノートを選択",
+			convertScrape: "メタデータをfrontmatterに抽出",
+			convertScrapeDesc: "カードをノートに変換する際、日付、優先度、繰り返しマーカーをボードのリンクに残さず、新規ノートのYAML frontmatterへ移します。",
+			newTaskAsNote: "新規タスクをノートとして作成",
+			newTaskAsNoteDesc: "新規カードを行内チェックボックスではなく、最初から個別のノート（ボード上ではリンク）として作成します。「タスクからノート」のフォルダ、テンプレート、frontmatterの設定を「ノートに変換」と同様に適用します。",
 			layout: "レイアウト",
-			layoutDesc:
-				"List, or a Kanban board grouped by status. On the board, drag cards " +
-				"between columns, drag column headers to reorder, use a column's eye " +
-				"icon to hide it, and its check icon to make it auto-complete cards. " +
-				"Right-click a card to convert it into its own note. In the Eisenhower matrix, drag tasks between quadrants to change their priority.",
-			layoutDescReadonly:
-				"List, or a Kanban board grouped by the Tasks plugin's statuses, or " +
-				"an Eisenhower matrix by priority. The board and matrix group the " +
-				"plugin's tasks but stay read-only — dragging between statuses or " +
-				"quadrants would rewrite the line outside the plugin — while the " +
-				"list ticks, edits and creates through the plugin itself.",
+			layoutDesc: "リストまたはステータス別のKanbanボード。ボードではカードを列間でドラッグし、列ヘッダーをドラッグして並べ替えられます。目のアイコンで列を非表示にし、チェックアイコンでカードを自動完了する列を指定します。カードの右クリックで個別のノートに変換できます。アイゼンハワーマトリックスでは象限間をドラッグして優先度を変更できます。",
+			layoutDescReadonly: "リスト、Tasksプラグインのステータス別Kanbanボード、優先度別アイゼンハワーマトリックス。ボードとマトリックスはタスクを分類しますが、プラグイン外で行を書き換えないよう読み取り専用です。リストではプラグインを通じて完了切り替え、編集、作成ができます。",
 			layoutList: "リスト",
-			layoutKanban: "Kanban board",
-			layoutMatrix: "Eisenhower matrix",
-			matrixLayout: "Layout of the cross",
-			matrixUrgency: "Urgency runs",
-			matrixUrgencyDesc: "Which axis tells urgent from not urgent; importance takes the other.",
-			matrixUrgencyColumns: "Across (columns)",
-			matrixUrgencyRows: "Down (rows)",
-			matrixUrgentSide: "Urgent side",
-			matrixImportantSide: "Important side",
+			layoutKanban: "Kanbanボード",
+			layoutMatrix: "アイゼンハワーマトリックス",
+			matrixLayout: "軸の配置",
+			matrixUrgency: "緊急度の軸",
+			matrixUrgencyDesc: "緊急・非緊急を区別する軸。重要度はもう一方の軸に配置されます。",
+			matrixUrgencyColumns: "横方向（列）",
+			matrixUrgencyRows: "縦方向（行）",
+			matrixUrgentSide: "緊急の側",
+			matrixImportantSide: "重要の側",
 			matrixSideLeft: "左",
 			matrixSideRight: "右",
 			matrixSideTop: "上",
 			matrixSideBottom: "下",
-			matrixNames: "Axis names",
-			matrixNamesDesc: "What the ends of the axes and the unsorted strip are called on the card. Empty uses the built-in name.",
+			matrixNames: "軸の名前",
+			matrixNamesDesc: "カード上の各軸の端と未分類欄の名前。空欄なら既定の名前を使用します。",
 			matrixAxisName: {
-				urgent: "Urgent",
-				notUrgent: "Not urgent",
-				important: "Important",
-				notImportant: "Not important",
-				unsorted: "Unsorted strip",
+				urgent: "緊急",
+				notUrgent: "緊急ではない",
+				important: "重要",
+				notImportant: "重要ではない",
+				unsorted: "未分類欄",
 			},
-			matrixQuadrants: "Quadrants",
-			matrixQuadrantsDesc:
-				"Each quadrant's name and the priorities that put a task in it. A name " +
-				"can also be changed on the card by double-clicking it.",
+			matrixQuadrants: "象限",
+			matrixQuadrantsDesc: "各象限の名前と、タスクがその象限に分類される優先度。カード上でもダブルクリックで名前を変更できます。",
 			matrixName: "名前",
-			matrixHeading: "Eisenhower matrix",
-			matrixDesc:
-				"Tasks sit in the quadrant of their priority. Choose which priorities " +
-				"each quadrant holds; dragging a task into a quadrant (or “Move to…” in " +
-				"its right-click menu) gives it that quadrant's first — highest — priority.",
+			matrixHeading: "アイゼンハワーマトリックス",
+			matrixDesc: "タスクを優先度に応じた象限に配置します。各象限に含める優先度を選択してください。タスクを象限へドラッグするか、右クリックメニューの「移動先…」を使用すると、その象限の最初（最高）の優先度が設定されます。",
 			matrixQuadrant: {
-				do: "Do — urgent & important",
-				schedule: "Schedule — important, not urgent",
-				delegate: "Delegate — urgent, not important",
-				eliminate: "Eliminate — neither",
+				do: "実行 — 緊急かつ重要",
+				schedule: "計画 — 重要だが緊急ではない",
+				delegate: "委任 — 緊急だが重要ではない",
+				eliminate: "削除 — どちらでもない",
 			},
 			matrixQuadrantWrites: (priority: string) => `A task dropped here gets: ${priority}.`,
-			matrixQuadrantEmpty: "No priority chosen — this quadrant stays empty and takes no drops.",
+			matrixQuadrantEmpty: "優先度が選択されていません。この象限は空のままで、ドロップできません。",
 			matrixChipElsewhere: (quadrant: string) => `Now in “${quadrant}” — click to move it here`,
-			matrixShowUnsorted: "Show unsorted tasks",
-			matrixShowUnsortedDesc:
-				"A strip under the matrix with the tasks no quadrant holds. Dropping a " +
-				"task on it clears its priority.",
-			matrixReset: "Reset the matrix to its defaults",
+			matrixShowUnsorted: "未分類タスクを表示",
+			matrixShowUnsortedDesc: "どの象限にも該当しないタスクをマトリックス下部に表示します。ここへタスクをドロップすると優先度が解除されます。",
+			matrixReset: "マトリックスを既定の設定に戻す",
 			matrixQuadrantColour: "色",
-			matrixQuadrantColourDesc: "This quadrant's colour on the card. Empty follows the theme.",
-			matrixQuadrantColourReset: "Back to the theme colour",
-			noteFromTask: "Notes from tasks",
-			noteFromTaskDesc:
-				"What the task's “Create note” button and the right-click “Convert to " +
-				"note” make: a note named after the task, in this folder, from this " +
-				"template. The task becomes a link to it.",
+			matrixQuadrantColourDesc: "カード上のこの象限の色。空欄ならテーマに従います。",
+			matrixQuadrantColourReset: "テーマの色に戻す",
+			noteFromTask: "タスクからノート",
+			noteFromTaskDesc: "タスクの「ノートを作成」ボタンや右クリックの「ノートに変換」で、タスク名を付けたノートをこのフォルダに指定のテンプレートから作成します。元のタスクはノートへのリンクになります。",
 			convertFolder: "フォルダ",
-			convertFolderDesc:
-				"Where the note is created; a missing folder is made. Leave empty for " +
-				"Obsidian's default location for new notes.",
-			convertFolderPlaceholder: "e.g. Projects/Tasks",
+			convertFolderDesc: "ノートの作成先。フォルダがなければ作成します。空欄ならObsidianの新規ノートの既定の保存先を使用します。",
+			convertFolderPlaceholder: "例：Projects/Tasks",
 			pickFolder: "フォルダを選択",
 			display: "表示",
-			kanbanColumns: "Kanban columns",
+			kanbanColumns: "Kanbanの列",
 			kanbanHidden: (columns: string) => `Hidden: ${columns}`,
 			kanbanDoneColumns: (columns: string) => `Auto-complete: ${columns}`,
-			kanbanCustomOrder: "Custom column order is set.",
-			showAll: "Show all",
-			resetColumns: "Reset column order, visibility & done columns",
-			doneStatuses: "Statuses counted as complete",
-			doneStatusesDesc:
-				"TaskNotes source: which status values are treated as complete (hidden " +
-				"unless “Show completed” is on, and struck through when shown), one per " +
-				"line. Leave empty to use just the done value from Settings → Hearth. " +
-				"Add, e.g., “canceled” to count cancelled tasks as complete too.",
+			kanbanCustomOrder: "カスタムの列順序が設定されています。",
+			showAll: "すべて表示",
+			resetColumns: "列の順序、表示状態、完了列をリセット",
+			doneStatuses: "完了とみなすステータス",
+			doneStatusesDesc: "TaskNotes参照時に完了とみなすステータス値を1行につき1つ指定します。「完了済みを表示」がオフなら非表示、オンなら取り消し線付きで表示します。空欄なら設定 → Hearthの完了値のみ使用します。例えば「canceled」を追加するとキャンセル済みも完了扱いになります。",
 			doneStatusesPlaceholder: "done\ncanceled",
-			fields: "Fields",
-			fieldsFollowGlobal:
-				"Following the fields from Settings → Hearth → Integrations. Turn on " +
-				"to give this card its own.",
-			fieldsOwnDesc:
-				"This source doesn't follow the vault-wide TaskNotes list. Turn on " +
-				"to give this card its own fields, starting from what the card has " +
-				"always shown.",
-			fieldsCustomize: "Customize…",
-			fieldBroken: "This field couldn't be shown",
-			fieldsTitle: "Task fields",
-			fieldsHint:
-				"Everything a task shows, in order. A field is yours to define: name " +
-				"it, choose how it's drawn, and give it the keys it reads.",
-			fieldsEmpty: "No fields yet — tasks show their text only.",
-			fieldsNone: "None — tasks show their text only.",
-			fieldsApplyClose: "Apply & close",
-			fieldsApplyDesc: "Apply without closing, to keep adjusting.",
-			fieldsReset: "Remove all fields",
-			fieldUnnamed: "Untitled field",
+			fields: "プロパティ",
+			fieldsFollowGlobal: "設定 → Hearth → 連携のプロパティに従っています。オンにするとこのカード独自のプロパティを設定できます。",
+			fieldsOwnDesc: "この参照元は保管庫全体のTaskNotesプロパティ設定に従いません。オンにすると従来の表示項目を初期値として、このカード独自のプロパティを設定できます。",
+			fieldsCustomize: "カスタマイズ…",
+			fieldBroken: "このプロパティを表示できませんでした",
+			fieldsTitle: "タスクのプロパティ",
+			fieldsHint: "タスクに表示するすべての項目を表示順に設定します。項目名、表示方法、読み取るキーを指定できます。",
+			fieldsEmpty: "プロパティがありません。タスク本文のみ表示します。",
+			fieldsNone: "なし — タスク本文のみ表示します。",
+			fieldsApplyClose: "適用して閉じる",
+			fieldsApplyDesc: "閉じずに適用し、設定を続けます。",
+			fieldsReset: "すべてのプロパティを削除",
+			fieldUnnamed: "無題のプロパティ",
 			fieldDefaultName: (n: number) => `Field ${n}`,
-			fieldAdd: "Add field",
-			fieldEdit: "Edit field",
-			fieldRemove: "Remove field",
+			fieldAdd: "プロパティを追加",
+			fieldEdit: "プロパティを編集",
+			fieldRemove: "プロパティを削除",
 			fieldMoveUp: "上へ移動",
 			fieldMoveDown: "下へ移動",
-			fieldExpand: "Expand",
-			fieldCollapse: "Collapse",
+			fieldExpand: "展開",
+			fieldCollapse: "折りたたむ",
 			fieldName: "名前",
-			fieldNameDesc: "What this field is called. Shown on tasks only if you ask below.",
-			fieldNamePlaceholder: "e.g. Priority",
-			fieldShowName: "Show the name on tasks",
-			fieldShowNameDesc: "Prefix each value with the field name (“Priority: Urgent”).",
+			fieldNameDesc: "このプロパティの名前。下の設定で有効にした場合のみタスクに表示します。",
+			fieldNamePlaceholder: "例：優先度",
+			fieldShowName: "タスク上に名前を表示",
+			fieldShowNameDesc: "各値の前にプロパティ名を付けます（「優先度：緊急」）。",
 			fieldDisplay: "表示",
-			fieldDisplayDesc:
-				"How this field's values are drawn. The last two show nothing on the " +
-				"task and color the whole row or card instead, and only one field can " +
-				"use them. “Colored dot with label” is the priority's own form, offered " +
-				"to fields that read one. A description is always its own block of " +
-				"sub-bullets.",
+			fieldDisplayDesc: "プロパティ値の表示方法。最後の2つはタスク上に値を表示せず、行またはカード全体を着色します。この方式を使えるプロパティは1つだけです。「色付きの点とラベル」は優先度を読み取るプロパティで利用できます。説明は常に独立したサブ箇条書きになります。",
 			fieldAmbientTaken: (name: string) =>
 				`Tint and glow are already used by “${name}”. A task has one background ` +
 				`and one ring, so only one field can take them.`,
@@ -2457,118 +2379,101 @@ export const ja: Translations = {
 				`This field colors nothing: “${name}” already tints or rings the task, ` +
 				`and only one field can. Give one of them another display.`,
 			fieldStyles: {
-				pill: "Chip",
-				dot: "Colored dot",
-				dotlabel: "Colored dot with label",
-				text: "Plain text",
-				hue: "Tint the whole task",
-				glow: "Glow around the task",
+				pill: "ラベル",
+				dot: "色付きの点",
+				dotlabel: "色付きの点とラベル",
+				text: "プレーンテキスト",
+				hue: "タスク全体を着色",
+				glow: "タスクの周囲を発光",
 				hidden: "非表示",
 			},
-			fieldOpacity: "Strength",
-			fieldOpacityDesc:
-				"How strongly the color is laid on. Only the value's color is used — " +
-				"a value with no color set leaves the task alone.",
-			fieldKeys: "Keys",
-			fieldKeysDesc:
-				"Where this field reads from. Every key that has a value shows one, " +
-				"so a field can gather several pieces of metadata under one name.",
-			fieldKeysEmpty: "No keys yet — this field shows nothing.",
-			fieldNoKeys: "No keys",
-			fieldAddKey: "Add a key",
-			fieldAddKeyDesc:
-				"Hearth's own values reach a checkbox line's priority, a board column " +
-				"and the parsed dates; a property reads anything in your frontmatter.",
-			fieldAddBuiltin: "What Hearth reads",
-			fieldAddProperty: "Frontmatter property",
-			fieldAddKeyTyped: "Type a property name…",
-			fieldAddKeyPlaceholder: "Property name",
-			fieldRemoveKey: "Remove key",
-			fieldPickProperty: "Properties found in your notes",
-			fieldPickBuiltin: "Values Hearth parses itself",
+			fieldOpacity: "強さ",
+			fieldOpacityDesc: "色の適用の強さ。値に設定された色のみ使用し、色が未設定の値はタスクの外観を変更しません。",
+			fieldKeys: "キー",
+			fieldKeysDesc: "このプロパティが値を読み取る場所。値を持つ各キーが1つの値を表示するため、複数のメタデータを1つの名前の下にまとめられます。",
+			fieldKeysEmpty: "キーがありません。このプロパティには何も表示されません。",
+			fieldNoKeys: "キーなし",
+			fieldAddKey: "キーを追加",
+			fieldAddKeyDesc: "Hearth自身が読み取る値には、チェックボックス行の優先度、ボードの列、解析した日付があります。frontmatterのプロパティから任意の値も読み取れます。",
+			fieldAddBuiltin: "Hearthが読み取る値",
+			fieldAddProperty: "frontmatterプロパティ",
+			fieldAddKeyTyped: "プロパティ名を入力…",
+			fieldAddKeyPlaceholder: "プロパティ名",
+			fieldRemoveKey: "キーを削除",
+			fieldPickProperty: "ノート内で見つかったプロパティ",
+			fieldPickBuiltin: "Hearthが解析する値",
 			fieldKeyAlreadyAdded: (key: string) => `“${key}” is already a key on this field.`,
-			fieldMapValues: "Values & colors",
+			fieldMapValues: "値と色",
 			fieldMappedValues: (n: number) => `${n} value(s) mapped`,
-			fieldNoMappings: "Values shown as they are",
-			fieldMapHint:
-				"Show a nicer label and a color for each value. Values you don't map " +
-				"still show, as themselves.",
-			fieldMapEmpty: "No values mapped yet.",
-			fieldEmptyTitle: "When empty",
-			fieldEmptyDesc:
-				"Shown when the task has no value for this key — for example a “Normal” " +
-				"chip on a priority nobody set. Only when the whole field drew nothing.",
-			fieldEmptyPlaceholder: "Label to show, e.g. Normal",
-			fieldDateKey: "Shown as a date",
-			fieldIsDate: "Treat as a date",
-			fieldIsDateDesc:
-				"Show this property as a relative date (“Tomorrow”), color it by " +
-				"whether it's past, today or upcoming, and edit it with a calendar.",
-			fieldDateHint:
-				"A date has no fixed values to map, so it's colored by where it " +
-				"falls. A label is optional — leave it empty to keep the date itself.",
-			fieldDateLabelPlaceholder: "Show as (optional)",
+			fieldNoMappings: "値をそのまま表示",
+			fieldMapHint: "各値に表示ラベルと色を設定できます。対応付けのない値はそのまま表示されます。",
+			fieldMapEmpty: "対応付けされた値はありません。",
+			fieldEmptyTitle: "空の場合",
+			fieldEmptyDesc: "タスクにこのキーの値がない場合に表示します。例えば優先度が未設定なら「通常」のラベルを表示できます。プロパティ全体に表示する値がない場合のみ適用されます。",
+			fieldEmptyPlaceholder: "表示するラベル（例：通常）",
+			fieldDateKey: "日付として表示",
+			fieldIsDate: "日付として扱う",
+			fieldIsDateDesc: "このプロパティを相対日付（「明日」など）で表示し、過去・今日・未来に応じて色分けし、カレンダーから編集できるようにします。",
+			fieldDateHint: "日付には固定の対応値がないため、日付の位置に応じて色分けします。ラベルは任意で、空欄なら日付自体を表示します。",
+			fieldDateLabelPlaceholder: "表示名（任意）",
 			dateRelations: {
-				"<today": "Before today",
+				"<today": "今日より前",
 				today: "今日",
-				">today": "After today",
+				">today": "今日より後",
 			},
-			fieldNotMappable:
-				"This key has no discrete values to map — it keeps its own format.",
-			fieldMatchPlaceholder: "e.g. high",
-			fieldLabelPlaceholder: "Optional",
-			fieldValueColumn: "Value in your notes",
-			fieldWhenColumn: "When the date falls",
-			fieldShownColumn: "Shown on the task as",
+			fieldNotMappable: "このキーには対応付け可能な離散値がないため、元の表示形式を維持します。",
+			fieldMatchPlaceholder: "例：high",
+			fieldLabelPlaceholder: "任意",
+			fieldValueColumn: "ノート内の値",
+			fieldWhenColumn: "日付の範囲",
+			fieldShownColumn: "タスク上の表示",
 			fieldColorColumn: "色",
-			fieldAddMapping: "Add a value",
+			fieldAddMapping: "値を追加",
 			fieldValuesFound: (n: number) => `From your notes (${n})`,
-			fieldRemoveMapping: "Remove value",
-			fieldPickValue: "Values this key takes elsewhere in your vault",
-			fieldLineValuesHint:
-				"These values are read from task lines — type them to map a label or a color.",
+			fieldRemoveMapping: "値を削除",
+			fieldPickValue: "保管庫内の他のノートにあるこのキーの値",
+			fieldLineValuesHint: "タスク行から読み取る値です。値を入力してラベルや色を対応付けます。",
 			fieldColor: "色",
-			fieldColorCustom: "Custom color",
-			fieldColorClear: "No color",
+			fieldColorCustom: "カスタム色",
+			fieldColorClear: "色なし",
 			colorNames: {
-				"--color-red": "Red",
-				"--color-orange": "Orange",
-				"--color-yellow": "Yellow",
-				"--color-green": "Green",
-				"--color-cyan": "Cyan",
-				"--color-blue": "Blue",
-				"--color-purple": "Purple",
-				"--color-pink": "Pink",
+				"--color-red": "赤",
+				"--color-orange": "オレンジ",
+				"--color-yellow": "黄",
+				"--color-green": "緑",
+				"--color-cyan": "シアン",
+				"--color-blue": "青",
+				"--color-purple": "紫",
+				"--color-pink": "ピンク",
 			},
 			sourceNames: {
-				status: "Status (TaskNotes)",
-				column: "Board column (Kanban)",
+				status: "ステータス（TaskNotes）",
+				column: "ボードの列（Kanban）",
 				priority: "優先度",
 				start: "開始日",
 				scheduled: "予定日",
 				due: "期限",
-				doneDate: "Done date",
+				doneDate: "完了日",
 				description: "説明",
 				note: "ノート",
 				tags: "タグ",
-				id: "Task ID",
-				dependsOn: "Depends on",
-				onCompletion: "On completion",
-				createdDate: "Created",
-				cancelledDate: "Cancelled",
-				recurrence: "Recurrence",
+				id: "タスクID",
+				dependsOn: "依存先",
+				onCompletion: "完了時",
+				createdDate: "作成日",
+				cancelledDate: "キャンセル日",
+				recurrence: "繰り返し",
 			},
-			showCompleted: "Show completed",
-			showCompletedKanbanDesc:
-				"Completed tasks always appear in the Done column on a Kanban board.",
-			maxTasks: "Max tasks shown",
-			maxTasksDesc: "Sorted by due date (overdue/soonest first), then by file.",
+			showCompleted: "完了済みを表示",
+			showCompletedKanbanDesc: "Kanbanボードでは完了済みタスクは常に完了列に表示されます。",
+			maxTasks: "最大表示タスク数",
+			maxTasksDesc: "期限の早い順（期限超過を含む）、次いでファイル順に並べ替えます。",
 			folders: "フォルダ",
-			scope: "Scope",
-			scopeAll: "Whole vault",
-			scopeWhitelist: "Only these folders",
-			scopeBlacklist: "Everywhere except these folders",
-			foldersDesc: "One folder path per line.",
+			scope: "対象範囲",
+			scopeAll: "保管庫全体",
+			scopeWhitelist: "指定したフォルダのみ",
+			scopeBlacklist: "指定したフォルダ以外",
+			foldersDesc: "1行につき1つのフォルダパス。",
 		},
 		favorites: {
 			display: "表示",
@@ -2576,14 +2481,9 @@ export const ja: Translations = {
 			displayList: "リスト",
 			displayTiles: "タイル",
 			titleAdvanced: "詳細設定",
-			titleAdvancedDesc:
-				"Name notes by a frontmatter property instead of the file name — aliases, " +
-				"or a title your vault keeps for the purpose. Notes without it keep their " +
-				"file name. Off shows file names.",
+			titleAdvancedDesc: "ファイル名の代わりにfrontmatterのプロパティ（aliasesやタイトル用のプロパティ）を使ってノート名を表示します。該当プロパティがないノートはファイル名を表示します。オフの場合はファイル名を使用します。",
 			titleProperty: "プロパティからタイトルを取得",
-			titlePropertyDesc:
-				"A property whose first non-blank entry names the note. Names are matched " +
-				"regardless of case; a note without it is listed under its file name.",
+			titlePropertyDesc: "最初の空でない値をノート名として使用するプロパティ。大文字・小文字を区別せずに照合し、該当プロパティがないノートはファイル名を表示します。",
 			titlePropertyPlaceholder: "aliases",
 			heading: "お気に入り",
 			headingDesc: "Notes shown by every favorites card.",
