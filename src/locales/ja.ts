@@ -116,7 +116,7 @@ export const ja: Translations = {
 				name: {
 					title: "名前とパス",
 					desc: "入力した文字でノート・ファイル・フォルダを名前から検索します。文字の一部を省略しても検索できます。",
-					examples: ["meeting", "proj/notes"],
+					examples: ["会議", "大学/ノート"],
 				},
 				tag: { title: "タグ", desc: "# で始めるとタグでノートを検索できます。", examples: ["#プロジェクト"] },
 				property: {
@@ -127,14 +127,14 @@ export const ja: Translations = {
 				command: {
 					title: "コマンド",
 					desc: "> で始めるとコマンドを実行できます。",
-					examples: [">daily note", ">toggle"],
+					examples: [">デイリーノート", ">切り替え"],
 				},
 			},
 			features: {
 				calc: {
 					title: "計算機",
 					desc: "四則演算・百分率・単位・基数変換。= で始めると計算として処理します。",
-					examples: ["1+1", "計算: 20% of 150", "10 km を mi に変換", "FF hex to decimal"],
+					examples: ["1+1", "150の20%", "10キロメートルをメートルに変換", "FFを16進数から10進数に変換"],
 				},
 				currency: {
 					title: "通貨",

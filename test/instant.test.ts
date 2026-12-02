@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { currencyConversion } from "../src/calculator";
+import { currencyConversion, evaluate } from "../src/calculator";
 import {
 	daysBetween,
 	detectInstant,
@@ -503,6 +503,22 @@ describe("detectInstant — Japanese", () => {
 		expect(detectInstant("2026-07-01から何日")).toMatchObject({ kind: "date", date: "2026-07-01", count: "since" });
 		expect(detectInstant("今日 + 45日")?.kind).toBe("date");
 		expect(detectInstant("来週金曜日")?.kind).toBe("date");
+	});
+	it("answers Japanese unit, base, percentage and date expressions", () => {
+		for (const [query, value] of [
+			["150の20%", 30],
+			["10キロメートルをメートルに変換", 10000],
+			["FFを16進数から10進数に変換", 255],
+		] as const) {
+			expect(detectInstant(query)?.kind, query).toBe("calc");
+			expect(evaluate(query)).toMatchObject({ ok: true, value });
+		}
+		expect(detectInstant("3日前")).toEqual({ kind: "date", date: "2026-07-12" });
+		expect(detectInstant("今月末")).toEqual({ kind: "date", date: "2026-07-31" });
+		expect(detectInstant("来月初め")).toEqual({ kind: "date", date: "2026-08-01" });
+		expect(detectInstant("ベルリンの時刻", ZONES)).toMatchObject({ kind: "time", zone: "Europe/Berlin" });
+		expect(detectInstant("100チェココルナを円に換算")).toMatchObject({ kind: "currency", from: "czk", to: "jpy" });
+		expect(detectInstant("投資信託の基準価額")).toMatchObject({ kind: "market", query: "投資信託" });
 	});
 	it("leaves ordinary Japanese note titles alone", () => {
 		for (const title of ["授業ノート", "会議の記録", "東京旅行", "天気予報", "株価", "2026年12月24日", "日本円", "読書の時間"]) expect(detectInstant(title, ZONES), title).toBeNull();

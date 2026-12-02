@@ -80,40 +80,40 @@ function defUnit(aliases: string[], category: string, factor: number, label: str
 }
 
 // Length (base: metre)
-defUnit(["m", "meter", "meters", "metre", "metres"], "length", 1, "m");
-defUnit(["km", "kilometer", "kilometers", "kilometre", "kilometres"], "length", 1000, "km");
-defUnit(["cm", "centimeter", "centimeters", "centimetre", "centimetres"], "length", 0.01, "cm");
-defUnit(["mm", "millimeter", "millimeters", "millimetre", "millimetres"], "length", 0.001, "mm");
-defUnit(["um", "µm", "micron", "microns", "micrometer", "micrometers"], "length", 1e-6, "µm");
-defUnit(["nm", "nanometer", "nanometers"], "length", 1e-9, "nm");
-defUnit(["mi", "mile", "miles"], "length", 1609.344, "mi");
-defUnit(["yd", "yard", "yards"], "length", 0.9144, "yd");
-defUnit(["ft", "foot", "feet"], "length", 0.3048, "ft");
-defUnit(["in", "inch", "inches"], "length", 0.0254, "in");
+defUnit(["メートル", "m", "meter", "meters", "metre", "metres"], "length", 1, "m");
+defUnit(["キロメートル", "km", "kilometer", "kilometers", "kilometre", "kilometres"], "length", 1000, "km");
+defUnit(["センチメートル", "cm", "centimeter", "centimeters", "centimetre", "centimetres"], "length", 0.01, "cm");
+defUnit(["ミリメートル", "mm", "millimeter", "millimeters", "millimetre", "millimetres"], "length", 0.001, "mm");
+defUnit(["マイクロメートル", "um", "µm", "micron", "microns", "micrometer", "micrometers"], "length", 1e-6, "µm");
+defUnit(["ナノメートル", "nm", "nanometer", "nanometers"], "length", 1e-9, "nm");
+defUnit(["マイル", "mi", "mile", "miles"], "length", 1609.344, "mi");
+defUnit(["ヤード", "yd", "yard", "yards"], "length", 0.9144, "yd");
+defUnit(["フィート", "ft", "foot", "feet"], "length", 0.3048, "ft");
+defUnit(["インチ", "in", "inch", "inches"], "length", 0.0254, "in");
 defUnit(["nmi", "nauticalmile", "nauticalmiles"], "length", 1852, "nmi");
 
 // Mass (base: kilogram)
-defUnit(["kg", "kilogram", "kilograms"], "mass", 1, "kg");
-defUnit(["g", "gram", "grams"], "mass", 0.001, "g");
-defUnit(["mg", "milligram", "milligrams"], "mass", 1e-6, "mg");
-defUnit(["t", "tonne", "tonnes", "ton", "tons"], "mass", 1000, "t");
-defUnit(["lb", "lbs", "pound", "pounds"], "mass", 0.45359237, "lb");
-defUnit(["oz", "ounce", "ounces"], "mass", 0.028349523125, "oz");
+defUnit(["キログラム", "kg", "kilogram", "kilograms"], "mass", 1, "kg");
+defUnit(["グラム", "g", "gram", "grams"], "mass", 0.001, "g");
+defUnit(["ミリグラム", "mg", "milligram", "milligrams"], "mass", 1e-6, "mg");
+defUnit(["トン", "t", "tonne", "tonnes", "ton", "tons"], "mass", 1000, "t");
+defUnit(["ポンド", "lb", "lbs", "pound", "pounds"], "mass", 0.45359237, "lb");
+defUnit(["オンス", "oz", "ounce", "ounces"], "mass", 0.028349523125, "oz");
 defUnit(["st", "stone", "stones"], "mass", 6.35029318, "st");
 
 // Time (base: second)
-defUnit(["s", "sec", "secs", "second", "seconds"], "time", 1, "s");
-defUnit(["ms", "millisecond", "milliseconds"], "time", 0.001, "ms");
-defUnit(["min", "mins", "minute", "minutes"], "time", 60, "min");
-defUnit(["h", "hr", "hrs", "hour", "hours"], "time", 3600, "h");
-defUnit(["day", "days"], "time", 86400, "day");
-defUnit(["week", "weeks", "wk"], "time", 604800, "week");
-defUnit(["month", "months"], "time", 2629800, "month");
-defUnit(["year", "years", "yr", "yrs"], "time", 31557600, "year");
+defUnit(["秒", "s", "sec", "secs", "second", "seconds"], "time", 1, "s");
+defUnit(["ミリ秒", "ms", "millisecond", "milliseconds"], "time", 0.001, "ms");
+defUnit(["分", "min", "mins", "minute", "minutes"], "time", 60, "min");
+defUnit(["時間", "h", "hr", "hrs", "hour", "hours"], "time", 3600, "h");
+defUnit(["日", "day", "days"], "time", 86400, "day");
+defUnit(["週間", "week", "weeks", "wk"], "time", 604800, "week");
+defUnit(["か月", "month", "months"], "time", 2629800, "month");
+defUnit(["年", "year", "years", "yr", "yrs"], "time", 31557600, "year");
 
 // Volume (base: litre)
-defUnit(["l", "liter", "liters", "litre", "litres"], "volume", 1, "L");
-defUnit(["ml", "milliliter", "milliliters", "millilitre", "millilitres"], "volume", 0.001, "mL");
+defUnit(["リットル", "l", "liter", "liters", "litre", "litres"], "volume", 1, "L");
+defUnit(["ミリリットル", "ml", "milliliter", "milliliters", "millilitre", "millilitres"], "volume", 0.001, "mL");
 defUnit(["cl", "centiliter", "centiliters"], "volume", 0.01, "cL");
 defUnit(["dl", "deciliter", "deciliters"], "volume", 0.1, "dL");
 defUnit(["gal", "gallon", "gallons"], "volume", 3.785411784, "gal");
@@ -129,7 +129,7 @@ defUnit(["m2", "sqm", "squaremeter", "squaremeters", "squaremetre", "squaremetre
 defUnit(["km2", "sqkm", "squarekilometer", "squarekilometers"], "area", 1e6, "km²");
 defUnit(["cm2", "sqcm"], "area", 1e-4, "cm²");
 defUnit(["mm2", "sqmm"], "area", 1e-6, "mm²");
-defUnit(["ha", "hectare", "hectares"], "area", 10000, "ha");
+defUnit(["ヘクタール", "ha", "hectare", "hectares"], "area", 10000, "ha");
 defUnit(["acre", "acres"], "area", 4046.8564224, "acre");
 defUnit(["ft2", "sqft", "squarefoot", "squarefeet"], "area", 0.09290304, "ft²");
 defUnit(["mi2", "sqmi", "squaremile", "squaremiles"], "area", 2589988.110336, "mi²");
@@ -143,12 +143,12 @@ defUnit(["knot", "knots", "kn", "kt"], "speed", 0.5144444444444445, "kn");
 defUnit(["fps", "ft/s"], "speed", 0.3048, "ft/s");
 
 // Digital storage (base: byte; decimal SI vs. binary IEC)
-defUnit(["b", "byte", "bytes"], "data", 1, "B");
-defUnit(["bit", "bits"], "data", 0.125, "bit");
-defUnit(["kb", "kilobyte", "kilobytes"], "data", 1e3, "KB");
-defUnit(["mb", "megabyte", "megabytes"], "data", 1e6, "MB");
-defUnit(["gb", "gigabyte", "gigabytes"], "data", 1e9, "GB");
-defUnit(["tb", "terabyte", "terabytes"], "data", 1e12, "TB");
+defUnit(["バイト", "b", "byte", "bytes"], "data", 1, "B");
+defUnit(["ビット", "bit", "bits"], "data", 0.125, "bit");
+defUnit(["キロバイト", "kb", "kilobyte", "kilobytes"], "data", 1e3, "KB");
+defUnit(["メガバイト", "mb", "megabyte", "megabytes"], "data", 1e6, "MB");
+defUnit(["ギガバイト", "gb", "gigabyte", "gigabytes"], "data", 1e9, "GB");
+defUnit(["テラバイト", "tb", "terabyte", "terabytes"], "data", 1e12, "TB");
 defUnit(["pb", "petabyte", "petabytes"], "data", 1e15, "PB");
 defUnit(["kib", "kibibyte", "kibibytes"], "data", 1024, "KiB");
 defUnit(["mib", "mebibyte", "mebibytes"], "data", 1048576, "MiB");
@@ -156,16 +156,16 @@ defUnit(["gib", "gibibyte", "gibibytes"], "data", 1073741824, "GiB");
 defUnit(["tib", "tebibyte", "tebibytes"], "data", 1099511627776, "TiB");
 
 // Angle (base: radian)
-defUnit(["rad", "radian", "radians"], "angle", 1, "rad");
-defUnit(["deg", "degree", "degrees", "°"], "angle", Math.PI / 180, "°");
+defUnit(["ラジアン", "rad", "radian", "radians"], "angle", 1, "rad");
+defUnit(["度", "deg", "degree", "degrees", "°"], "angle", Math.PI / 180, "°");
 defUnit(["grad", "gradian", "gradians", "gon"], "angle", Math.PI / 200, "grad");
 defUnit(["turn", "turns", "rev", "revolution", "revolutions"], "angle", 2 * Math.PI, "turn");
 
 /** Temperature units — handled specially (affine, not linear). */
 const TEMP_UNITS: Record<string, string> = {
-	c: "c", celsius: "c", "°c": "c",
-	f: "f", fahrenheit: "f", "°f": "f",
-	k: "k", kelvin: "k",
+	c: "c", celsius: "c", "°c": "c", 摂氏: "c",
+	f: "f", fahrenheit: "f", "°f": "f", 華氏: "f",
+	k: "k", kelvin: "k", ケルビン: "k",
 };
 const TEMP_LABEL: Record<string, string> = { c: "°C", f: "°F", k: "K" };
 
@@ -557,6 +557,9 @@ class Parser {
 /** Rewrite spoken-word math into symbols the tokenizer understands. */
 function normalizeExpression(input: string): string {
 	let s = ` ${input.toLowerCase()} `;
+	// Japanese percentage phrases put the whole before the percentage.
+	s = s.replace(/(\d+(?:\.\d+)?)\s*の\s*(\d+(?:\.\d+)?)\s*[%％]/g, "($1 * $2 / 100)");
+	s = s.replace(/(\d+(?:\.\d+)?)\s*パーセント/g, "($1 / 100)");
 	// Word operators (whole words only).
 	s = s.replace(/\bmultiplied by\b/g, " * ");
 	s = s.replace(/\bdivided by\b/g, " / ");
@@ -602,6 +605,9 @@ function normalizeCurrencySymbols(input: string): string {
  * word, so it is matched anywhere; German and French only as a whole word. */
 function normalizeConnectors(input: string): string {
 	return input
+		// Normalize Japanese base phrases before general conversion connectors.
+		.replace(/^([+-]?[0-9a-f]+)\s*を?\s*(2|8|10|16)進数\s*から\s*(2|8|10|16)進数\s*に(?:変換|換算)(?:して)?[?？]?$/i, (_m, digits: string, from: string, to: string) => `${digits} base${from} to base${to}`)
+		.replace(/(2|8|10|16)進数/g, "base$1")
 		.replace(/\s*(?:[兑兌][换換]成|[换換]算成|[转轉][换換]成|[兑兌][换換][为為]|[换換]成|[兑兌]成|[转轉]成|[兑兌][换換]|等[于於]多少|是多少)\s*/g, " to ")
 		.replace(/\s*(?:を\s*|から\s*)(?=[\p{L}°µ])/gu, " to ")
 		.replace(/\s*(?:に換算|に変換)(?:して)?[?？]?\s*$/, "")

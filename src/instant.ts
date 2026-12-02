@@ -108,6 +108,21 @@ const ZONE_ALIASES: Record<string, string> = {
 	ソウル: "Asia/Seoul",
 	シンガポール: "Asia/Singapore",
 	ロサンゼルス: "America/Los_Angeles",
+	ベルリン: "Europe/Berlin",
+	シドニー: "Australia/Sydney",
+	モスクワ: "Europe/Moscow",
+	プラハ: "Europe/Prague",
+	ウィーン: "Europe/Vienna",
+	ローマ: "Europe/Rome",
+	マドリード: "Europe/Madrid",
+	ドバイ: "Asia/Dubai",
+	トロント: "America/Toronto",
+	バンクーバー: "America/Vancouver",
+	シカゴ: "America/Chicago",
+	ワシントン: "America/New_York",
+	サンフランシスコ: "America/Los_Angeles",
+	ニューデリー: "Asia/Kolkata",
+	ムンバイ: "Asia/Kolkata",
 	utc: "UTC",
 	gmt: "UTC",
 	nyc: "America/New_York",
@@ -361,6 +376,14 @@ const WEEKDAY_WORDS = "monday|tuesday|wednesday|thursday|friday|saturday|sunday"
 function englishDate(text: string): string {
 	const weekdays: Record<string, string> = { 月: "monday", 火: "tuesday", 水: "wednesday", 木: "thursday", 金: "friday", 土: "saturday", 日: "sunday" };
 	return text
+		.replace(/^(\d+)\s*日前$/, "today - $1 days")
+		.replace(/^(\d+)\s*週間前$/, "today - $1 weeks")
+		.replace(/^(\d+)\s*(?:か|ヶ|カ)月前$/, "today - $1 months")
+		.replace(/^(\d+)\s*年前$/, "today - $1 years")
+		.replace(/^今月末$/, "end of month")
+		.replace(/^(?:月初|今月初め)$/, "start of month")
+		.replace(/^今年末$|^年末$/, "end of year")
+		.replace(/^今年初め$|^年初$/, "start of year")
 		.replace(/^(\d{4})年\s*(\d{1,2})月\s*(\d{1,2})日$/, (_m, y: string, m: string, d: string) => `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`)
 		.replace(/^(\d+)\s*日後$/, "in $1 days")
 		.replace(/^(\d+)\s*週間後$/, "in $1 weeks")
@@ -472,6 +495,10 @@ function detectDate(q: string): InstantIntent | null {
 		const date = parseNaturalDate(englishDate(count[1]));
 		return date ? { kind: "date", date, count: until ? "until" : "since" } : null;
 	}
+	if (/^来月(?:初め|初日)$/.test(q)) {
+		const next = parseNaturalDate("next month");
+		return next ? { kind: "date", date: `${next.slice(0, 7)}-01` } : null;
+	}
 	const text = englishDate(q);
 	const shift = SHIFT_RE.exec(text);
 	if (shift) {
@@ -495,7 +522,7 @@ function detectDate(q: string): InstantIntent | null {
  * marker that isn't also an everyday note title ("action", "cours"), so
  * only the unambiguous phrases are read. */
 const MARKET_RULES: readonly RegExp[] = [
-	/^(.+?)\s*の(?:株価|現在価格)[?？]?$/,
+	/^(.+?)\s*の(?:株価|現在価格|基準価額|取引価格)[?？]?$/,
 	/^(.+?)\s+(?:stock|stocks|shares?|stock price|share price|price|quote|etf|fund)$/i,
 	/^(?:stock|stocks|quote|price of|share price of)\s+(.+)$/i,
 	/^(.+?)\s+(?:aktie|aktien|aktienkurs|kurs|fonds)$/i,

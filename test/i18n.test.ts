@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { isCjkLanguage } from "../src/i18n";
+import { isCjkLanguage, setLanguage, t } from "../src/i18n";
+import { en } from "../src/locales/en";
+import { ja } from "../src/locales/ja";
 
 describe("isCjkLanguage", () => {
 	it("matches Chinese, Japanese and Korean, with regional variants", () => {
@@ -20,5 +22,21 @@ describe("isCjkLanguage", () => {
 		expect(isCjkLanguage("en")).toBe(false);
 		expect(isCjkLanguage("de")).toBe(false);
 		expect(isCjkLanguage("")).toBe(false);
+	});
+});
+
+
+describe("Japanese locale selection", () => {
+	it("selects Japanese and falls back from regional or unknown codes", () => {
+		try {
+			setLanguage("ja");
+			expect(t()).toBe(ja);
+			setLanguage("ja-JP");
+			expect(t()).toBe(ja);
+			setLanguage("unknown");
+			expect(t()).toBe(en);
+		} finally {
+			setLanguage("en");
+		}
 	});
 });
