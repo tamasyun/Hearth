@@ -4228,17 +4228,17 @@ export const ja: Translations = {
 			recurring: "繰り返し",
 			addCard: "カードを追加",
 			addCardPlaceholder: "カードのテキスト…",
-			createAsNote: "Create as note",
-			noteBody: "Note body",
-			convertToNote: "Convert to note",
-			editMetadata: "Edit dates & priority",
-			editInTasksPlugin: "Edit in Tasks plugin",
-			deleteCard: "Delete card",
-			openNote: "Open note",
-			deleteTask: "Delete task",
-			deleteTaskConfirm: "Delete this task? This removes it from the note.",
-			noMetadata: "No dates or priority set.",
-			save: "Save",
+			createAsNote: "ノートとして作成",
+			noteBody: "ノート本文",
+			convertToNote: "ノートに変換",
+			editMetadata: "日付・優先度を編集",
+			editInTasksPlugin: "Tasksプラグインで編集",
+			deleteCard: "カードを削除",
+			openNote: "ノートを開く",
+			deleteTask: "タスクを削除",
+			deleteTaskConfirm: "このタスクを削除しますか？ ノートからも削除されます。",
+			noMetadata: "日付や優先度が設定されていません。",
+			save: "保存",
 			cancel: "キャンセル",
 			setDoneColumn: (label: string) => `Mark "${label}" as a done column`,
 			unsetDoneColumn: (label: string) =>
@@ -4246,11 +4246,11 @@ export const ja: Translations = {
 			dueDate: "期限",
 			startDate: "開始日",
 			scheduledDate: "予定日",
-			doneDate: "Done date",
+			doneDate: "完了日",
 			recurrenceLabel: "リピート",
-			recurrenceNever: "Never",
-			recurrenceEvery: "every",
-			recurrenceInterval: "Repeat interval",
+			recurrenceNever: "繰り返さない",
+			recurrenceEvery: "間隔",
+			recurrenceInterval: "繰り返し間隔",
 			recurrenceUnits: {
 				day: "毎日",
 				week: "毎週",
@@ -4259,14 +4259,12 @@ export const ja: Translations = {
 			},
 			taskCount: (n: number) => (n === 1 ? "1 task" : `${n} tasks`),
 			description: "説明",
-			descriptionPlaceholder: "One bullet per line — **bold**, [[links]] and #tags work",
+			descriptionPlaceholder: "1行につき1項目。**太字**、[[リンク]]、#タグに対応",
 			descHelp: {
-				summary: "What formatting works here?",
-				intro:
-					"Each line becomes one bullet under the task; blank lines are dropped. " +
-					"Inline formatting is kept — anything that needs a block of its own is not.",
-				works: "Works",
-				fails: "Doesn't work",
+				summary: "使用できる書式",
+				intro: "各行はタスクの下の箇条書きになります。空行は削除されます。インライン書式は維持されますが、独立したブロックが必要な書式には対応しません。",
+				works: "対応",
+				fails: "非対応",
 				worksItems: [
 					["**bold**", "Bold"],
 					["*italic*", "Italic"],
@@ -4287,56 +4285,56 @@ export const ja: Translations = {
 					["  nested", "Indentation — lines are flattened"],
 				],
 				issues: {
-					heading: "headings aren't kept — it shows as text starting with #.",
-					checkbox: "a checkbox makes this line a sub-task, not part of the description.",
-					quote: "quotes aren't kept — it shows as text starting with >.",
-					codeblock: "code blocks aren't kept — every line becomes its own bullet.",
-					table: "tables aren't kept — each row becomes its own bullet.",
-					rule: "a divider shows as plain dashes.",
-					embed: "embeds show as link text, not the image or note.",
-					indent: "indentation is removed — every line sits at one level.",
+					heading: "見出しは維持されず、# から始まるテキストとして表示されます。",
+					checkbox: "チェックボックスは説明ではなくサブタスクになります。",
+					quote: "引用は維持されず、> から始まるテキストとして表示されます。",
+					codeblock: "コードブロックは維持されず、各行が個別の箇条書きになります。",
+					table: "表は維持されず、各行が個別の箇条書きになります。",
+					rule: "水平線は通常のハイフンとして表示されます。",
+					embed: "埋め込みは画像やノートではなくリンクのテキストとして表示されます。",
+					indent: "インデントは削除され、すべての行が同じ階層になります。",
 				},
 				issueLine: (line: number, message: string) => `Line ${line}: ${message}`,
 				moreIssues: (n: number) => `…and ${n} more`,
 			},
-			createNote: "Create note",
-			createNoteSaveFirst: "Save your changes first — creating the note rewrites the task from the file.",
-			createNoteDefaultFolder: "the default folder",
+			createNote: "ノートを作成",
+			createNoteSaveFirst: "先に変更を保存してください。ノートを作成するとファイル内のタスクが書き換えられます。",
+			createNoteDefaultFolder: "既定のフォルダ",
 			createNoteTooltip: (folder: string) => `Make this task a note in ${folder} and link it here`,
 			createNoteTooltipTemplate: (folder: string, template: string) =>
 				`Make this task a note in ${folder} from ${template} and link it here`,
 			matrix: {
-				do: "Do",
-				schedule: "Schedule",
-				delegate: "Delegate",
-				eliminate: "Eliminate",
-				urgent: "Urgent",
-				notUrgent: "Not urgent",
-				important: "Important",
-				notImportant: "Not important",
-				unsorted: "Unsorted",
-				unsortedHint: "No quadrant holds their priority — drag one into the matrix",
-				empty: "Drop tasks here",
+				do: "実行",
+				schedule: "計画",
+				delegate: "委任",
+				eliminate: "削除",
+				urgent: "緊急",
+				notUrgent: "緊急ではない",
+				important: "重要",
+				notImportant: "重要ではない",
+				unsorted: "未分類",
+				unsortedHint: "該当する優先度の象限がありません。マトリックス内にドラッグしてください",
+				empty: "ここにタスクをドロップ",
 				moveTo: (quadrant: string) => `Move to ${quadrant}`,
-				renameHint: "Double-click to rename",
+				renameHint: "ダブルクリックして名前を変更",
 			},
 			tags: "タグ",
-			tagsPlaceholder: "#work #home/errands",
-			renameColumnHint: "Double-click to rename",
-			editTitle: "Edit title",
-			editTitleHint: "Double-click to edit",
-			titlePlaceholder: "Card title…",
+			tagsPlaceholder: "#仕事 #生活/用事",
+			renameColumnHint: "ダブルクリックして名前を変更",
+			editTitle: "タイトルを編集",
+			editTitleHint: "ダブルクリックして編集",
+			titlePlaceholder: "カードのタイトル…",
 			priority: "優先度",
-			priorityNone: "No priority",
-			priorityHighest: "Highest priority",
-			priorityHigh: "High priority",
-			priorityMedium: "Medium priority",
-			priorityLow: "Low priority",
-			priorityLowest: "Lowest priority",
+			priorityNone: "優先度なし",
+			priorityHighest: "最高優先度",
+			priorityHigh: "高優先度",
+			priorityMedium: "中優先度",
+			priorityLow: "低優先度",
+			priorityLowest: "最低優先度",
 			sort: "並べ替え",
-			sortReverse: "Reverse order",
+			sortReverse: "逆順",
 			sortLabels: {
-				smart: "Smart",
+				smart: "スマート",
 				due: "期限",
 				scheduled: "予定日",
 				start: "開始日",
@@ -4344,11 +4342,10 @@ export const ja: Translations = {
 				created: "作成日",
 				alpha: "名前順",
 			},
-			sortCustom: "Custom",
-			sortCustomOption: "Custom sort…",
-			sortTitle: "Custom sort",
-			sortHint:
-				"Sort tasks by these rules in order — the first is the primary sort, each next one breaks ties.",
+			sortCustom: "カスタム",
+			sortCustomOption: "カスタム並べ替え…",
+			sortTitle: "カスタム並べ替え",
+			sortHint: "指定したルールを順番に適用します。最初のルールが主な基準となり、同順位の場合は次のルールで比較します。",
 			sortFields: {
 				due: "期限",
 				scheduled: "予定日",
@@ -4358,55 +4355,55 @@ export const ja: Translations = {
 				alpha: "名前順",
 				status: "ステータス",
 			},
-			sortAscending: "Ascending",
-			sortDescending: "Descending",
-			sortLevelFirst: "Sort by",
-			sortLevelNext: "then by",
-			sortAddRule: "Add rule",
-			sortRemoveRule: "Remove rule",
+			sortAscending: "昇順",
+			sortDescending: "降順",
+			sortLevelFirst: "並べ替え基準",
+			sortLevelNext: "次の基準",
+			sortAddRule: "ルールを追加",
+			sortRemoveRule: "ルールを削除",
 			sortMoveUp: "上へ移動",
 			sortMoveDown: "下へ移動",
-			sortEmpty: "No rules yet — add one, or the default Smart sort is used.",
+			sortEmpty: "ルールがありません。追加するか、既定のスマート並べ替えを使用します。",
 			filter: "フィルター",
-			filterTitle: "Filter tasks",
+			filterTitle: "タスクを絞り込む",
 			filterPresets: {
-				overdue: "Overdue",
+				overdue: "期限超過",
 				today: "今日",
-				week: "This week",
-				highPriority: "High priority",
-				noDate: "No date",
+				week: "今週",
+				highPriority: "高優先度",
+				noDate: "日付なし",
 			},
 			filterDue: "日付",
-			filterDueDesc: "Matches a task's due date or its scheduled date.",
-			filterDueAny: "Any",
-			filterDueHasDate: "Has a date",
+			filterDueDesc: "タスクの期限または予定日に一致します。",
+			filterDueAny: "指定なし",
+			filterDueHasDate: "日付あり",
 			filterPriority: "優先度",
 			filterPriorityLevels: {
-				highest: "Highest",
-				high: "High",
-				medium: "Medium",
-				low: "Low",
-				lowest: "Lowest",
+				highest: "最高",
+				high: "高",
+				medium: "中",
+				low: "低",
+				lowest: "最低",
 				none: "なし",
 			},
 			filterStatus: "ステータス",
-			filterContexts: "Contexts",
-			filterProjects: "Projects",
+			filterContexts: "コンテキスト",
+			filterProjects: "プロジェクト",
 			filterTags: "タグ",
-			filterText: "Text contains",
-			filterTextPlaceholder: "Search task text…",
-			filterApply: "Apply",
+			filterText: "テキストに含む",
+			filterTextPlaceholder: "タスクのテキストを検索…",
+			filterApply: "適用",
 			filterClear: "クリア",
-			valueChange: "Change value",
-			dateTitle: "Set date",
+			valueChange: "値を変更",
+			dateTitle: "日付を設定",
 			dateOn: "日付",
 			dateToday: "今日",
 			dateTomorrow: "明日",
-			dateNextWeek: "Next week",
-			dateClear: "Clear date",
-			valueCustom: "Other value…",
-			valueCustomTitle: "Set value",
-			valueClear: "Clear value",
+			dateNextWeek: "来週",
+			dateClear: "日付をクリア",
+			valueCustom: "その他の値…",
+			valueCustomTitle: "値を設定",
+			valueClear: "値をクリア",
 		},
 	},
 
@@ -4611,20 +4608,16 @@ export const ja: Translations = {
 		request: {
 			railLabel: "カードをリクエスト",
 			heading: "カードをリクエスト",
-			intro:
-				"Missing something? Describe the card you wish Hearth had — what it " +
-				"should show and where its data would come from.",
+			intro: "必要なカードがありませんか？ Hearthに追加してほしいカードの表示内容とデータの取得元を教えてください。",
 			footPrompt: "お探しのカードがありませんか？",
 			footLink: "カードをリクエスト",
 			githubTitle: "GitHubでIssueを作成",
-			githubDesc:
-				"Public, searchable, and the best place to discuss the idea. Needs a GitHub account.",
+			githubDesc: "公開され、検索可能な提案の議論に適した場所です。GitHubアカウントが必要です。",
 			githubAction: "GitHubを開く",
 			emailTitle: "メールを送信",
-			emailDesc: "Straight to the maintainer, if you'd rather not use GitHub. Opens your mail app.",
+			emailDesc: "GitHubを使わず、開発者に直接連絡できます。メールアプリが開きます。",
 			emailAction: "メールを開く",
-			prefilledNote:
-				"Both open pre-filled with a few prompts and your Hearth and Obsidian versions — edit anything before sending.",
+			prefilledNote: "どちらも入力案内とHearth・Obsidianのバージョンを含んだ状態で開きます。送信前に自由に編集できます。",
 		},
 	},
 
@@ -4649,14 +4642,13 @@ export const ja: Translations = {
 	// ---- Export / import (portable packages) ---------------------------
 	portable: {
 		exportModal: {
-			title: "Share dashboard",
-			saveFile: "Save a file",
-			publishRemovesTitle: "Taken out before it leaves this vault",
+			title: "ダッシュボードを共有",
+			saveFile: "ファイルを保存",
+			publishRemovesTitle: "保管庫の外に出る前に削除される情報",
 			/** Points at the disclosure below, which lists the same groups with
 			 * the actual values under each — so the two read as one thing rather
 			 * than as two lists that might disagree. */
-			publishRemovesTune:
-				"The details below list these same groups, with the exact values under each, and let you change what goes.",
+			publishRemovesTune: "下の詳細に同じグループと各項目の具体的な値が表示されます。共有する内容を変更できます。",
 			/** Named one by one rather than summarised. "Your private
 			 * information is removed" is a promise; this is a list somebody can
 			 * check, and the details section below lists the actual values. */
@@ -4668,94 +4660,71 @@ export const ja: Translations = {
 				"Text you typed on the board — a text card's body, a calculator's last sum",
 				"Credentials — a Jira token, and anything else a card can hold",
 			],
-			publishKeeps:
-				"Kept, because they're what the board is: the layout, the styling, the colours, the pictures, the card settings, searches and queries, and any public page or feed it shows. Open the details below to see the exact values, and to change what goes.",
-			intro:
-				"Saves this one dashboard as a file. Everything about how it looks travels with it, so it draws the same in another vault.",
+			publishKeeps: "レイアウト、スタイル、色、画像、カード設定、検索・クエリ、表示する公開ウェブページやフィードはダッシュボードの構成として保持されます。下の詳細から具体的な値を確認し、共有する内容を変更できます。",
+			intro: "このダッシュボードをファイルとして保存します。外観に関する設定も含まれるため、別の保管庫でも同じ見た目で表示できます。",
 			name: "名前",
-			nameDesc: "What this dashboard is called in the file. Defaults to the board's own name.",
+			nameDesc: "ファイル内でのダッシュボードの名前です。既定ではダッシュボード自身の名前を使用します。",
 			description: "説明",
-			descriptionDesc: "Optional. A line or two about what this dashboard is for.",
-			snapshot: "Picture of this board",
-			snapshotDesc:
-				"A screenshot of the board as it looks now — scrolled through, so a long board is captured whole. What's inside your cards is blanked out first; the header, the toolbar and each card's own title stay, and so does a card with nothing of yours in it, like a clock.",
+			descriptionDesc: "任意。このダッシュボードの用途を簡潔に記述します。",
+			snapshot: "ダッシュボードの画像",
+			snapshotDesc: "現在のダッシュボードのスクリーンショットです。長いダッシュボードはスクロールして全体を撮影します。先にカード内の個人データを隠し、ヘッダー、ツールバー、各カードのタイトル、時計など個人データのないカードは維持します。",
 			/** Shown once there is a picture. The one thing being asked of the
 			 * author, said as the thing it is: look at it. */
-			snapshotCheck:
-				"Look at it before you publish. Anything you can read in it, everyone can — click it to see it full size.",
-			snapshotTake: "Take the picture",
-			snapshotRetake: "Take it again",
-			snapshotWorking: "Taking the picture…",
-			snapshotEnlarge: "Open the picture full size",
+			snapshotCheck: "公開前に画像を確認してください。読み取れる情報は誰でも閲覧できます。クリックすると原寸大で表示します。",
+			snapshotTake: "画像を撮影",
+			snapshotRetake: "撮り直す",
+			snapshotWorking: "撮影中…",
+			snapshotEnlarge: "画像を原寸大で開く",
 			snapshotTaken: (kb: number) =>
 				`${kb} KB — this is exactly what gets published, and what everyone browsing the gallery sees.`,
 			/** The gate in front of publishing. Named as a question about this
 			 * picture, because that is what it is: the redaction is a rule, and
 			 * the author is the only one who can tell whether it read this board
 			 * right. */
-			snapshotConfirm: "I've looked — nothing private is readable in it",
-			snapshotConfirmDesc:
-				"Click the picture to see it full size and read it. Card titles, the header and anything a card shows that isn't yours are meant to be there; a note's text, a task, a file name, an event, a number from your life is not. Publishing waits until you've said.",
-			snapshotConfirmRequired:
-				"Have a look at the picture first, then switch on “I've looked”.",
+			snapshotConfirm: "確認しました。個人情報は読み取れません",
+			snapshotConfirmDesc: "画像をクリックして原寸大で内容を確認してください。カードのタイトル、ヘッダー、個人データではない表示内容は残りますが、ノート本文、タスク、ファイル名、予定、個人的な数値などは残ってはいけません。確認するまで公開できません。",
+			snapshotConfirmRequired: "先に画像を確認し、「確認しました」をオンにしてください。",
 			/** What to do when the answer is no. Said in the same shape as the
 			 * "this board becomes public" warning above, a little more firmly:
 			 * not "publish anyway", because a picture that got past the blanking
 			 * is a bug, and the next person it happens to won't be looking. */
-			snapshotLeak:
-				"If something of yours is readable in it, don't publish this board: the picture can't be taken back once people have installed it. Please tell us instead — that's a bug in the blanking, and it's worth fixing before it happens to somebody else.",
-			snapshotLeakReport: "Report it on GitHub",
-			snapshotFailed: "Hearth couldn't take a picture of the board.",
-			snapshotRequired:
-				"A gallery entry needs a picture of the board. Take one first — you can look at it before it goes.",
-			snapshotUnavailable:
-				"Publishing needs a picture of the board, and this build can't take one — screenshots need the desktop app. You can still save the dashboard as a file and publish it from a desktop vault.",
-			snapshotNotActive:
-				"Publishing needs a picture of the board, and Hearth can only photograph the board that's open. Switch to this dashboard first, then publish it.",
-			theme: "Recommended with my theme",
+			snapshotLeak: "個人情報が読み取れる場合は、このダッシュボードを公開しないでください。公開された画像は、他の人がインストールすると取り戻せません。情報を隠す処理の不具合なので、他の利用者にも発生する前に修正できるよう報告してください。",
+			snapshotLeakReport: "GitHubで報告",
+			snapshotFailed: "Hearthでダッシュボードの画像を撮影できませんでした。",
+			snapshotRequired: "ギャラリーへの登録にはダッシュボードの画像が必要です。先に撮影してください。公開前に確認できます。",
+			snapshotUnavailable: "公開にはダッシュボードの画像が必要ですが、この環境では撮影できません。スクリーンショットにはデスクトップアプリが必要です。ファイルとして保存し、デスクトップの保管庫から公開できます。",
+			snapshotNotActive: "公開にはダッシュボードの画像が必要です。Hearthが撮影できるのは現在開いているダッシュボードのみです。先にこのダッシュボードに切り替えてください。",
+			theme: "現在のテーマを推奨する",
 			themeDesc: (name: string) =>
 				`Say the board is meant to be seen under ${name}, the theme you're using. It's a note for whoever installs it — nothing is installed or changed on their side.`,
-			themeNone:
-				"You're on Obsidian's default look, so there's no theme to recommend. Switch to a community theme first if the board is built for one.",
+			themeNone: "Obsidianの既定テーマを使用しているため、推奨するテーマはありません。特定のコミュニティテーマ向けのダッシュボードなら、先にそのテーマに切り替えてください。",
 			tags: "タグ",
-			tagsDesc: "Optional, comma separated. Useful if the dashboard is going somewhere it can be browsed.",
-			tagsPlaceholder: "writing, minimal, dark",
+			tagsDesc: "任意。コンマ区切り。ダッシュボードを検索・閲覧可能な場所に公開するときに便利です。",
+			tagsPlaceholder: "執筆, ミニマル, ダーク",
 
 			// ---- Identity ----
-			identity: "Published as",
-			identityDesc:
-				"Made for you from a key that stays in this vault. It's the same handle on everything " +
-				"you publish, it says nothing about who you are, and because each file is signed with " +
-				"that key, nobody else can publish under it. Copy the key to carry the handle to " +
-				"another install.",
-			identityNew:
-				"You don't have one yet. It's an anonymous handle made from a key that never leaves " +
-				"this vault — no account, no email, nothing about who you are.",
-			identityCreate: "Create my handle",
+			identity: "公開名",
+			identityDesc: "保管庫内に保持する鍵から生成される公開名です。すべての公開物に同じ名前を使用しますが、個人の身元は示しません。各ファイルは鍵で署名されるため、他の人が同じ名前で公開することはできません。鍵をコピーすると別の環境で同じ名前を使えます。",
+			identityNew: "公開名がありません。保管庫の外には出ない鍵から匿名の公開名を生成します。アカウント、メールアドレス、個人情報は不要です。",
+			identityCreate: "公開名を作成",
 			identityCreated: (handle: string) =>
 				`You publish as ${handle}. Copy your recovery key and keep it somewhere safe — it's the only way to get this handle back.`,
-			identityCopy: "Copy my recovery key",
-			identityUnsaved:
-				"Save your recovery key somewhere safe before you need it. It's held nowhere but this " +
-				"vault, so if you lose it there's no reset and nobody to ask — the handle, and everything " +
-				"you published under it, would be gone.",
-			identityCopied:
-				"Recovery key copied. Keep it somewhere safe — it's the only way to get this handle back.",
+			identityCopy: "復旧キーをコピー",
+			identityUnsaved: "必要になる前に復旧キーを安全な場所に保存してください。この保管庫以外には保存されないため、紛失するとリセットや復旧を依頼できず、公開名と、その名前で公開した作品の管理権限を失います。",
+			identityCopied: "復旧キーをコピーしました。安全な場所に保管してください。この公開名を復元する唯一の方法です。",
 			identityCopyFailed: (key: string) => `Your recovery key: ${key}`,
-			identityRestore: "Use a key from another install",
-			identityReplaceTitle: "Replace your handle?",
-			identityReplaceWarning:
-				"You haven't copied your current recovery key yet, and pasting another one over it can't be undone — this vault holds the only copy. Anything you've already published under the current handle would stay published, but you could never post as it again. Copy the key first if you might want it back.",
-			identityReplaceConfirm: "Replace it",
-			identityRestoreLabel: "Recovery key",
+			identityRestore: "別の環境のキーを使用",
+			identityReplaceTitle: "公開名を置き換えますか？",
+			identityReplaceWarning: "現在の復旧キーをまだコピーしていません。別のキーで上書きすると元に戻せません。この保管庫が唯一の保存先です。現在の公開名で公開した作品は残りますが、二度と同じ名前で公開できなくなります。必要になる可能性がある場合は先にキーをコピーしてください。",
+			identityReplaceConfirm: "置き換える",
+			identityRestoreLabel: "復旧キー",
 			identityRestored: (name: string) => `You're now publishing as ${name}.`,
-			identityRestoreFailed: "That isn't a Hearth recovery key.",
+			identityRestoreFailed: "有効なHearthの復旧キーではありません。",
 
 			// ---- What travels ----
-			contents: "What to include",
-			embedAssets: "Include the wallpaper and images",
-			embedAssetsDesc:
-				"Carries the board's background picture, any image icons and any explicit slideshow pictures inside the file, so it looks right in a vault that has never seen them. Makes the file bigger. Turn it off for a backup of your own vault, where the pictures are already in place.",
+			contents: "含める内容",
+			embedAssets: "壁紙と画像を含める",
+			embedAssetsDesc: "ダッシュボードの背景画像、画像アイコン、個別に指定したスライドショーの画像をファイルに含めます。別の保管庫でも同じ外観になりますが、ファイルサイズは大きくなります。画像がすでに存在する自分の保管庫のバックアップではオフにできます。",
 			referenceNote: (paths: number, feeds: number) => {
 				const parts: string[] = [];
 				if (paths > 0) {
@@ -4766,22 +4735,18 @@ export const ja: Translations = {
 				}
 				return `As it stands, this file will mention ${parts.join(" and ")}. That's what makes it work as your own backup — and what the switch above takes out for a board you're publishing.`;
 			},
-			stripPrivate: "Leave out my private information",
-			stripPrivateDesc:
-				"Removes the parts of this board that are about you rather than about the design: the note and folder paths it points at, calendar feed links, your location, and anything you typed on a text card. The board still looks exactly the same — the cards just arrive pointing at nothing, which whoever downloads it has to fill in anyway. Leave it off for a copy of your own board, which needs its paths to keep working.",
+			stripPrivate: "個人情報を除外",
+			stripPrivateDesc: "ノートやフォルダのパス、カレンダーの購読URL、位置情報、テキストカードに入力した内容など、デザインではなく個人に関連する情報を削除します。外観はそのままで、カードの参照先だけが空になります。ダウンロードした人は各自設定します。自分のダッシュボードをコピーする場合はパスを保持するためオフにしてください。",
 
 			// ---- The details disclosure ----
-			detailsSummary: "See and tune exactly what travels",
-			flatten: "Copy this vault's appearance settings onto the dashboard",
-			flattenDesc:
-				"Most of what a board looks like — the grid, spacing, card surfaces, background, header — is a vault-wide setting, and the board only stores what it overrides. This writes the resolved values onto the dashboard itself, so it looks the same in someone else's vault instead of picking up theirs. Turn it off and the board carries only its own overrides and adapts to wherever it lands.",
+			detailsSummary: "共有する情報の詳細を確認・調整",
+			flatten: "この保管庫の外観設定をダッシュボードにコピー",
+			flattenDesc: "グリッド、余白、カードの外観、背景、ヘッダーなどの多くは保管庫全体の設定であり、ダッシュボードには上書きした設定のみが保存されます。これを有効にすると適用後の値をダッシュボードに保存し、別の保管庫でも元の外観を維持します。オフにすると個別の上書き設定だけを共有し、移行先の外観設定に従います。",
 			/** Said on each pinned row, where the switch cannot be moved. */
-			groupPinned: "Always removed when publishing.",
-			stripIntro:
-				"Each group below comes out of the file. What it will remove is listed under it — that is the actual list, read from this board.",
-			carriedIntro:
-				"Nothing is being left out, so this is everything in the file that points outside it. Turn on “Leave out my private information” above to remove the first three groups.",
-			carriedNothing: "This board points at nothing outside itself.",
+			groupPinned: "公開時に常に削除されます。",
+			stripIntro: "以下の各グループをファイルから削除します。削除する具体的な値はダッシュボードから読み取り、各グループの下に表示しています。",
+			carriedIntro: "除外する情報が指定されていないため、ファイル外の参照情報をすべて表示しています。上の「個人情報を除外」をオンにすると最初の3グループが削除されます。",
+			carriedNothing: "このダッシュボードには外部への参照がありません。",
 			// The same four names the publish summary above uses, plus the two
 			// it doesn't remove. A reader comparing the two lists should be able
 			// to line them up without wondering whether they mean the same thing.
@@ -4791,20 +4756,20 @@ export const ja: Translations = {
 			// nobody should have to infer the direction of a privacy control
 			// from a heading two rows above it.
 			groups: {
-				paths: "Remove note and folder paths",
-				private: "Remove calendar feeds, private hosts, your location and holdings",
-				content: "Remove text you typed on the board",
-				queries: "Remove searches and Dataview queries",
-				plugins: "Remove command ids and view types",
+				paths: "ノートとフォルダのパスを削除",
+				private: "カレンダーフィード、非公開ホスト、位置情報、保有資産情報を削除",
+				content: "ダッシュボードに入力したテキストを削除",
+				queries: "検索とDataviewクエリを削除",
+				plugins: "コマンドIDとビューの種類を削除",
 			},
 			groupDesc: {
-				paths: "Everything this board points at in your vault, and the folder each embedded picture came from. The pictures themselves still travel when the wallpaper switch above is on — it's the folder they lived in that goes.",
-				private: "ICS calendar links (anyone holding one can read that calendar), an internal Jira host, the place a weather card is set to, and the units and costs on a portfolio.",
-				content: "A text card's body and a calculator's last input — whatever you happened to jot on your own dashboard.",
-				queries: "Off by default: a board without its queries stops doing anything. Worth turning on if a query names a private folder.",
-				plugins: "Off by default: these name plugins, not you. Removing them leaves the buttons that ran them doing nothing.",
+				paths: "ダッシュボードが参照する保管庫内の項目と、埋め込み画像の元フォルダです。上の壁紙設定がオンなら画像自体は共有されますが、保存元のフォルダは共有されません。",
+				private: "ICSカレンダーのURL（URLを知る人はカレンダーを閲覧可能）、内部Jiraホスト、天気カードの地点、ポートフォリオの保有数量と取得費用。",
+				content: "テキストカードの本文と計算機の最後の入力内容など、自分のダッシュボードに書き込んだ情報。",
+				queries: "既定ではオフです。クエリがないとダッシュボードの検索機能が動作しません。クエリが非公開フォルダを参照する場合はオンを検討してください。",
+				plugins: "既定ではオフです。これらは個人ではなくプラグインを指定します。削除すると対応するボタンは動作しなくなります。",
 			},
-			groupEmpty: "Nothing on this board.",
+			groupEmpty: "該当する項目はありません。",
 			stripTotal: (n: number) =>
 				n === 0
 					? "Nothing would be removed from this board."
@@ -4814,8 +4779,7 @@ export const ja: Translations = {
 			stripResidual: (n: number) =>
 				`Exported, but ${n} value${n === 1 ? "" : "s"} still look like vault paths. Worth opening the file before you share it.`,
 
-			signFailed:
-				"Exported, but it couldn't be signed, so it will import without an author. Your recovery key may be damaged — try pasting it in again.",
+			signFailed: "エクスポートしましたが署名できなかったため、作成者情報なしでインポートされます。復旧キーが破損している可能性があります。再度貼り付けてみてください。",
 			exportButton: "エクスポート",
 			assetsSkipped: (paths: string) =>
 				`Exported, but these pictures were left out (too large, or no longer in the vault): ${paths}`,
@@ -4823,15 +4787,12 @@ export const ja: Translations = {
 		importModal: {
 			title: "インポート",
 			kinds: {
-				dashboard: "One dashboard",
-				layout: "A dashboard layout",
-				settings: "A full settings backup",
+				dashboard: "1つのダッシュボード",
+				layout: "ダッシュボードのレイアウト",
+				settings: "設定全体のバックアップ",
 			},
 			by: (author: string) => `by ${author}`,
-			signatureInvalid:
-				"This file claims an author, but its signature doesn't check out — it was either edited " +
-				"after it was signed, or somebody put another maker's handle on it. It's shown without " +
-				"an author. Everything else about the import is unaffected.",
+			signatureInvalid: "このファイルには作成者が記載されていますが署名を検証できません。署名後に編集されたか、別の作成者の公開名が記載された可能性があります。作成者情報なしで表示します。その他のインポート内容には影響しません。",
 			madeWith: (version: string) => `Hearth ${version}`,
 			cardCount: (n: number) => (n === 1 ? "1 kind of card" : `${n} kinds of card`),
 			assetCount: (n: number) =>
@@ -4839,15 +4800,14 @@ export const ja: Translations = {
 			pathCount: (n: number) =>
 				n === 1 ? "Points at 1 path in a vault" : `Points at ${n} paths in a vault`,
 			needsPlugins: (plugins: string) => `Wants these plugins: ${plugins}`,
-			mode: "How to import it",
-			modeDesc: "Adding leaves every one of your own settings alone.",
-			modeAdd: "Add as a new dashboard",
-			modeAddBoards: "Add its dashboards to mine",
+			mode: "インポート方法",
+			modeDesc: "追加する場合は既存の設定をすべて維持します。",
+			modeAdd: "新規ダッシュボードとして追加",
+			modeAddBoards: "自分のダッシュボードに追加",
 			modeReplaceBoard: (name: string) => `Update “${name}” in place`,
-			modeReplaceAll: "Replace all my settings",
-			replaceAllWarning:
-				"This replaces your dashboards and every Hearth setting with the ones in this file. It can't be undone.",
-			heads: "Worth knowing",
+			modeReplaceAll: "自分の設定をすべて置き換える",
+			replaceAllWarning: "現在のダッシュボードとHearthの全設定をこのファイルの内容に置き換えます。この操作は取り消せません。",
+			heads: "確認事項",
 			missingPlugins: (plugins: string) =>
 				`Not installed or not enabled here: ${plugins}. Those cards will be empty until they are.`,
 			missingPaths: (n: number, sample: string) =>
