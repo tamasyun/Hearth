@@ -96,6 +96,33 @@ const CURRENCIES = new Set(CURRENCY_CODES);
  * languages Hearth speaks (English, German, French, Chinese). Keys are
  * folded (see fold below): lower case, no accents. */
 const ZONE_ALIASES: Record<string, string> = {
+	// Japanese names. Preserve their voiced kana in fold().
+	日本: "Asia/Tokyo",
+	大阪: "Asia/Tokyo",
+	京都: "Asia/Tokyo",
+	那覇: "Asia/Tokyo",
+	沖縄: "Asia/Tokyo",
+	ニューヨーク: "America/New_York",
+	ロンドン: "Europe/London",
+	パリ: "Europe/Paris",
+	ソウル: "Asia/Seoul",
+	シンガポール: "Asia/Singapore",
+	ロサンゼルス: "America/Los_Angeles",
+	ベルリン: "Europe/Berlin",
+	シドニー: "Australia/Sydney",
+	モスクワ: "Europe/Moscow",
+	プラハ: "Europe/Prague",
+	ウィーン: "Europe/Vienna",
+	ローマ: "Europe/Rome",
+	マドリード: "Europe/Madrid",
+	ドバイ: "Asia/Dubai",
+	トロント: "America/Toronto",
+	バンクーバー: "America/Vancouver",
+	シカゴ: "America/Chicago",
+	ワシントン: "America/New_York",
+	サンフランシスコ: "America/Los_Angeles",
+	ニューデリー: "Asia/Kolkata",
+	ムンバイ: "Asia/Kolkata",
 	utc: "UTC",
 	gmt: "UTC",
 	nyc: "America/New_York",
@@ -223,7 +250,8 @@ const ZONE_ALIASES: Record<string, string> = {
 function fold(text: string): string {
 	return text
 		.normalize("NFD")
-		.replace(/\p{M}/gu, "")
+		.replace(/(\p{Script=Latin})\p{M}+/gu, "$1")
+		.normalize("NFC")
 		.toLowerCase()
 		.replace(/[_\s]+/g, " ")
 		.trim();
@@ -319,6 +347,8 @@ function firstMatch(text: string, rules: readonly RegExp[]): RegExpExecArray | n
 // ---- Time somewhere ------------------------------------------------------
 
 const TIME_RULES: readonly RegExp[] = [
+	/^(.+?)\s*(?:の現在時刻|の時刻|は今何時|は何時)[?？]?$/,
+	/^(.+?)\s*の時間は[?？]$/,
 	/^(?:time|current time|local time|what time is it)\s+(?:in|at)\s+(.+?)\??$/i,
 	/^(.+?)\s+(?:time|local time)$/i,
 	/^(?:zeit|uhrzeit|wie sp(?:ä|a)t ist es)\s+in\s+(.+?)\??$/i,
@@ -344,7 +374,31 @@ const WEEKDAY_WORDS = "monday|tuesday|wednesday|thursday|friday|saturday|sunday"
 /** German, French and Chinese date words, in the English the date parser
  * reads. Accents are folded first, so "année" and "annee" read alike. */
 function englishDate(text: string): string {
+	const weekdays: Record<string, string> = { 月: "monday", 火: "tuesday", 水: "wednesday", 木: "thursday", 金: "friday", 土: "saturday", 日: "sunday" };
 	return text
+		.replace(/^(\d+)\s*日前$/, "today - $1 days")
+		.replace(/^(\d+)\s*週間前$/, "today - $1 weeks")
+		.replace(/^(\d+)\s*(?:か|ヶ|カ)月前$/, "today - $1 months")
+		.replace(/^(\d+)\s*年前$/, "today - $1 years")
+		.replace(/^今月末$/, "end of month")
+		.replace(/^(?:月初|今月初め)$/, "start of month")
+		.replace(/^今年末$|^年末$/, "end of year")
+		.replace(/^今年初め$|^年初$/, "start of year")
+		.replace(/^(\d{4})年\s*(\d{1,2})月\s*(\d{1,2})日$/, (_m, y: string, m: string, d: string) => `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`)
+		.replace(/^(\d+)\s*日後$/, "in $1 days")
+		.replace(/^(\d+)\s*週間後$/, "in $1 weeks")
+		.replace(/^(\d+)\s*(?:か|ヶ|カ)月後$/, "in $1 months")
+		.replace(/^(\d+)\s*年後$/, "in $1 years")
+		.replace(/^(来週|今週)\s*([月火水木金土日])曜(?:日)?$/, (_m, week: string, day: string) => `${week === "来週" ? "next" : "this"} ${weekdays[day]}`)
+		.replace(/^今日(?=\s*[+-]|$)/, "today")
+		.replace(/^明日(?=\s*[+-]|$)/, "tomorrow")
+		.replace(/^昨日(?=\s*[+-]|$)/, "yesterday")
+		.replace(/([+-]\s*\d+)\s*日$/, "$1 days")
+		.replace(/([+-]\s*\d+)\s*週間$/, "$1 weeks")
+		.replace(/([+-]\s*\d+)\s*(?:か|ヶ|カ)月$/, "$1 months")
+		.replace(/^来週$/, "next week")
+		.replace(/^来月$/, "next month")
+		.replace(/^来年$/, "next year")
 		.normalize("NFD")
 		.replace(/\p{M}/gu, "")
 		.toLowerCase()
@@ -402,12 +456,15 @@ function englishDate(text: string): string {
 }
 
 const COUNT_UNTIL: readonly RegExp[] = [
+	/^(.+?)\s*まであと何日[?？]?$/,
+	/^(.+?)\s*まで何日[?？]?$/,
 	/^(?:days?|how many days)\s+(?:until|till|to|before)\s+(.+)$/i,
 	/^tage\s+bis\s+(.+)$/i,
 	/^(?:combien de )?jours\s+(?:jusqu['’]\s?(?:à|a|au)|avant(?:\s+le)?)\s+(.+?)\s*\??$/i,
 	/^(?:距[离離]?|[离離]|到)\s*(.+?)\s*[还還]有(?:[几幾]|多少)天[?？]?$/,
 ];
 const COUNT_SINCE: readonly RegExp[] = [
+	/^(.+?)\s*から何日[?？]?$/,
 	/^(?:days?|how many days)\s+(?:since|from|after)\s+(.+)$/i,
 	/^tage\s+seit\s+(.+)$/i,
 	/^(?:combien de )?jours\s+depuis(?:\s+le)?\s+(.+?)\s*\??$/i,
@@ -438,6 +495,10 @@ function detectDate(q: string): InstantIntent | null {
 		const date = parseNaturalDate(englishDate(count[1]));
 		return date ? { kind: "date", date, count: until ? "until" : "since" } : null;
 	}
+	if (/^来月(?:初め|初日)$/.test(q)) {
+		const next = parseNaturalDate("next month");
+		return next ? { kind: "date", date: `${next.slice(0, 7)}-01` } : null;
+	}
 	const text = englishDate(q);
 	const shift = SHIFT_RE.exec(text);
 	if (shift) {
@@ -461,6 +522,7 @@ function detectDate(q: string): InstantIntent | null {
  * marker that isn't also an everyday note title ("action", "cours"), so
  * only the unambiguous phrases are read. */
 const MARKET_RULES: readonly RegExp[] = [
+	/^(.+?)\s*の(?:株価|現在価格|基準価額|取引価格)[?？]?$/,
 	/^(.+?)\s+(?:stock|stocks|shares?|stock price|share price|price|quote|etf|fund)$/i,
 	/^(?:stock|stocks|quote|price of|share price of)\s+(.+)$/i,
 	/^(.+?)\s+(?:aktie|aktien|aktienkurs|kurs|fonds)$/i,
@@ -471,6 +533,7 @@ const MARKET_RULES: readonly RegExp[] = [
 ];
 
 const WEATHER_RULES: readonly RegExp[] = [
+	/^(.+?)\s*の(?:天気予報|天気)[?？]?$/,
 	/^(?:weather|forecast|weather forecast)(?:\s+(?:in|for|at))?\s+(.+)$/i,
 	/^(.+?)\s+(?:weather|forecast)$/i,
 	/^(?:wetter|wettervorhersage)(?:\s+(?:in|f(?:ü|u)r))?\s+(.+)$/i,
@@ -484,6 +547,7 @@ const WEATHER_RULES: readonly RegExp[] = [
 /** `wiki Prague`, `Prague wiki`, `wiki:de Prag`, `维基 布拉格`. The optional
  * `:xx` picks the wiki's language; without it, Obsidian's is used. */
 const WIKI_RULES: readonly { re: RegExp; query: number; lang: number }[] = [
+	{ re: /^ウィキペディア\s*[:：]\s*(.+)$/i, query: 1, lang: 0 },
 	{ re: /^(?:wiki|wikip(?:e|é)dia)(?::([a-z]{2,3}))?\s+(.+)$/i, query: 2, lang: 1 },
 	{ re: /^(.+?)\s+(?:wiki|wikip(?:e|é)dia)(?::([a-z]{2,3}))?$/i, query: 1, lang: 2 },
 	{ re: /^(?:[维維]基百科|[维維]基)\s*(.+)$/, query: 1, lang: 0 },
@@ -496,7 +560,7 @@ function detectWiki(q: string): InstantIntent | null {
 		if (!m) continue;
 		const query = m[rule.query].trim();
 		if (!query) return null;
-		const lang = rule.lang ? m[rule.lang]?.toLowerCase() ?? null : /\p{Script=Han}/u.test(query) ? "zh" : null;
+		const lang = rule.lang ? m[rule.lang]?.toLowerCase() ?? null : /^ウィキペディア\s*[:：]/i.test(q) ? "ja" : /\p{Script=Han}/u.test(query) ? "zh" : null;
 		return { kind: "wiki", query, lang };
 	}
 	return null;
@@ -505,12 +569,12 @@ function detectWiki(q: string): InstantIntent | null {
 // ---- Chance ----------------------------------------------------------------
 
 const COIN_RE =
-	/^(?:coin|coin ?flip|flip a coin|toss a coin|heads or tails|m(?:ü|u)nze|m(?:ü|u)nzwurf|m(?:ü|u)nze werfen|kopf oder zahl|pile ou face|(?:tirer|jouer) (?:à|a) pile ou face|lancer une pi(?:è|e)ce|[抛拋掷擲扔丟]硬[币幣]|硬[币幣]|[掷擲丟拋]銅板)$/i;
+	/^(?:coin|coin ?flip|flip a coin|toss a coin|heads or tails|m(?:ü|u)nze|m(?:ü|u)nzwurf|m(?:ü|u)nze werfen|kopf oder zahl|pile ou face|(?:tirer|jouer) (?:à|a) pile ou face|lancer une pi(?:è|e)ce|[抛拋掷擲扔丟]硬[币幣]|硬[币幣]|[掷擲丟拋]銅板|コイントス|コインを投げる)$/i;
 const DIE_RE =
-	/^(?:roll|dice|roll a die|roll dice|w(?:ü|u)rfel|w(?:ü|u)rfeln|lancer (?:un|le) d(?:é|e)|lancer (?:les|des) d(?:é|e)s|[掷擲丟]骰子|骰子)$/i;
-const DICE_RE = /^(?:roll\s+|w(?:ü|u)rfel\s+|lancer\s+|[掷擲丟]\s*)?(\d{0,3})\s*[dw](\d{1,4})$/i;
+	/^(?:roll|dice|roll a die|roll dice|w(?:ü|u)rfel|w(?:ü|u)rfeln|lancer (?:un|le) d(?:é|e)|lancer (?:les|des) d(?:é|e)s|[掷擲丟]骰子|骰子|サイコロを振る|さいころを振る)$/i;
+const DICE_RE = /^(?:roll\s+|w(?:ü|u)rfel\s+|lancer\s+|[掷擲丟]\s*|サイコロ\s*)?(\d{0,3})\s*[dw](\d{1,4})$/i;
 const RANDOM_RE =
-	/^(?:random|random number|rand|zufall|zufallszahl|nombre al(?:é|e)atoire|al(?:é|e)atoire|[随隨][机機][数數]|亂數|[随隨][机機])(?:\s*(?:between\s+|zwischen\s+|entre\s+)?(-?\d+)(?:\s*(?:-|to|and|bis|und|et|à|到|至|~)\s*(-?\d+))?)?$/i;
+	/^(?:random|random number|rand|zufall|zufallszahl|nombre al(?:é|e)atoire|al(?:é|e)atoire|[随隨][机機][数數]|亂數|[随隨][机機]|乱数)(?:\s*(?:between\s+|zwischen\s+|entre\s+)?(-?\d+)(?:\s*(?:-|to|and|bis|und|et|à|到|至|~|〜|～|から)\s*(-?\d+))?)?$/i;
 
 /** Largest range or dice count worth answering; beyond it it's a typo. */
 const CHANCE_MAX = 1e9;

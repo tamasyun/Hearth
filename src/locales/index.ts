@@ -1,5 +1,6 @@
 import { de } from "./de";
 import { en } from "./en";
+import { ja } from "./ja";
 import { ko } from "./ko";
 import { fr } from "./fr";
 import { zh } from "./zh";
@@ -22,6 +23,7 @@ export type Translations = typeof en;
  */
 export const LOCALES: Record<string, Translations> = {
 	en,
+	ja,
 	ko,
 	de,
 	fr,
